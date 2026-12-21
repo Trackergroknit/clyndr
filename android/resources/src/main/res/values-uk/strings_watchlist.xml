@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">Актуально · %1$s</string>
+    <string name="watchlist_empty_title">Пар ще немає</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d з %2$d без ціни</item>
+        <item quantity="few">%1$d з %2$d без ціни</item>
+        <item quantity="many">%1$d з %2$d без ціни</item>
+        <item quantity="other">%1$d з %2$d без ціни</item>
+    </plurals>
+    <string name="watchlist_live_a11y">Курси наживо ввімкнено</string>
+    <string name="watchlist_offline_since">Немає з\'єднання · дані станом на %1$s</string>
+    <string name="watchlist_pull_to_refresh">Потягни униз, щоб оновити</string>
+    <string name="watchlist_refresh_report">Останнє оновлення</string>
+    <string name="watchlist_symbols_legend">Пояснення символів</string>
+    <string name="watchlist_symbols_legend_alarms">Активні сигнали та їх кількість</string>
+    <string name="watchlist_symbols_legend_warning">Курс застарів або біржа недоступна</string>
+    <string name="watchlist_refresh_report_empty">Деталізації ще немає: повного оновлення ще не було. Натисни «Оновити» й зачекай, доки індикатор зупиниться.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">Застаріло: %1$d з %2$d</item>
+        <item quantity="few">Застаріло: %1$d з %2$d</item>
+        <item quantity="many">Застаріло: %1$d з %2$d</item>
+        <item quantity="other">Застаріло: %1$d з %2$d</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">Усі пари тут вимкнено</string>
+    <string name="watchlist_status_exchange_prices">Курси вибраних бірж · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">Біржові курси · %1$s</string>
+    <string name="watchlist_status_group_empty">У цій групі немає пар</string>
+    <string name="watchlist_status_none_traded">Тут немає пар, що торгуються</string>
+    <string name="watchlist_updated">Оновлено: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d падає</item>
+        <item quantity="few">%1$d падають</item>
+        <item quantity="many">%1$d падають</item>
+        <item quantity="other">%1$d падають</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d без значення 24 год</item>
+        <item quantity="few">%1$d без значення 24 год</item>
+        <item quantity="many">%1$d без значення 24 год</item>
+        <item quantity="other">%1$d без значення 24 год</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d без значення за сьогодні</item>
+        <item quantity="few">%1$d без значення за сьогодні</item>
+        <item quantity="many">%1$d без значення за сьогодні</item>
+        <item quantity="other">%1$d без значення за сьогодні</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d росте</item>
+        <item quantity="few">%1$d ростуть</item>
+        <item quantity="many">%1$d ростуть</item>
+        <item quantity="other">%1$d ростуть</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · вимкнено</string>
+    <string name="watchlist_row_outdated">%1$s · застаріло</string>
+    <string name="watchlist_row_outdated_age">застаріло · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">Ціна не змінювалася з %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s недоступна</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">У кінець</string>
+    <string name="watchlist_jump_start">На початок</string>
+    <string name="watchlist_search_close">Закрити пошук</string>
+    <string name="watchlist_search_empty">Немає результатів для «%1$s»</string>
+    <string name="watchlist_search_hint">Пошук пари, назви або біржі</string>
+    <string name="watchlist_search_open">Пошук</string>
+    <string name="watchlist_sort_ascending">за зростанням</string>
+    <string name="watchlist_sort_descending">за спаданням</string>
+    <string name="watchlist_sort_hint">Утримуй і перетягни пару або скористайся ручкою. Обране лишається вгорі.</string>
+    <string name="watchlist_sort_name">Назва</string>
+    <string name="watchlist_sort_own">Власний порядок</string>
+    <string name="watchlist_sort_price">Ціна</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">Очистити список</string>
+    <string name="watchlist_clear_confirm">Видалити всі пари зі списку? Їхні сигнали також буде видалено.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">Вимкнено: %1$d</item>
+        <item quantity="few">Вимкнено: %1$d</item>
+        <item quantity="many">Вимкнено: %1$d</item>
+        <item quantity="other">Вимкнено: %1$d</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">Видалити</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">Видалити %1$d пару, якою більше не торгують на її біржі? Її сигнали також буде видалено.</item>
+        <item quantity="few">Видалити %1$d пари, якими більше не торгують на їхній біржі? Їхні сигнали також буде видалено.</item>
+        <item quantity="many">Видалити %1$d пар, якими більше не торгують на їхній біржі? Їхні сигнали також буде видалено.</item>
+        <item quantity="other">Видалити %1$d пари, якими більше не торгують на їхній біржі? Їхні сигнали також буде видалено.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">Видалити пари без торгів (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">Видалити пари без торгів</string>
+    <string name="watchlist_removed">%1$s видалено</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">Видалено пар: %1$d</item>
+        <item quantity="few">Видалено пар: %1$d</item>
+        <item quantity="many">Видалено пар: %1$d</item>
+        <item quantity="other">Видалено пар: %1$d</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">Видалено %1$d пару без торгів</item>
+        <item quantity="few">Видалено %1$d пари без торгів</item>
+        <item quantity="many">Видалено %1$d пар без торгів</item>
+        <item quantity="other">Видалено %1$d пари без торгів</item>
+    </plurals>
+    <string name="watchlist_select">Вибрати</string>
+    <string name="watchlist_select_all">Вибрати все</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">Вибрано: %1$d</item>
+        <item quantity="few">Вибрано: %1$d</item>
+        <item quantity="many">Вибрано: %1$d</item>
+        <item quantity="other">Вибрано: %1$d</item>
+    </plurals>
+    <string name="watchlist_show_all">Показати всі</string>
+    <string name="watchlist_show_only_disabled">Показати лише вимкнені</string>
+    <string name="watchlist_show_only_stale">Показати лише застарілі</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">Сигнал (%1$d)</item>
+        <item quantity="few">Сигнали (%1$d)</item>
+        <item quantity="many">Сигнали (%1$d)</item>
+        <item quantity="other">Сигнали (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">Ще немає обраного. Проведи пару вправо або торкнися «Обране» в картці пари.</string>
+    <string name="watchlist_group_empty_hint">Утримуй групу, щоб вибрати її пари.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">Тут з’являться твої групи</string>
+    <string name="watchlist_notification">Цінове сповіщення</string>
+    <string name="watchlist_tts">Озвучувати ціну</string>
+    <string name="watchlist_tts_speech_on">Озвучення увімкнено. Змінити можна в розділі Налаштування › Сигнали › Голосовий вивід.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">Додати як віджет</string>
+    <string name="watch_action_alarm">Сигнал</string>
+    <string name="watch_action_favorite">Обране</string>
+    <string name="watch_action_why">Що рухається разом?</string>
+    <string name="watch_action_change_exchange">Змінити біржу</string>
+    <string name="watch_action_why_short">Що рухається разом?</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">Вимкнути</string>
+    <string name="watch_disable_hint">Без запитів і сповіщень</string>
+    <string name="watch_disabled">Вимкнено</string>
+    <string name="watch_disabled_banner">Пару %1$s вимкнено</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">Сигнали залишаться – перевір пороги</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">Змінити пару</string>
+    <string name="watch_enable">Увімкнути</string>
+    <string name="watch_enable_hint">Курси й сповіщення знову ввімкнено</string>
+    <string name="watch_enabled_banner">Пару %1$s увімкнено</string>
+    <string name="watch_error_offline">Немає з\'єднання</string>
+    <string name="watch_gesture_hint_short">Утримуй для вибору · вліво – видалити · вправо – в обране</string>
+    <string name="watch_hint_tap_why">Торкнися рядка: сигнали і «Що рухається разом?»</string>
+    <string name="watch_not_traded">Більше не торгується на цій біржі</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">Немає в списку</string>
+    <string name="watch_price_mid">середній курс (інакше mark)</string>
+    <string name="watch_row_source_both">Зміна і графік: %1$s</string>
+    <string name="watch_row_source_change">Зміна: %1$s</string>
+    <string name="watch_row_source_chart">Графік: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s тепер у твоєму списку</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s тепер у твоєму списку</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">Додати в обране</string>
+    <string name="favorite_added">%1$s додано в обране</string>
+    <string name="favorite_remove">Прибрати з обраного</string>
+    <string name="favorite_removed">%1$s прибрано з обраного</string>
+    <string name="hint_favorites_list">Порада: проведи рядок праворуч, щоб додати до обраного – обране залишається вгорі.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">Нова група</string>
+    <string name="group_all">Усі</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">Alpha-токени</string>
+    <string name="group_delete">Видалити групу</string>
+    <string name="group_delete_confirm">Пари залишаться у твоєму списку.</string>
+    <string name="group_done">Готово</string>
+    <string name="group_edit_title">Редагувати групу</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">Обране</string>
+    <string name="group_in_other">у %1$s</string>
+    <string name="group_name">Назва групи</string>
+    <string name="group_new">Нова група…</string>
+    <string name="group_next">Далі</string>
+    <string name="group_none">Без групи</string>
+    <string name="group_rename">Перейменувати</string>
+    <string name="group_search_hint">Пошук пари, назви або біржі</string>
+    <string name="group_target">У групі</string>
+    <string name="group_title">Група</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">Токени</string>
+    <string name="group_value">Група: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">Додати нотатку</string>
+    <string name="note_edit">Змінити нотатку</string>
+    <string name="note_hint">напр. вхід за 0.42, ціль 0.60</string>
+    <string name="note_remove">Прибрати</string>
+    <string name="note_title">Нотатка</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">Перетягни, щоб перемістити</string>
+    <string name="sort_move_bottom">На самий низ</string>
+    <string name="sort_move_down">Вниз</string>
+    <string name="sort_move_top">На самий верх</string>
+    <string name="sort_move_up">Вгору</string>
+
+    <string name="watchlist_first_alarm_title">Створи перший сигнал</string>
+    <string name="watchlist_first_alarm_text">Отримуй сповіщення, коли ціна досягне твого рівня – коли застосунок закрито, Android перевіряє нерегулярно.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">ціна mark (немає середнього курсу)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">погодинний курс</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">Створи перший сигнал – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">Оновити (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · пауза до %2$s</string>
+
+    <string name="watchlist_refresh_just_done">Щойно оновлено · %1$d с тому</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">остання угода %1$s</string>
+
+    <string name="change_candle_source_hint">Розраховано за свічками %1$s – сама біржа цього значення не надає.</string>
+    <string name="change_candle_source_action">Показати джерело зміни</string>
+
+    <string name="watchlist_sort_by_coin">Сортувати за монетою</string>
+    <string name="watchlist_sort_by_exchange">Сортувати за біржею</string>
+    <string name="watchlist_limit_reached">У списку може бути не більше %1$s пар.</string>
+    <string name="watch_price_reference">референсний курс, щоденно</string>
+    <string name="watch_price_reference_weekly">референсний курс, щотижня</string>
+    <string name="watch_price_daily">щоденно</string>
+    <string name="watch_price_weekly">щотижня</string>
+    <string name="watchlist_compare">Порівняти</string>
+    <string name="watchlist_compare_hint">Познач від 2 до 4 пар для порівняння.</string>
+    <string name="compare_title">Порівняння</string>
+    <string name="compare_basis">Лінії показують зміну у відсотках від початку періоду.</string>
+    <string name="compare_from_high">від 30-ден. максимуму</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">Не відновлено пар: %1$d – список заповнений</item>
+        <item quantity="few">Не відновлено пар: %1$d – список заповнений</item>
+        <item quantity="many">Не відновлено пар: %1$d – список заповнений</item>
+        <item quantity="other">Не відновлено пар: %1$d – список заповнений</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">Список разом із сигналами зараз не зберігається. Ця та наступні зміни зникнуть після закриття застосунку. Усе одно змінити?</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">Усе одно змінити</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">Пари: %1$d</item>
+        <item quantity="few">Пари: %1$d</item>
+        <item quantity="many">Пари: %1$d</item>
+        <item quantity="other">Пари: %1$d</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">Пари: %2$d з %1$d</item>
+        <item quantity="few">Пари: %2$d з %1$d</item>
+        <item quantity="many">Пари: %2$d з %1$d</item>
+        <item quantity="other">Пари: %2$d з %1$d</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">Вільних місць: %1$d</item>
+        <item quantity="few">Вільних місць: %1$d</item>
+        <item quantity="many">Вільних місць: %1$d</item>
+        <item quantity="other">Вільних місць: %1$d</item>
+    </plurals>
+    <string name="watchlist_footer_full">Список заповнений</string>
+    <string name="watchlist_logos_loading">Завантаження логотипів…</string>
+    <string name="watchlist_logos_loading_percent">Завантаження логотипів · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">%1$d монета без логотипа</item>
+        <item quantity="few">%1$d монети без логотипа</item>
+        <item quantity="many">%1$d монет без логотипа</item>
+        <item quantity="other">%1$d монети без логотипа</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">Закрити сповіщення</string>
+    <string name="watchlist_missing_logos_explain">Для цих монет логотип недоступний. Застосунок показує ініціали.</string>
+    <string name="watchlist_missing_logos_pending">ще не завантажено</string>
+    <string name="watchlist_missing_logos_explain_pending">Логотипи з позначкою «ще не завантажено» з’являться під час наступної синхронізації, деякі лише через Wi-Fi. Для інших монет логотипа немає. Застосунок показує їхні ініціали.</string>
+    <string name="exchange_retiring_notice">З %2$s %1$s більше не надаватиме публічні ціни. Обери іншу біржу для цих монет.</string>
+    <string name="exchange_retiring_reason">З %2$s %1$s більше не надаватиме ціни</string>
+    <string name="exchange_retired_since">З %2$s %1$s більше не надає ціни</string>
+    <string name="exchange_retired_alarms">З %2$s %1$s більше не надає ціни – сигнали цієї пари більше нічого не перевіряють</string>
+    <string name="exchange_retired_short">%1$s більше не надає ціни</string>
+    <string name="exchange_retired_notice">З %2$s %1$s більше не надає публічні ціни. Обери іншу біржу для цих монет.</string>
+</resources>

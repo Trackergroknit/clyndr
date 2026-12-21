@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: CSV-Import -->
+    <string name="portfolio_csv_import_action">Importovat CSV</string>
+    <string name="portfolio_csv_import_all_transfer">Vše do vlastní peněženky</string>
+    <string name="portfolio_csv_import_all_withdrawal">Vše opouští portfolio</string>
+    <string name="portfolio_csv_import_choice_proposed">Návrh: odpovídá %1$s</string>
+    <string name="portfolio_csv_import_choice_transfer">Do vlastní peněženky (převod)</string>
+    <string name="portfolio_csv_import_choice_withdrawal">Opouští portfolio (výběr)</string>
+    <string name="portfolio_csv_import_choose_each">U každého výběru zvol, kam šel.</string>
+    <string name="portfolio_csv_import_columns">Rozpoznané sloupce: %1$s</string>
+    <string name="portfolio_csv_import_duplicate_lines">Již importováno: řádky %1$s</string>
+    <string name="portfolio_csv_import_confirm">Importovat (%1$d)</string>
+    <string name="portfolio_csv_import_date_day_first">Den/Měsíc</string>
+    <string name="portfolio_csv_import_date_month_first">Měsíc/Den</string>
+    <string name="portfolio_csv_import_date_order">Nejednoznačná data (např. 03/04/2024) číst jako:</string>
+    <string name="portfolio_csv_import_decimal">Nejednoznačná čísla (např. %1$s) číst jako:</string>
+    <plurals name="portfolio_csv_import_done">
+        <item quantity="one">%d transakce importována</item>
+        <item quantity="few">%d transakce importovány</item>
+        <item quantity="many">%d transakce importováno</item>
+        <item quantity="other">%d transakcí importováno</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_duplicates">
+        <item quantity="one">Již importováno (přeskočeno): %d</item>
+        <item quantity="few">Již importováno (přeskočeno): %d</item>
+        <item quantity="many">Již importováno (přeskočeno): %d</item>
+        <item quantity="other">Již importováno (přeskočeno): %d</item>
+    </plurals>
+    <string name="portfolio_csv_import_format">Formát: %1$s</string>
+    <string name="portfolio_csv_import_line">Řádek %1$d: %2$s</string>
+    <string name="portfolio_csv_import_loading">Načítám soubor a denní kurzy…</string>
+    <string name="portfolio_csv_import_progress">Řádek %1$s z %2$s</string>
+    <string name="portfolio_csv_import_saving">Ukládám transakce…</string>
+    <string name="portfolio_csv_import_missing_fx">Chybí denní kurz pro řádek %1$s – chybí cena a poplatek.</string>
+    <string name="portfolio_csv_import_missing_price">V souboru chybí cena pro řádek %1$s – importováno bez ceny.</string>
+    <string name="portfolio_csv_import_fee_in_price">Dva poplatky na řádku %1$s: poplatek ve fiat měně je zahrnut v ceně, poplatek v minci snižuje přijaté nebo zvyšuje odevzdané množství.</string>
+    <string name="portfolio_csv_import_pending_differs">Řádek %1$s: čekající a zaúčtovaný zápis téhož vkladu nebo výběru mají různé množství – oba importovány, zkontroluj zůstatek.</string>
+    <string name="portfolio_csv_import_more">+ dalších %1$d</string>
+    <plurals name="portfolio_csv_import_new">
+        <item quantity="one">%d nová transakce</item>
+        <item quantity="few">%d nové transakce</item>
+        <item quantity="many">%d nové transakce</item>
+        <item quantity="other">%d nových transakcí</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_skipped">
+        <item quantity="one">%d řádek přeskočen</item>
+        <item quantity="few">%d řádky přeskočeny</item>
+        <item quantity="many">%d řádku přeskočeno</item>
+        <item quantity="other">%d řádků přeskočeno</item>
+    </plurals>
+    <string name="portfolio_csv_import_stable_swaps">Nákupy a prodeje za stablecoiny (USDT, USDC …) se účtují jako směna – stablecoin se objeví v tvé držbě.</string>
+    <string name="portfolio_csv_import_transfer_ambiguous">Je možných více shod – vyber správnou nebo žádnou.</string>
+    <string name="portfolio_csv_import_transfer_loose">Vysoký poplatek nebo pozdní připsání – zkontroluj, zda jde o stejný převod.</string>
+    <string name="portfolio_csv_import_transfer_fee">Síťový poplatek: %1$s</string>
+    <string name="portfolio_csv_import_transfer_link">Zaúčtovat jako jeden převod</string>
+    <string name="portfolio_csv_import_transfer_stored">Protějšek z dřívějšího importu</string>
+    <string name="portfolio_csv_import_transfers_hint">Výběr a odpovídající vklad stejného coinu se spojí do jednoho převodu: nákupní cena a doba držení zůstávají, rozdíl se počítá jako síťový poplatek.</string>
+    <string name="portfolio_csv_import_transfers_title">Převody mezi tvými účty</string>
+    <string name="portfolio_csv_import_unreadable">Nenalezeny žádné podporované transakce. Podporováno: exporty CSV z Relai, Swissquote, Kraken, Binance, Coinbase a Bitpanda.</string>
+    <!-- Datei über 16 MB bzw. über den Zeilen-/Spaltengrenzen; %1$s = Zeilengrenze (200 000) -->
+    <string name="portfolio_csv_import_too_large">Soubor je pro import příliš velký (max. 16 MB a %1$s řádků). Exportuj kratší období a importuj je postupně.</string>
+    <string name="portfolio_csv_import_failed">Import se nezdařil – nic nebylo uloženo. Zkus to prosím znovu.</string>
+    <string name="portfolio_csv_import_locked">Import není možný: uložená data teď nelze přečíst. Restartuj aplikaci.</string>
+    <string name="portfolio_csv_import_withdrawals_title">Výběry – kam šly mince?</string>
+    <string name="portfolio_csv_import_zone">Časy bez časového pásma čteny jako: %1$s</string>
+    <string name="portfolio_csv_import_zone_device">Zařízení (%1$s)</string>
+    <string name="portfolio_csv_skip_bad_date">nečitelné datum</string>
+    <string name="portfolio_csv_skip_bad_number">nečitelné číslo</string>
+    <string name="portfolio_csv_skip_fee_exceeds">poplatek ≥ přijaté množství</string>
+    <string name="portfolio_csv_skip_internal_move">přesun mezi tvými vlastními účty – nic k zaúčtování</string>
+    <string name="portfolio_csv_skip_missing">chybí pole</string>
+    <string name="portfolio_csv_skip_ambiguous">více obchodů ve stejné sekundě, nelze je rozlišit – zadej je ručně</string>
+    <string name="portfolio_csv_skip_not_crypto">není krypto</string>
+    <string name="portfolio_csv_skip_possible_duplicate">možná už importováno (téměř stejný obchod) – zkontroluj ručně</string>
+    <string name="portfolio_csv_skip_two_fees">dva poplatky v různých jednotkách – zadej směnu ručně</string>
+    <string name="portfolio_csv_skip_unsupported">nepodporovaný typ</string>
+
+    <!-- Portfolio: Importe ansehen und rückgängig machen -->
+    <string name="portfolio_import_undo">Vrátit zpět</string>
+    <plurals name="portfolio_import_undo_confirm">
+        <item quantity="one">Smazat %d transakci tohoto importu? Ručně zadané a jiné importy zůstanou.</item>
+        <item quantity="few">Smazat %d transakce tohoto importu? Ručně zadané a jiné importy zůstanou.</item>
+        <item quantity="many">Smazat transakce tohoto importu (%d)? Ručně zadané a jiné importy zůstanou.</item>
+        <item quantity="other">Smazat %d transakcí tohoto importu? Ručně zadané a jiné importy zůstanou.</item>
+    </plurals>
+    <string name="portfolio_import_undo_title">Vrátit import zpět?</string>
+    <plurals name="portfolio_import_undone">
+        <item quantity="one">Odebrána %d importovaná transakce</item>
+        <item quantity="few">Odebrány %d importované transakce</item>
+        <item quantity="many">Odebráno importovaných transakcí: %d</item>
+        <item quantity="other">Odebráno %d importovaných transakcí</item>
+    </plurals>
+    <plurals name="portfolio_imports_count">
+        <item quantity="one">%d transakce</item>
+        <item quantity="few">%d transakce</item>
+        <item quantity="many">%d transakce</item>
+        <item quantity="other">%d transakcí</item>
+    </plurals>
+    <string name="portfolio_imports_empty">Žádné importy</string>
+    <string name="portfolio_imports_title">Importy</string>
+
+    <string name="portfolio_csv_skip_duplicate_txid_different">stejné ID transakce s jinou částkou – zkontroluj ručně</string>
+    <string name="portfolio_csv_skip_staking_unpaired">stakingový zápis bez protizápisu – zkontroluj zůstatek</string>
+    <string name="portfolio_csv_skip_amount_too_small">příliš malé množství – při uložení bude 0</string>
+    <string name="portfolio_csv_skip_invalid_swap">směna bez platné přijaté mince nebo přijatého množství</string>
+
+    <!-- CSV-Import: Lesart (Zeitzone, Tag/Monat, Dezimalzeichen) geändert, Datei wird neu gelesen -->
+    <string name="portfolio_csv_import_rereading">Soubor se načítá znovu …</string>
+    <!-- CSV-Import-Vorschau: Anzahl Zeilen eines Hinweises (darunter der Satz mit den ersten Zeilennummern) -->
+    <plurals name="portfolio_csv_import_line_count">
+        <item quantity="one">%d řádek</item>
+        <item quantity="few">%d řádky</item>
+        <item quantity="many">%d řádku</item>
+        <item quantity="other">%d řádků</item>
+    </plurals>
+    <!-- CSV-Import: Zeitzone des Kurstags, Tageskurse nicht geladen, «Trotzdem importieren» bei Zeilen ohne Tageskurs und die Vermerke in der Notiz -->
+    <string name="portfolio_csv_import_fx_zone">Denní kurzy podle kalendářního dne v: %1$s</string>
+    <string name="portfolio_csv_import_rates_failed">Denní kurzy se nepodařilo načíst.</string>
+    <string name="portfolio_csv_import_anyway">Přesto importovat</string>
+    <string name="portfolio_csv_import_anyway_hint">Bez denního kurzu chybí cena nebo poplatek, dokud je nedoplníš. Zkus to znovu nebo přesto importuj – tyto transakce pak dostanou poznámku.</string>
+    <string name="portfolio_csv_note_price_no_rate">Cena bez denního kurzu</string>
+    <string name="portfolio_csv_note_fee_no_rate">Poplatek bez denního kurzu</string>
+    <string name="portfolio_csv_import_no_rates_for">Pro %1$s denní kurzy neexistují, opakování tedy nepomůže. Když přesto importuješ, tyto transakce dostanou poznámku.</string>
+    <string name="portfolio_csv_import_blocked_rates">Nejdřív nahoře rozhodni o řádcích bez denního kurzu.</string>
+</resources>

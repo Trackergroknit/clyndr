@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Begrüssung beim ersten Start -->
+    <string name="welcome_alert">Συναγερμοί – τιμή, ποσοστό, όγκος και ασυνήθιστες κινήσεις, ελέγχονται τακτικά (όχι ζωντανά)</string>
+    <string name="welcome_alert_q">Πότε να ειδοποιηθώ;</string>
+    <string name="welcome_text">Οι τιμές σου. Οι συναγερμοί σου. Η επισκόπησή σου.\nΧωρίς λογαριασμό. Χωρίς διαφημίσεις. Χωρίς παρακολούθηση.</string>
+    <string name="welcome_understand">Κατανόηση – τι κινείται μαζί με μια τιμή αυτή τη στιγμή</string>
+    <string name="welcome_understand_q">Τι κινείται μαζί;</string>
+    <string name="welcome_watch">Παρακολούθηση – τα νομίσματά σου, τιμές και πορεία τους</string>
+    <string name="welcome_watch_q">Τι συμβαίνει;</string>
+
+    <!-- Start-Coins (Vorschlagsliste nach der Begrüssung) -->
+    <string name="starter_add_selected">Προσθήκη στη λίστα (%1$d)</string>
+    <string name="starter_loading_prices">Φόρτωση τιμών…</string>
+    <string name="starter_search_coin">Αναζήτηση άλλου νομίσματος</string>
+    <string name="starter_select_all">Επιλογή όλων</string>
+    <string name="starter_select_none">Καμία επιλογή</string>
+    <string name="starter_title">Ξεκίνα με αυτά τα νομίσματα</string>
+    <string name="starter_watch_alarm_hint">Παρακολούθησε την τιμή, όρισε συναγερμό</string>
+
+    <string name="starter_source_text">Τιμές από %1$s σε %2$s. Αποεπίλεξε ό,τι δεν θέλεις και πρόσθεσε τα υπόλοιπα με μία κίνηση. Μπορείς να αλλάξεις ανταλλακτήριο και ζεύγος για κάθε νόμισμα.</string>
+</resources>

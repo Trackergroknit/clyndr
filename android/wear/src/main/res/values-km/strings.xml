@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">មិនទាន់ជ្រើសរើសកាក់ទេ</string>
+    <string name="watch_loading">កំពុងផ្ទុក…</string>
+    <string name="watch_error">មិនអាចភ្ជាប់ទៅផ្សារប្តូរបានទេ</string>
+    <string name="watch_updated">គិតត្រឹម %1$s</string>
+    <string name="watch_refresh">ផ្ទុកឡើងវិញ</string>
+    <string name="watch_choose">ជ្រើសរើសកាក់</string>
+    <string name="watch_notify_channel">ពីទូរសព្ទ</string>
+    <string name="watch_alarm_channel">ការជូនដំណឹងពីទូរសព្ទ</string>
+    <string name="watch_choose_hint">កាក់៖ អតិបរមា %1$d</string>
+    <string name="watch_complication_label">តម្លៃ</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s ក្នុងរយៈពេល 24 ម៉ោង</string>
+    <string name="watch_list_from_phone">បញ្ជីពីទូរសព្ទ</string>
+    <string name="watch_phone_empty">គ្មានចំណូលចិត្តនៅលើទូរសព្ទទេ</string>
+    <string name="watch_portfolio">ផលប័ត្រ</string>
+    <string name="watch_portfolio_today">ថ្ងៃនេះ %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">ចំនួនត្រូវបានលាក់</string>
+    <string name="watch_portfolio_off">បិទ</string>
+    <string name="watch_portfolio_turn_on">សូមបើកនៅលើទូរសព្ទ</string>
+    <string name="a11y_watch_outdated">តម្លៃហួសសម័យ</string>
+    <string name="a11y_watch_no_price_unreachable">គ្មានតម្លៃ, មិនអាចភ្ជាប់ទៅ %1$s បានទេ</string>
+    <string name="a11y_watch_no_price_phone_only">គ្មានតម្លៃ, នាឡិកាមិនអាចផ្ទុកគូនេះបានទេ</string>
+    <string name="a11y_watch_no_price_via_phone">គ្មានតម្លៃ, នាឡិកាទទួលតម្លៃ %1$s ពីទូរសព្ទតែប៉ុណ្ណោះ</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">គ្មានតម្លៃ, ឥឡូវនេះមិនអាចភ្ជាប់ទៅផ្សារប្តូរបានទេ</string>
+    <string name="watch_no_price_phone">ពីទូរសព្ទតែប៉ុណ្ណោះ</string>
+    <string name="watch_no_price_unreachable">មិនអាចភ្ជាប់បានទេ</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="other">ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ %1$d នាទីមុន</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="other">ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ %1$d ម៉ោងមុន</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="other">ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ %1$d ថ្ងៃមុន</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s លែងផ្ដល់តម្លៃទៀតហើយ</string>
+</resources>

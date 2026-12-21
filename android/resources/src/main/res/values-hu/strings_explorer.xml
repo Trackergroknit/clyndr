@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">Összes találat</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d tőzsde</item>
+        <item quantity="other">%1$d tőzsde</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">A betöltött listákban nincs pár ehhez az érméhez.</string>
+    <string name="explorer_coin_not_loaded">A párlisták még nincsenek betöltve</string>
+    <string name="explorer_coin_other_pairs">További párok</string>
+    <string name="explorer_coin_show_pairs">Párok megjelenítése</string>
+    <string name="explorer_coin_suggested">Javaslat</string>
+    <string name="explorer_coins_title">Érmék</string>
+    <string name="explorer_lists_failed_many">%1$s jelenleg nem válaszolnak – a párlisták nem töltődtek be. Próbáld újra később.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d további</item>
+        <item quantity="other">+%1$d további</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s jelenleg nem válaszol – a párlista nem töltődött be. Próbáld újra később.</string>
+    <string name="explorer_lists_load">Listák betöltése</string>
+    <string name="explorer_lists_loading">Párlisták betöltése… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">%1$d tőzsde párlistája még nincs az eszközön.</item>
+        <item quantity="other">%1$d tőzsde párlistája még nincs az eszközön.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">Betölti minden tőzsde teljes nyilvános listáját – mindenkinek ugyanazt. A keresésed az eszközön marad.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">Legutóbbi keresés: %1$s</string>
+    <string name="explorer_recent_clear">Törlés</string>
+    <string name="explorer_recent_clear_a11y">Legutóbbi keresések törlése</string>
+    <string name="explorer_recent_title">Legutóbbi keresések</string>
+    <string name="explorer_search_choose_manually">Tőzsde és pár kiválasztása kézzel</string>
+    <string name="explorer_search_empty">Nincs találat.</string>
+    <string name="explorer_search_hint">Érme, pár vagy tőzsde keresése</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">Írd be egy érme nevét vagy jelét, pl. Bitcoin vagy BTC, majd válaszd ki a párt.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">Hozzáadás a figyelőlistához</string>
+    <string name="explorer_added_to_watchlist">Hozzáadva a figyelőlistához.</string>
+    <string name="explorer_already_in_watchlist">Ez a pár már a figyelőlistán van.</string>
+    <string name="explorer_exchange_missing">Hiányzik egy tőzsde?</string>
+    <string name="explorer_loading_pairs">Kereskedési párok betöltése…</string>
+    <string name="explorer_no_pair_selected">Először válassz párt.</string>
+    <string name="explorer_no_pairs_yet">Ehhez a tőzsdéhez még nincsenek betöltve párok.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d pár · frissítve %2$s</item>
+        <item quantity="other">%1$d pár · frissítve %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">Párok</string>
+    <string name="explorer_price_loading">Árfolyam betöltése…</string>
+    <string name="explorer_select_exchange_hint">Válassz tőzsdét – a párjai automatikusan betöltődnek.</string>
+    <string name="explorer_select_placeholder">Válassz</string>
+    <string name="explorer_step_pair">Pár kiválasztása</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">Nyertesek</string>
+    <string name="explorer_filter_losers">Vesztesek</string>
+    <string name="explorer_filter_volume">Forgalom</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">A tőzsde összes %1$s-párja</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">%1$d %2$s-pár található</item>
+        <item quantity="other">%1$d %2$s-pár található</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">Ezen a tőzsdén nincs %1$s-pár a kiválasztott szerződéstípushoz. Először szinkronizáld a tőzsdét, vagy próbálj másik szerződéstípust.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">A(z) %1$d pár hozzáadása a figyelőlistához</item>
+        <item quantity="other">Mind a(z) %1$d pár hozzáadása a figyelőlistához</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">Hozzáadva: %1$d, már a figyelőlistán: %2$d.</item>
+        <item quantity="other">Hozzáadva: %1$d, már a figyelőlistán: %2$d.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">A(z) %3$s mind a(z) %1$d %2$s párja a listára kerül. A már ott lévőket kihagyjuk.</item>
+        <item quantity="other">A(z) %3$s mind a(z) %1$d %2$s párja a listára kerül. A már ott lévőket kihagyjuk.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">Hozzáadsz %1$d párt?</item>
+        <item quantity="other">Hozzáadsz %1$d párt?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">Lista elrejtése</string>
+    <string name="explorer_bulk_show_list">Lista mutatása</string>
+    <string name="explorer_bulk_tap_hint">Koppints egy párra a fenti kiválasztáshoz.</string>
+    <string name="explorer_bulk_title">Több pár egyszerre</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">Betölti a kiválasztott tőzsde aktuális párjait.</string>
+    <string name="explorer_no_pair_list">Nincsenek devizapárok</string>
+    <string name="explorer_sync_sheet_last">Utolsó szinkronizálás: %1$s</string>
+    <string name="explorer_sync_never">soha</string>
+    <string name="explorer_sync_sheet_action">Szinkronizálás most</string>
+    <string name="explorer_sync_sheet_title">Devizapárok frissítése</string>
+    <string name="explorer_field_coin">Alap</string>
+    <string name="explorer_field_contract">Szerződéstípus</string>
+    <string name="explorer_field_exchange">Piac</string>
+    <string name="explorer_field_quote">Jegyzési</string>
+    <string name="explorer_contract_spot">Spot</string>
+    <string name="explorer_reload_pairs">Szinkronizálás</string>
+    <string name="sync_pairs_count">Kereskedési párok: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">Hozzáadás</string>
+    <string name="dex_added">%1$s hozzáadva a figyelőlistához.</string>
+    <string name="dex_already">%1$s már szerepel a figyelőlistán.</string>
+    <string name="dex_intro">Tokenek a nagy tőzsdéken kívülről, decentralizált tőzsdékről (Uniswap, PancakeSwap, Raydium …) a DexScreeneren keresztül. Keress egy tokent, és add hozzá az egyik kereskedési poolját – árak amerikai dollárban.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">%1$s-poolok a DexScreeneren keresztül</string>
+    <string name="dex_search_hit_generic">Decentralizált tőzsdék pooljai a DexScreeneren keresztül</string>
+    <string name="dex_liquidity">Likviditás: %1$s</string>
+    <string name="dex_no_results">Nem található pool.</string>
+    <string name="dex_search">Keresés</string>
+    <string name="dex_search_hint">Token neve, szimbóluma vagy címe</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">Alpha token</string>
+    <string name="asset_kind_token">Token</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">Alacsony likviditás – nincs riasztás</string>
+    <string name="dex_low_liquidity_alarm_hint">Ennek a poolnak 10 000 USD-nél kisebb a likviditása (vagy nincs adat). Már kis összegek is elmozdítják az árfolyamot, ezért itt nem állítható be riasztás. A meglévő riasztások megmaradnak, de csak akkor jeleznek, ha a likviditás ismét nő.</string>
+
+    <string name="explorer_bulk_show_all">Összes mutatása (%1$d)</string>
+    <string name="dex_token_address_copy">Token címének másolása</string>
+    <string name="dex_token_address_copied">Tokencím másolva</string>
+    <string name="dex_token_address_label">%1$s végű tokencím</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">%1$d pár nem lett hozzáadva – a figyelőlistád legfeljebb %2$s párt tartalmazhat.</item>
+        <item quantity="other">%1$d pár nem lett hozzáadva – a figyelőlistád legfeljebb %2$s párt tartalmazhat.</item>
+    </plurals>
+    <string name="bulk_add_progress">Párok hozzáadása … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">%1$d új pár hozzáadása a figyelőlistához</item>
+        <item quantity="other">%1$d új pár hozzáadása a figyelőlistához</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">%1$d új, %2$d már a figyelőlistán</item>
+        <item quantity="other">%1$d új, %2$d már a figyelőlistán</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">Már mind a figyelőlistán van</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">Újra eltávolítasz %1$d párt?</item>
+        <item quantity="other">Újra eltávolítasz %1$d párt?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">Azok a párok, amelyekre közben riasztást állítottál be, megmaradnak.</string>
+    <string name="bulk_undo_expired">A visszavonás már nem lehetséges – a párok a figyelőlistán maradnak.</string>
+    <string name="explorer_section_spot">Spot</string>
+    <string name="explorer_section_futures">Határidős</string>
+    <string name="explorer_section_forex">Forex (referencia-árfolyam)</string>
+    <string name="explorer_market_forex">Deviza</string>
+    <string name="explorer_recent_exchanges_title">Nemrég használt tőzsdék</string>
+    <string name="explorer_all_exchanges_title">Összes tőzsde</string>
+    <string name="explorer_exchanges_title">Tőzsdék</string>
+    <string name="explorer_forex_hint">Az Európai Központi Bank napi árfolyama, nem élő – nincs riasztás.</string>
+    <string name="explorer_forex_live">Élő (tőzsde)</string>
+    <string name="explorer_forex_reference">Referencia-árfolyam</string>
+    <string name="explorer_forex_hint_bank">Egy központi bank referencia-árfolyama, nem élő – nincs riasztás.</string>
+    <string name="explorer_source_ecb">Forrás: EKB</string>
+    <string name="explorer_source_nbu">Forrás: Ukrajna Nemzeti Bankja</string>
+    <string name="explorer_source_nbp">Forrás: Lengyel Nemzeti Bank</string>
+    <string name="explorer_source_converted">átszámítva</string>
+</resources>

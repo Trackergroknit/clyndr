@@ -1,0 +1,64 @@
+{
+  "_comment": "Rückfrage «nicht gespeichert»: Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand — vor der ersten Änderung des Nutzers je App-Lauf einmal fragen. «Trotzdem» bestätigt für den Rest des Laufs, «Abbrechen» nicht. Hintergrund (kein Schreibweg des Nutzers) und ohne sichtbare Oberfläche nie fragen. Android: WatchlistNotSavedGateTest.kt, iOS: WatchlistNotSavedGateTests.swift.",
+  "shouldAsk": [
+    {"notSaved": true, "userWrite": true, "confirmed": false, "canAsk": true, "ask": true},
+    {"notSaved": false, "userWrite": true, "confirmed": false, "canAsk": true, "ask": false},
+    {"notSaved": true, "userWrite": false, "confirmed": false, "canAsk": true, "ask": false},
+    {"notSaved": true, "userWrite": true, "confirmed": true, "canAsk": true, "ask": false},
+    {"notSaved": true, "userWrite": true, "confirmed": false, "canAsk": false, "ask": false}
+  ],
+  "confirmedAfter": [
+    {"confirmed": false, "proceed": true, "result": true},
+    {"confirmed": false, "proceed": false, "result": false},
+    {"confirmed": true, "proceed": false, "result": true}
+  ],
+  "sequence": {
+    "_comment": "Ein Lauf mit Oberfläche: Antworten der Reihe nach; asked = wurde vor dieser Änderung gefragt, written = geschrieben.",
+    "steps": [
+      {"answer": false, "asked": true, "written": false},
+      {"answer": true, "asked": true, "written": true},
+      {"answer": null, "asked": false, "written": true},
+      {"answer": null, "asked": false, "written": true}
+    ]
+  },
+  "actions": {
+    "_comment": "EINE Nutzeraktion (Paar löschen, «Merkliste leeren», Gruppe für viele Paare, Startpaare, Alarm speichern) fragt EINMAL VOR der Aktion (Android confirmUserWrite, iOS confirmWatchlistWrite), danach laufen ihre Schreibwege (writes) und erst dann die Folgen (effects: Rückgängig-Eintrag, Mitteilungen entfernen, Banner, Haptik, Ansage, Erst-Alarm). «Abbrechen» = nichts geschrieben, keine Folgen. Ohne vorherige Bestätigung lehnt der Schreibweg ab (Sicherung, eindeutiges Ergebnis), statt selbst zu fragen. confirmed = schon «Trotzdem» in diesem Lauf; skipConfirm = Aktion ruft die Bestätigung nicht auf; questions = gestellte Fragen; written = ausgeführte Schreibwege.",
+    "cases": [
+      {"name": "delete one pair, cancel", "writes": 1, "answer": false, "questions": 1, "written": 0, "effects": false},
+      {"name": "delete one pair, proceed", "writes": 1, "answer": true, "questions": 1, "written": 1, "effects": true},
+      {"name": "group for 20 pairs, cancel asks once", "writes": 20, "answer": false, "questions": 1, "written": 0, "effects": false},
+      {"name": "group for 20 pairs, proceed asks once", "writes": 20, "answer": true, "questions": 1, "written": 20, "effects": true},
+      {"name": "4 starter pairs, proceed asks once", "writes": 4, "answer": true, "questions": 1, "written": 4, "effects": true},
+      {"name": "already confirmed this run", "writes": 3, "confirmed": true, "answer": null, "questions": 0, "written": 3, "effects": true},
+      {"name": "write path without confirmation is refused", "writes": 1, "skipConfirm": true, "answer": null, "questions": 0, "written": 0, "effects": false},
+      {"name": "saved (not not-saved): no question", "writes": 2, "notSaved": false, "answer": null, "questions": 0, "written": 2, "effects": true},
+      {"name": "no visible screen: no question", "writes": 2, "canAsk": false, "answer": null, "questions": 0, "written": 2, "effects": true}
+    ]
+  },
+  "cancelledWaiter": {
+    "_comment": "Wird die wartende Aktion abgebrochen (Bildschirm/ViewModel weg), verschwindet die offene Frage (pending leer) — kein Dialog ohne Aktion dahinter, nichts bestätigt; die nächste Aktion fragt neu.",
+    "pendingAfterCancel": false,
+    "confirmedAfterCancel": false,
+    "nextActionAsks": true
+  },
+  "lateScreen": {
+    "_comment": "Fehlt beim Bestätigen die sichtbare Oberfläche (Drehen, kurz verdeckt), wartet die Aktion bis zu waitMillis auf sie. Erscheint sie (screenAppears), wird gefragt; sonst läuft die Aktion ohne Frage, und die Sicherung im Schreibweg lehnt ihre Schreibwege danach nicht ab, auch wenn die Oberfläche inzwischen da ist (canAskAtWrite). afterUnaskedPass: Die nächste Aktion mit Oberfläche fragt wieder; nach deren «Abbrechen» bleibt die Sicherung für Schreibwege ohne Bestätigung (refusesAgainAfterCancel) — der Durchlass galt nur für seine eigene Aktion (unaskedPassScope).",
+    "waitMillis": 2000,
+    "cases": [
+      {"name": "screen appears while waiting, proceed", "writes": 3, "screenAppears": true, "answer": true, "questions": 1, "written": 3, "effects": true},
+      {"name": "screen appears while waiting, cancel", "writes": 3, "screenAppears": true, "answer": false, "questions": 1, "written": 0, "effects": false},
+      {"name": "no screen within wait, screen back before the writes", "writes": 20, "screenAppears": false, "canAskAtWrite": true, "answer": null, "questions": 0, "written": 20, "effects": true},
+      {"name": "no screen within wait, still hidden", "writes": 2, "screenAppears": false, "canAskAtWrite": false, "answer": null, "questions": 0, "written": 2, "effects": true}
+    ],
+    "afterUnaskedPass": {"nextActionAsks": true, "refusesAgainAfterCancel": true}
+  },
+  "unaskedPassScope": {
+    "_comment": "Zustimmung je Aktion statt globalem Durchlass. Aktion A wird ohne Oberfläche durchgelassen, danach ist die Oberfläche da. ownWrites: Schreibwege von A (auch in einer Kind-Coroutine (Android) bzw. einem erbenden Task (iOS), die A startet: ownChildWrites) werden nicht abgelehnt; eine Coroutine in einem anderen Scope (Android) bzw. Task.detached oder eine andere Warteschlange (iOS) gehört nicht zu A und wird abgelehnt. otherUnconfirmedRefused: ein Schreibweg einer anderen Aktion ohne Bestätigung wird abgelehnt (nicht still durchgelassen), auch während A noch läuft. otherAsks: eine andere Aktion mit Bestätigung fragt. ownWritesAfterOtherCancel: «Abbrechen» dieser anderen Aktion lehnt die laufende A nicht ab. refusedAfterOwnEnd: nach dem Ende von A wird ein Schreibweg ohne Bestätigung wieder abgelehnt. Android: Coroutine von confirm samt Kindern; iOS: TaskLocal um die Aktion.",
+    "ownWrites": true,
+    "ownChildWrites": true,
+    "otherUnconfirmedRefused": true,
+    "otherAsks": true,
+    "ownWritesAfterOtherCancel": true,
+    "refusedAfterOwnEnd": true
+  }
+}

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">Mới · %1$s</string>
+    <string name="watchlist_empty_title">Chưa có cặp nào</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="other">%1$d/%2$d không có giá</item>
+    </plurals>
+    <string name="watchlist_live_a11y">Giá trực tiếp đang bật</string>
+    <string name="watchlist_offline_since">Không có kết nối · cập nhật %1$s</string>
+    <string name="watchlist_pull_to_refresh">Kéo xuống để làm mới</string>
+    <string name="watchlist_refresh_report">Lần làm mới gần nhất</string>
+    <string name="watchlist_symbols_legend">Giải thích ký hiệu</string>
+    <string name="watchlist_symbols_legend_alarms">Cảnh báo đang bật và số lượng</string>
+    <string name="watchlist_symbols_legend_warning">Giá đã cũ hoặc không kết nối được sàn</string>
+    <string name="watchlist_refresh_report_empty">Chưa có chi tiết: chưa có lần làm mới đầy đủ nào. Nhấn làm mới và chờ đến khi biểu tượng tải dừng lại.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="other">%1$d/%2$d đã cũ</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">Tất cả cặp ở đây đã tắt</string>
+    <string name="watchlist_status_exchange_prices">Giá từ các sàn của bạn · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">Giá sàn · %1$s</string>
+    <string name="watchlist_status_group_empty">Không có cặp nào trong nhóm này</string>
+    <string name="watchlist_status_none_traded">Không có cặp đang giao dịch</string>
+    <string name="watchlist_updated">Cập nhật: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="other">%1$d giảm</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="other">%1$d không có giá trị 24h</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="other">%1$d không có giá trị hôm nay</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="other">%1$d tăng</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · đã tắt</string>
+    <string name="watchlist_row_outdated">%1$s · đã cũ</string>
+    <string name="watchlist_row_outdated_age">đã cũ · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">Giá không đổi từ %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · Không kết nối được %2$s</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">Xuống cuối</string>
+    <string name="watchlist_jump_start">Lên đầu</string>
+    <string name="watchlist_search_close">Đóng tìm kiếm</string>
+    <string name="watchlist_search_empty">Không có kết quả cho “%1$s”</string>
+    <string name="watchlist_search_hint">Tìm cặp, tên hoặc sàn</string>
+    <string name="watchlist_search_open">Tìm kiếm</string>
+    <string name="watchlist_sort_ascending">tăng dần</string>
+    <string name="watchlist_sort_descending">giảm dần</string>
+    <string name="watchlist_sort_hint">Giữ và kéo một cặp, hoặc dùng tay cầm. Mục yêu thích luôn ở trên cùng.</string>
+    <string name="watchlist_sort_name">Tên</string>
+    <string name="watchlist_sort_own">Thứ tự riêng</string>
+    <string name="watchlist_sort_price">Giá</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">Xóa danh sách theo dõi</string>
+    <string name="watchlist_clear_confirm">Xóa tất cả cặp khỏi danh sách theo dõi? Các cảnh báo của chúng cũng sẽ bị xóa.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="other">%1$d đã tắt</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">Xóa</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="other">Xóa %1$d cặp không còn giao dịch trên sàn của chúng? Các cảnh báo của chúng cũng sẽ bị xóa.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">Xóa cặp không còn giao dịch (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">Xóa cặp không còn giao dịch</string>
+    <string name="watchlist_removed">Đã xóa %1$s</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="other">Đã xóa %1$d cặp</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="other">Đã xóa %1$d cặp không còn giao dịch</item>
+    </plurals>
+    <string name="watchlist_select">Chọn</string>
+    <string name="watchlist_select_all">Chọn tất cả</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="other">Đã chọn %1$d</item>
+    </plurals>
+    <string name="watchlist_show_all">Hiện tất cả</string>
+    <string name="watchlist_show_only_disabled">Chỉ hiện mục đã tắt</string>
+    <string name="watchlist_show_only_stale">Chỉ hiện mục đã cũ</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="other">Cảnh báo (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">Chưa có mục yêu thích. Vuốt một cặp sang phải hoặc chạm “Yêu thích” trong trang cặp.</string>
+    <string name="watchlist_group_empty_hint">Nhấn giữ một nhóm để chọn các cặp của nhóm.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">Các nhóm của bạn sẽ xuất hiện ở đây</string>
+    <string name="watchlist_notification">Thông báo giá</string>
+    <string name="watchlist_tts">Đọc giá</string>
+    <string name="watchlist_tts_speech_on">Đọc giọng nói đã bật. Bạn có thể đổi trong Cài đặt › Cảnh báo › Đọc bằng giọng nói.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">Thêm dưới dạng tiện ích</string>
+    <string name="watch_action_alarm">Cảnh báo</string>
+    <string name="watch_action_favorite">Yêu thích</string>
+    <string name="watch_action_why">Cái gì biến động cùng?</string>
+    <string name="watch_action_change_exchange">Đổi sàn</string>
+    <string name="watch_action_why_short">Cái gì biến động cùng?</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">Tắt</string>
+    <string name="watch_disable_hint">Không truy vấn, không thông báo</string>
+    <string name="watch_disabled">Đã tắt</string>
+    <string name="watch_disabled_banner">Đã tắt %1$s</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">Cảnh báo vẫn giữ nguyên – hãy kiểm tra ngưỡng</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">Sửa cặp</string>
+    <string name="watch_enable">Bật</string>
+    <string name="watch_enable_hint">Giá và thông báo hoạt động lại</string>
+    <string name="watch_enabled_banner">Đã bật %1$s</string>
+    <string name="watch_error_offline">Không có kết nối</string>
+    <string name="watch_gesture_hint_short">Nhấn giữ để chọn · vuốt trái để xóa · vuốt phải để yêu thích</string>
+    <string name="watch_hint_tap_why">Chạm vào một hàng để đặt cảnh báo và xem “Cái gì biến động cùng?”</string>
+    <string name="watch_not_traded">Không còn giao dịch trên sàn này</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">Không có trong danh sách</string>
+    <string name="watch_price_mid">giá giữa (nếu không thì mark)</string>
+    <string name="watch_row_source_both">Thay đổi và biểu đồ: %1$s</string>
+    <string name="watch_row_source_change">Thay đổi: %1$s</string>
+    <string name="watch_row_source_chart">Biểu đồ: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s đã có trong danh sách theo dõi</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s đã có trong danh sách theo dõi</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">Thêm vào yêu thích</string>
+    <string name="favorite_added">Đã thêm %1$s vào yêu thích</string>
+    <string name="favorite_remove">Bỏ khỏi yêu thích</string>
+    <string name="favorite_removed">Đã bỏ %1$s khỏi yêu thích</string>
+    <string name="hint_favorites_list">Mẹo: vuốt một dòng sang phải để đánh dấu yêu thích – mục yêu thích luôn ở trên cùng.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">Nhóm mới</string>
+    <string name="group_all">Tất cả</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">Token Alpha</string>
+    <string name="group_delete">Xóa nhóm</string>
+    <string name="group_delete_confirm">Các cặp vẫn còn trong danh sách theo dõi của bạn.</string>
+    <string name="group_done">Xong</string>
+    <string name="group_edit_title">Sửa nhóm</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">Yêu thích</string>
+    <string name="group_in_other">trong %1$s</string>
+    <string name="group_name">Tên nhóm</string>
+    <string name="group_new">Nhóm mới…</string>
+    <string name="group_next">Tiếp</string>
+    <string name="group_none">Không có nhóm</string>
+    <string name="group_rename">Đổi tên</string>
+    <string name="group_search_hint">Tìm cặp, tên hoặc sàn</string>
+    <string name="group_target">Vào nhóm</string>
+    <string name="group_title">Nhóm</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">Token</string>
+    <string name="group_value">Nhóm: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">Thêm ghi chú</string>
+    <string name="note_edit">Sửa ghi chú</string>
+    <string name="note_hint">vd. vào lệnh ở 0,42, mục tiêu 0,60</string>
+    <string name="note_remove">Bỏ</string>
+    <string name="note_title">Ghi chú</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">Kéo để di chuyển</string>
+    <string name="sort_move_bottom">Xuống dưới cùng</string>
+    <string name="sort_move_down">Xuống</string>
+    <string name="sort_move_top">Lên trên cùng</string>
+    <string name="sort_move_up">Lên</string>
+
+    <string name="watchlist_first_alarm_title">Đặt cảnh báo đầu tiên</string>
+    <string name="watchlist_first_alarm_text">Nhận thông báo khi giá chạm mức bạn đặt – khi ứng dụng đóng, Android kiểm tra không đều đặn.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">giá mark (không có giá giữa)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">giá theo giờ</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">Đặt cảnh báo đầu tiên – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">Làm mới (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · tạm dừng đến %2$s</string>
+
+    <string name="watchlist_refresh_just_done">Vừa cập nhật · %1$d giây trước</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">giao dịch gần nhất %1$s</string>
+
+    <string name="change_candle_source_hint">Tính từ nến %1$s – bản thân sàn không cung cấp giá trị này.</string>
+    <string name="change_candle_source_action">Hiện nguồn của biến động</string>
+
+    <string name="watchlist_sort_by_coin">Sắp xếp theo coin</string>
+    <string name="watchlist_sort_by_exchange">Sắp xếp theo sàn</string>
+    <string name="watchlist_limit_reached">Danh sách theo dõi của bạn chỉ có thể có tối đa %1$s cặp.</string>
+    <string name="watch_price_reference">tỷ giá tham chiếu, hằng ngày</string>
+    <string name="watch_price_reference_weekly">tỷ giá tham chiếu, hằng tuần</string>
+    <string name="watch_price_daily">hằng ngày</string>
+    <string name="watch_price_weekly">hằng tuần</string>
+    <string name="watchlist_compare">So sánh</string>
+    <string name="watchlist_compare_hint">Chọn 2 đến 4 cặp để so sánh.</string>
+    <string name="compare_title">So sánh</string>
+    <string name="compare_basis">Các đường cho thấy mức thay đổi theo phần trăm từ đầu kỳ.</string>
+    <string name="compare_from_high">so với đỉnh 30N</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="other">Không khôi phục được %1$d cặp – danh sách theo dõi đã đầy</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">Danh sách cùng các cảnh báo hiện không được lưu. Thay đổi này và các thay đổi tiếp theo sẽ mất khi đóng ứng dụng. Vẫn thay đổi?</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">Vẫn thay đổi</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="other">%1$d cặp</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="other">%2$d trên %1$d cặp</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="other">còn %1$d chỗ trống</item>
+    </plurals>
+    <string name="watchlist_footer_full">Danh sách theo dõi đã đầy</string>
+    <string name="watchlist_logos_loading">Đang tải logo…</string>
+    <string name="watchlist_logos_loading_percent">Đang tải logo · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="other">%1$d coin không có logo</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">Đóng thông báo</string>
+    <string name="watchlist_missing_logos_explain">Không có logo cho các coin này. Ứng dụng hiển thị chữ viết tắt.</string>
+    <string name="watchlist_missing_logos_pending">chưa tải</string>
+    <string name="watchlist_missing_logos_explain_pending">Các logo được đánh dấu là chưa tải sẽ có ở lần đồng bộ tiếp theo, một số chỉ qua Wi-Fi. Các coin khác không có logo. Ứng dụng hiển thị chữ cái đầu của chúng.</string>
+    <string name="exchange_retiring_notice">Từ %2$s, %1$s sẽ không còn cung cấp giá công khai. Vui lòng chọn sàn khác cho các coin này.</string>
+    <string name="exchange_retiring_reason">Từ %2$s, %1$s sẽ không còn cung cấp giá</string>
+    <string name="exchange_retired_since">Từ %2$s, %1$s không còn cung cấp giá</string>
+    <string name="exchange_retired_alarms">Từ %2$s, %1$s không còn cung cấp giá – cảnh báo của cặp này không còn kiểm tra gì nữa</string>
+    <string name="exchange_retired_short">%1$s không còn cung cấp giá</string>
+    <string name="exchange_retired_notice">Từ %2$s, %1$s không còn cung cấp giá công khai. Vui lòng chọn sàn khác cho các coin này.</string>
+</resources>

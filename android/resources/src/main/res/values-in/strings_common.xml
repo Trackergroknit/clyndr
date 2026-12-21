@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allgemeine Aktionen (Knöpfe, Menüs) -->
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_clear">Hapus</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_keep">Pertahankan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_more">Opsi lainnya</string>
+    <string name="action_learn_more">Selengkapnya</string>
+    <string name="action_refresh">Muat ulang</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_sort">Urutkan</string>
+    <string name="action_sort_done">Selesai</string>
+    <string name="action_undo">Urungkan</string>
+    <string name="action_view">Lihat</string>
+
+    <!-- Tabs der Hauptnavigation -->
+    <string name="tab_market_phase">Pasar</string>
+    <string name="tab_portfolio">Portofolio</string>
+    <string name="tab_settings">Pengaturan</string>
+    <string name="tab_watchlist">Daftar</string>
+
+    <!-- Allgemeine Zustände und Fehler -->
+    <string name="check_error_generic_prefix">Kesalahan: %1$s</string>
+    <string name="error_exchange_unreachable">Bursa sedang tidak dapat dijangkau – harga terakhir tetap terlihat.</string>
+    <string name="error_exchange_unreachable_short">Bursa sedang tidak dapat dijangkau</string>
+    <!-- HTTP 451: Börse sperrt Abrufe aus der Region des Geräts (Binance TR, Tokocrypto, Binance in den USA) -->
+    <string name="error_exchange_region_blocked">Bursa diblokir di wilayah ini</string>
+    <string name="error_exchange_access_denied">Bursa menolak akses</string>
+    <string name="loading_hint">Memuat…</string>
+    <string name="option_off">Mati</string>
+    <string name="something_went_wrong">Terjadi kesalahan</string>
+    <string name="time_just_now">baru saja</string>
+    <string name="try_again">Coba lagi</string>
+
+    <!-- Verbindungsstatus (Status-Pille) -->
+    <string name="offline_status">Tidak ada koneksi</string>
+    <string name="offline_status_since">Tidak ada koneksi · per %1$s</string>
+    <string name="status_live">Langsung</string>
+
+    <!-- App-Verknüpfungen (langes Tippen auf das App-Symbol) -->
+    <string name="shortcut_add">Tambah pasangan</string>
+    <string name="shortcut_alarms">Semua alarm</string>
+    <string name="shortcut_cycle">Pasar</string>
+    <!-- Lange Beschriftung der App-Verknüpfungen (Launcher mit Platz), höchstens 25 Zeichen -->
+    <string name="shortcut_add_long">Tambah pasangan baru</string>
+    <string name="shortcut_alarms_long">Lihat semua alarm</string>
+    <string name="shortcut_cycle_long">Buka ringkasan pasar</string>
+
+    <string name="log_box_title">Log</string>
+    <string name="label_value">%1$s: %2$s</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">Добавить адрес</string>
+    <string name="portfolio_address_count">Учитывать</string>
+    <string name="portfolio_address_error">Не удалось обновить</string>
+    <string name="portfolio_address_hint">Публичный адрес (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) или xpub</string>
+    <string name="portfolio_address_label">Метка (необязательно)</string>
+    <string name="portfolio_address_not_since_buy">С адреса · не входит в «С покупки»: %1$s</string>
+    <string name="portfolio_address_overlap">Также в твоих собственных транзакциях: %1$s – учитывается только то, что на адресе сверх твоих транзакций в этом кошельке.</string>
+    <string name="portfolio_address_overlap_ask">Ты уже учитываешь %1$s в собственных транзакциях. Добавить баланс этого адреса в портфель или только показывать?</string>
+    <string name="portfolio_address_overlap_auto">«%1$s» теперь только показывается и не учитывается – %2$s есть и в твоих транзакциях.</string>
+    <string name="portfolio_address_overlap_title">Те же монеты, что в твоих транзакциях?</string>
+    <string name="portfolio_address_period_observed">Отслеживаемые адреса учитываются с первого замеченного баланса; дальнейшие изменения – это поступления/списания, а не прибыль.</string>
+    <string name="portfolio_address_privacy">В %1$s отправляется только публичный адрес – никогда ключи или seed-фразы. Провайдер видит его вместе с твоим IP-адресом. Проверка не чаще чем раз в 10 минут.</string>
+    <string name="portfolio_address_remove">Удалить адрес</string>
+    <string name="portfolio_address_retarget">Сменить получателя</string>
+    <string name="portfolio_address_retarget_ask">Перевод %1$s: получатель «%2$s» → «%3$s»?</string>
+    <string name="portfolio_address_retarget_confirm">Сменить</string>
+    <string name="portfolio_address_show_only">Только показывать, не добавлять в портфель</string>
+    <string name="portfolio_address_show_only_short">Только показывать</string>
+    <string name="portfolio_address_tokens">Учитывать токены</string>
+    <string name="portfolio_address_withdrawal_match">То же количество, что и твой перевод в «%1$s» – укажи этот адрес как получателя, иначе он учитывается дважды.</string>
+    <string name="portfolio_address_xpub_privacy">Xpub раскрывает все адреса этого кошелька. Они вычисляются на твоём устройстве; в %1$s отправляются только отдельные адреса – при первом поиске не менее 40 запросов, потом меньше. Закрытые ключи (xprv) никогда не принимаются.</string>
+    <string name="portfolio_address_xpub_gap">Поиск останавливается после %1$d неиспользованных адресов подряд (стандарт BIP44, который используют большинство кошельков). Использованный адрес за этим промежутком не учитывается – добавь его отдельно.</string>
+    <string name="portfolio_address_xpub_used">Используемые адреса: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">Слишком много использованных адресов для обновления</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">Очень много адресов – новые платежи на старые пустые адреса могут быть не обнаружены</string>
+    <string name="portfolio_addresses_title">Адреса</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">Адреса Bitcoin Cash нельзя отслеживать: нет бесплатного публичного сервиса без API-ключа, условия которого это разрешают.</string>
+    <string name="address_bep2_shutdown">BNB Beacon Chain (BEP-2) отключён в 2024 году – балансы теперь в BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">Неверная контрольная сумма – опечатка?</string>
+    <string name="address_doge_unsupported">Адреса Dogecoin нельзя отслеживать: нет бесплатного публичного сервиса без API-ключа, условия которого это разрешают.</string>
+    <string name="address_duplicate">Этот адрес уже добавлен</string>
+    <string name="address_ens">Имена ENS не поддерживаются – введи адрес 0x</string>
+    <string name="address_invalid">Недействительный адрес поддерживаемой сети</string>
+    <string name="address_limit">Не более 20 адресов</string>
+    <string name="address_secret">Похоже на закрытый ключ или seed-фразу – никогда нигде их не вводи. Только публичные адреса.</string>
+    <string name="address_testnet">Адреса Testnet не поддерживаются</string>
+    <string name="address_unsupported">Этот тип адреса не поддерживается</string>
+    <string name="address_wrong_chain">Адрес относится к другой сети</string>
+    <string name="address_xpub_multisig">Мультисиг-ключи (Ypub/Zpub) не поддерживаются</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">Аккаунт Taproot (BIP86): из этого ключа выводятся адреса bc1p… для получения и сдачи.</string>
+    <string name="portfolio_address_taproot_hint">Кошелёк Taproot? Вставь вместо этого дескриптор tr(…) из твоего кошелька – по обычному xpub ищутся только адреса Legacy и SegWit.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">Свой сервер недоступен</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">Тот, кто управляет %1$s, видит все запрошенные адреса этого кошелька и может связать их друг с другом и с твоим IP-адресом.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">Чтобы избежать этого, укажи свой сервер в разделе Настройки › Портфель › Свой сервер для адресов.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="one">+%1$d неизвестный токен (не учтён)</item>
+        <item quantity="few">+%1$d неизвестных токена (не учтены)</item>
+        <item quantity="many">+%1$d неизвестных токенов (не учтены)</item>
+        <item quantity="other">+%1$d неизвестного токена (не учтены)</item>
+    </plurals>
+</resources>

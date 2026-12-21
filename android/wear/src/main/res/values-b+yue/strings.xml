@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">未揀幣</string>
+    <string name="watch_loading">載入中…</string>
+    <string name="watch_error">連唔到交易所</string>
+    <string name="watch_updated">截至 %1$s</string>
+    <string name="watch_refresh">重新整理</string>
+    <string name="watch_choose">揀幣</string>
+    <string name="watch_notify_channel">嚟自手機</string>
+    <string name="watch_alarm_channel">來自手機嘅提醒</string>
+    <string name="watch_choose_hint">幣：最多 %1$d 隻</string>
+    <string name="watch_complication_label">價格</string>
+    <string name="a11y_watch_row">%1$s %2$s，24 小時內 %3$s</string>
+    <string name="watch_list_from_phone">用手機清單</string>
+    <string name="watch_phone_empty">手機冇最愛</string>
+    <string name="watch_portfolio">投資組合</string>
+    <string name="watch_portfolio_today">今日 %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">金額已隱藏</string>
+    <string name="watch_portfolio_off">關閉</string>
+    <string name="watch_portfolio_turn_on">請喺手機開啟</string>
+    <string name="a11y_watch_outdated">價格已過時</string>
+    <string name="a11y_watch_no_price_unreachable">冇價格，連唔到 %1$s</string>
+    <string name="a11y_watch_no_price_phone_only">冇價格，手錶載入唔到呢個交易對</string>
+    <string name="a11y_watch_no_price_via_phone">冇價格，手錶只會經手機攞 %1$s 嘅價格</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">冇價格，暫時連唔到交易所</string>
+    <string name="watch_no_price_phone">只經手機</string>
+    <string name="watch_no_price_unreachable">連唔到</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="other">%1$d 分鐘前更新</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="other">%1$d 小時前更新</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="other">%1$d 日前更新</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s 已經唔再提供價格</string>
+</resources>

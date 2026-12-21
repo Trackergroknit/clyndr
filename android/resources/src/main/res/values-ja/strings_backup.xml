@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">機種変更の前にバックアップファイルを作成してください。暗号化されたデータはこの端末でしか開けません。</string>
+    <string name="backup_encryption_pending">暗号化はまだ有効になっていません。次回の起動時にもう一度試します。</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">バックアップ</string>
+    <string name="backup_exported">バックアップを保存しました。</string>
+    <string name="backup_failed">失敗しました。Crypto Checker のバックアップですか？</string>
+    <string name="backup_hint">メモとグループを含むリスト、アラーム、お気に入り、ポートフォリオ、設定を自分で保管するファイルに保存します（新しい端末用など）。</string>
+    <string name="backup_import">復元</string>
+    <string name="auto_backup_title">自動バックアップ</string>
+    <string name="auto_backup_hint">約1週間ごとに、暗号化して、選んだフォルダ（クラウドなど）に保存します。最新の 4 ファイルが残ります。バックアップを自動で行うため、パスワードはこのデバイスに残ります。そのため、ファイルはクラウド上にあっても、このデバイスの画面ロックと同じ程度の安全性しかありません。</string>
+    <string name="auto_backup_now">今すぐバックアップ</string>
+    <string name="auto_backup_change_folder">フォルダを変更</string>
+    <string name="auto_backup_last">前回のバックアップ：%1$s</string>
+    <string name="auto_backup_never">まだバックアップしていません</string>
+    <string name="auto_backup_failed">前回の自動バックアップに失敗しました。フォルダを確認するか、今すぐバックアップしてください。</string>
+    <string name="auto_backup_password_hint">バックアップを自動で行うため、パスワードはこのデバイスにのみ保存されます。復元時に必要です。</string>
+    <string name="backup_title">バックアップと復元</string>
+    <string name="backup_too_large">ファイルが大きすぎるか、有効なバックアップではありません（上限 64 MB）。</string>
+    <string name="backup_export_too_large">バックアップが 64 MB を超えて復元できなくなるため、保存しませんでした。</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">パスワード</string>
+    <string name="backup_password_continue">続ける</string>
+    <string name="backup_password_hide">パスワードを隠す</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">%1$d文字以上</string>
+    <string name="backup_password_mismatch">パスワードが一致しません</string>
+    <string name="backup_password_prompt">このバックアップのパスワードを入力してください。</string>
+    <string name="backup_password_repeat">パスワード（確認）</string>
+    <string name="backup_password_show">パスワードを表示</string>
+    <string name="backup_password_title">パスワード付きバックアップ</string>
+    <string name="backup_password_too_weak">推測されやすすぎます。数字だけ、同じ文字の繰り返し、「12345678」や「password」のようなよくある並びは使えません。</string>
+    <string name="backup_password_warning">パスワードがないとバックアップを復元できません。</string>
+    <string name="backup_password_wrong">パスワードが違うか、ファイルが破損しています。もう一度お試しください。</string>
+    <string name="backup_protect">パスワードで保護</string>
+    <string name="backup_protect_hint">ファイルを暗号化します（AES-256）。ポートフォリオのデータを含む場合におすすめです。</string>
+    <string name="backup_protect_required">常にオンです：ファイルにポートフォリオのデータが含まれます。</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">パスワードなしで保存</string>
+    <string name="backup_plain_confirm_text">このファイルは暗号化されていません。入手した人は次の内容を読めます：</string>
+    <string name="backup_plain_confirm_title">パスワードなしで保存しますか？</string>
+    <string name="backup_plain_contents_base">メモ・グループ付きのウォッチリスト、アラーム、お気に入り、設定</string>
+    <string name="backup_restore_app_lock_kept">ポートフォリオのロックはオンのままです。暗号化されていないバックアップではオフにできません。</string>
+    <string name="backup_restore_confirm">復元すると、リスト（メモとグループを含む）、アラーム、お気に入り、ポートフォリオ、設定がバックアップの内容に置き換わります。</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="other">バックアップ内の %d 件の項目（ポートフォリオまたはアラーム）が無効のため、復元されません。</item>
+    </plurals>
+    <string name="backup_restore_newer_version">このバックアップは新しいバージョンのアプリで作成されています。先にアプリを更新してください。何も復元されていません。</string>
+    <string name="backup_restore_unencrypted_warning">このバックアップは暗号化されていません。自分のものか確認してください。設定は反映されますが、保護を弱める変更（ポートフォリオのロック、アドレス用の独自サーバー、金額を隠す、ポートフォリオをシステムバックアップに含める）は反映されません。</string>
+    <string name="backup_restore_unencrypted_replaces">パスワードがないと、誰かがこのファイルを変更したかどうかを確認できません。取引、ポートフォリオのアラート、監視中のアドレスも置き換えられます。</string>
+    <string name="backup_restored">復元しました: %1$s、%2$s。</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="other">アラーム %1$d 件</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="other">ペア %1$d 件</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">上限（ペア%3$s件、1ペアにつきアラーム%4$s件）を超えるため復元されません: %1$s、%2$s。</string>
+    <string name="backup_restored_over_limits">上限（ペア%3$s件、1ペアにつきアラーム%4$s件）を超えたため復元されませんでした: %1$s、%2$s。</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">この端末にはアプリの暗号化データの鍵がもうないため、アプリは空の状態で起動しました。削除されたものはありません。リストとポートフォリオを戻すには、設定の「%1$s」でバックアップファイルを復元してください。</string>
+    <string name="storage_recovery_title">保存データのロックを解除できませんでした</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">パスワードでバックアップを保護または開くための空きメモリが不足しています。ほかのアプリを閉じてもう一度お試しください。</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">バックアップを復元</string>
+    <string name="storage_recovery_acknowledge">了解</string>
+    <string name="storage_recovery_restored_title">保存データのロックが再び解除されました</string>
+    <string name="storage_recovery_restored_message">この端末の以前の鍵で、退避していたデータを再び開けたため、データが戻りました。その間に保存されたデータはそのまま横に残っています。</string>
+    <string name="settings_reset_notice_title">設定をリセットしました</string>
+    <string name="settings_reset_notice">設定を読み込めなかったため、初期値にリセットしました。ポートフォリオのロック、アラームの間隔、通貨を確認してください。</string>
+    <string name="backup_restore_interrupted_title">復元が中断されました</string>
+    <string name="backup_restore_interrupted_rolled_back">バックアップの復元中にアプリが終了しました。以前のデータを書き戻しました。バックアップの内容は反映されていません。</string>
+    <string name="backup_restore_interrupted_incomplete">バックアップの復元中にアプリが終了し、以前のデータを完全には書き戻せませんでした。ウォッチリストとポートフォリオを確認するか、設定の「%1$s」でバックアップをもう一度復元してください。</string>
+    <string name="backup_not_verified">保存後にバックアップファイルを確認できませんでした（読み戻すと内容が異なります）。新しいファイルに保存し直してください。</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">システムバックアップからポートフォリオを復元できませんでした</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">Android のシステムバックアップにあるポートフォリオのコピーは 2 回目の試行でも読み込めなかったため削除されました。バックアップファイルがある場合は、設定の「%1$s」から復元してください。</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">保存済みのデータを今は読み取れないため、ポートフォリオを表示・変更できません。アプリを再起動してください。</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">保存済みのデータを今は読み取れないため、ウォッチリストを表示・変更できません。アプリを再起動してください。</string>
+    <string name="watchlist_storage_locked">ウォッチリストを変更できません：保存済みのデータを今は読み取れません。アプリを再起動してください。</string>
+    <string name="alarm_save_storage_locked">アラームを保存できません：保存済みのデータを今は読み取れません。アプリを再起動してください。</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">現在バックアップと復元はできません：保存済みのデータを読み取れません。アプリを再起動して、もう一度お試しください。</string>
+    <string name="backup_restore_storage_in_memory">現在復元できません：アプリは今データを保存していません（暗号化がまだ有効ではありません）。再起動すると復元した内容が失われます。アプリを再起動して、もう一度お試しください。</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">今は復元できません。現在のデータの安全コピーを保存できませんでした（キーが一時的に使えません）。何も変更されていません。あとでもう一度試すか、アプリを再起動してください。</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">暗号化はまだ有効になっていません。ポートフォリオは保存されず、変更はアプリを閉じると失われます。次回の起動時にもう一度試します。</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">保存済みのデータを今は読み取れないため、変更できません。アプリを再起動してください。</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">この端末は現在キーを提供していません。ウォッチリストは保存されず、変更はアプリを閉じると失われます。バックグラウンドのアラームは一時停止中です。次回の起動時にもう一度試します。</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">「アドレス用の独自サーバー」は復元されませんでした。暗号化されていないバックアップでは変更できません。</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">バックアップのとおり「アドレス用の独自サーバー」を削除しました。Bitcoin アドレスは再び公開ノードに問い合わせます。</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">「アドレス用の独自サーバー」をバックアップのサーバーに置き換えました：%1$s。Bitcoin アドレスは今後そこに問い合わせます。</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">バックアップにより「アドレス用の独自サーバー」が設定されました：%1$s。Bitcoin アドレスは今後そこに問い合わせます。</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">バックアップにより「ポートフォリオをシステムバックアップに含める」がオンになりました。</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">バックアップにより「金額を隠す」がオフになりました。</string>
+    <string name="backup_restore_storage_unavailable">現在復元できません：アプリのストレージを利用できません。アプリを再起動して、もう一度お試しください。既存のデータは変更されていません。</string>
+    <string name="backup_restore_app_lock_off">バックアップによりポートフォリオのロックがオフになりました。</string>
+    <string name="backup_save_failed">バックアップを保存できませんでした。</string>
+</resources>

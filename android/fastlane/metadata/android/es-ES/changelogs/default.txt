@@ -1,0 +1,2 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+Primera versión de Crypto Checker: precios directos del exchange, alarmas en el dispositivo, widgets – sin cuenta, sin anuncios.

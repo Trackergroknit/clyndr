@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Widgets: allgemein (Einrichten, Beschreibung, Hintergrund) -->
+    <string name="widget_background">Pozadí</string>
+    <string name="widget_configure_hint">Vyber pozadí a neprůhlednost. Barva se řídí aplikací. Widget zobrazuje tvůj seznam nebo skupinu vybranou níže; klepnutím na řádek otevřeš aplikaci.</string>
+    <string name="widget_configure_title">Nastavit widget</string>
+    <string name="widget_description">Zobrazuje cenu páru ze sledovaných.</string>
+    <string name="widget_empty">Ve sledovaných zatím nejsou žádné páry.</string>
+    <string name="widget_group_hint">Zobrazit jen páry této skupiny.</string>
+    <string name="widget_kind_single">Jedna mince</string>
+    <string name="widget_loading_prices">Načítání cen</string>
+    <string name="widget_opacity">Neprůhlednost pozadí: %1$s</string>
+    <string name="widget_pulse_description">Co je teď na trhu nápadné: titulek, krátké shrnutí a také Bitcoin, Ethereum a Solana.</string>
+
+    <!-- Widgets: veraltete Kurse (Regel wie in der Merkliste) -->
+    <!-- Allein, wenn für «outdated · 06:42» der Platz fehlt (Kopfzeile Listen-Widget) -->
+    <string name="widget_outdated">zastaralé</string>
+    <!-- Statt der Uhrzeit: «outdated · 06:42» (heute) bzw. «outdated · 5 Oct, 06:42» -->
+    <string name="widget_outdated_time">zastaralé · %1$s</string>
+
+    <!-- Widgets: Chart und Zeitraum -->
+    <string name="widget_chart_candles">Svíčky</string>
+    <string name="widget_chart_line">Čára</string>
+    <string name="widget_chart_range">Rozsah grafu</string>
+    <string name="widget_chart_type">Typ grafu</string>
+    <!-- «1 Jahr» im Chart des Aktionsblatts (365 Tageskerzen; Chip neben 24h · 7T · 30T) -->
+    <string name="widget_range_1y">1 rok</string>
+    <string name="widget_range_24h">24h</string>
+    <string name="widget_range_30d">30 dní</string>
+    <string name="widget_range_7d">7 dní</string>
+    <string name="widget_range_short_1y">1R</string>
+    <string name="widget_range_short_24h">24h</string>
+    <string name="widget_range_short_30d">30D</string>
+    <string name="widget_range_short_7d">7D</string>
+
+    <!-- Portfolio-Widget -->
+    <!-- Fusszeile, %1$s Uhrzeit ohne Sekunden («Stand 15:19») -->
+    <string name="widget_portfolio_as_of">Stav k %1$s</string>
+    <!-- Statt des Wertverlaufs, solange es zu wenige Stundenwerte gibt -->
+    <string name="widget_portfolio_chart_pending">Vývoj již brzy</string>
+    <string name="widget_portfolio_description">Celková hodnota tvého portfolia a dnešní změna</string>
+    <string name="widget_portfolio_entries">Pohyby pod mincemi</string>
+    <string name="widget_portfolio_entries_both">Obojí</string>
+    <string name="widget_portfolio_entries_buys">Nákupy</string>
+    <string name="widget_portfolio_entries_hint">Zobrazí se jen, když je pod mincemi místo. Nákupy zahrnují vklady, prodeje výběry; u «Obojí» dají řádky dohromady stav.</string>
+    <string name="widget_portfolio_entries_off">Vyp.</string>
+    <string name="widget_portfolio_entries_sells">Prodeje</string>
+    <string name="widget_portfolio_display">Zobrazení</string>
+    <string name="widget_portfolio_display_conversion">Jen přepočet</string>
+    <string name="widget_portfolio_display_conversion_usdt">Přepočet + USDT</string>
+    <string name="widget_portfolio_display_hint">Řádek USDT se nezobrazí, pokud je měnou přepočtu stablecoin vázaný na USD (např. USDC).</string>
+    <string name="widget_portfolio_display_usdt">Jen USDT</string>
+    <string name="widget_portfolio_empty">Nákupy zadej na kartě Portfolio</string>
+    <string name="widget_portfolio_list_hint">Otevři aplikaci, aby se zde zobrazily tvoje pozice.</string>
+    <string name="widget_portfolio_locked_hint">Zamčeno – odemkni v aplikaci</string>
+    <!-- Offene Coins ohne Kurs zählen im Gesamtwert als 0 -->
+    <plurals name="widget_portfolio_missing_coins">
+        <item quantity="one">bez %1$d mince</item>
+        <item quantity="few">bez %1$d mincí</item>
+        <item quantity="many">bez %1$d mince</item>
+        <item quantity="other">bez %1$d mincí</item>
+    </plurals>
+    <plurals name="widget_portfolio_more">
+        <item quantity="one">+ %1$d další</item>
+        <item quantity="few">+ %1$d další</item>
+        <item quantity="many">+ %1$d další</item>
+        <item quantity="other">+ %1$d další</item>
+    </plurals>
+    <string name="widget_portfolio_name">Portfolio</string>
+    <string name="widget_portfolio_off_hint">Zapni v %1$s.</string>
+    <string name="widget_portfolio_off_short">Portfolio vyp.</string>
+    <string name="widget_portfolio_off_title">Portfolio je vypnuté</string>
+    <string name="widget_portfolio_partly_stale">částečně starý kurz</string>
+    <string name="widget_portfolio_period">Období</string>
+    <string name="widget_portfolio_period_without">%1$s bez %2$s</string>
+    <string name="widget_portfolio_range_48h">48h</string>
+    <!-- Gewählter Zeitraum ohne geladene Tageskurse (Widget zeigt 24 h); %1$s Kurzform des Zeitraums (widget_range_short_7d/30d/1y) -->
+    <string name="widget_portfolio_range_fallback">%1$s se ještě načítá</string>
+    <string name="widget_portfolio_range_short_48h">48h</string>
+    <string name="widget_portfolio_today_without">Dnes bez %1$s</string>
+    <string name="widget_portfolio_view">Zobrazení</string>
+    <string name="widget_portfolio_view_chart">Graf</string>
+    <string name="widget_portfolio_view_list">Seznam</string>
+    <string name="widget_portfolio_view_overview">Přehled</string>
+
+    <!-- Einzel-Widget -->
+    <string name="single_widget_choose">Vyber pár</string>
+    <string name="single_widget_description">Zobrazí jednu minci ve velkém formátu s cenou, změnou a 24hodinovým grafem.</string>
+    <string name="single_widget_label">Crypto Checker – jedna mince</string>
+    <string name="single_widget_title">Nastavit widget jedné mince</string>
+
+    <!-- Widgets aus der App hinzufügen -->
+    <string name="widgets_add">Přidat</string>
+    <!-- Screenreader: Knopf «Add» mit dem Namen des Widgets -->
+    <string name="widgets_add_named">Přidat widget %1$s</string>
+    <string name="widgets_manual_text">Tvoje plocha neumí přidávat widgety z aplikace. Podrž prst na volném místě plochy, zvol „Widgety“ a vyhledej „Crypto Checker“.</string>
+    <!-- Startbildschirm (Launcher) kann keine Widgets aus der App annehmen -->
+    <string name="widgets_manual_title">Přidej widget ručně</string>
+    <string name="widgets_sheet_title">Přidat widget</string>
+
+    <!-- Nur iOS: Widget selbst hinzufügen (drei Schritte) -->
+    <string name="widgets_ios_intro" tools:ignore="UnusedResources">iOS aplikacím nedovoluje přidávat widgety samy. Zabere to jen chvilku:</string>
+    <string name="widgets_ios_kinds" tools:ignore="UnusedResources">Dostupné widgety</string>
+    <string name="widgets_ios_step1" tools:ignore="UnusedResources">Podrž prst na volném místě plochy, dokud se aplikace nezačnou třást.</string>
+    <string name="widgets_ios_step2" tools:ignore="UnusedResources">Nahoře klepni na „Upravit“ › „Přidat widget“ (ve starších verzích iOS na „+“).</string>
+    <string name="widgets_ios_step3" tools:ignore="UnusedResources">Vyhledej „Crypto Checker“, vyber widget a klepni na „Přidat widget“.</string>
+
+    <!-- Merkliste-Widget: Screenreader-Text des Countdowns während der 15-s-Sperre (WidgetRefreshState) -->
+    <string name="widget_refresh_blocked_a11y">Obnovit – znovu možné za %1$d s</string>
+    <string name="settings_watch">Hodinky</string>
+    <string name="settings_watch_hint">Mince pro aplikaci na hodinkách s Wear OS (až %1$d). Oblíbené ★ si ponechají přesný pár včetně futures a jiných kotačních měn; vlastní seznam má cenu vůči USDT.</string>
+    <string name="settings_watch_mode_phone">Jako v telefonu (oblíbené ★)</string>
+    <string name="settings_watch_mode_own">Vlastní seznam</string>
+    <string name="settings_watch_own_title">Vlastní seznam: %1$d z %2$d</string>
+    <string name="settings_watch_none">Zatím žádné oblíbené</string>
+    <string name="settings_watch_prices">Ceny na hodinkách</string>
+    <string name="settings_watch_prices_phone">Ceny z telefonu, jinak si je hodinky stáhnou samy</string>
+    <string name="settings_watch_prices_self">Hodinky stahují vždy samy</string>
+    <string name="settings_watch_portfolio">Hodnota portfolia na hodinkách</string>
+    <string name="settings_watch_portfolio_hint">Hodnota je vidět na zápěstí.</string>
+
+    <!-- Nur iOS: Untertitel von «Umrechnung + USDT» in der Einrichtung des Portfolio-Widgets – die Ansicht «Liste» hat keine USDT-Zeile und zeigt dort «Umrechnung» (App Intents können die Möglichkeit nicht je Ansicht ausblenden; Android bietet sie bei «Liste» nicht an) -->
+    <string name="widget_portfolio_display_not_list" tools:ignore="UnusedResources">V zobrazení „Seznam“ bez řádku USDT</string>
+    <!-- Nur iOS: Untertitel von 24 h und 7 Tage beim Zeitraum des Portfolio-Widgets – die Ansicht «Übersicht» zeigt «Heute» und «7 T» schon fest und nimmt dafür 30 Tage (Android bietet dort nur 30 T und 1 J an) -->
+    <string name="widget_portfolio_range_overview" tools:ignore="UnusedResources">V zobrazení „Přehled“ jako 30 dní</string>
+    <string name="pulse_widget_view_impulse">Impuls</string>
+    <string name="pulse_widget_view_movers">Vítězové a poražení</string>
+    <string name="pulse_widget_lead_up">Největší růst: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_down">Největší pokles: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_mixed">Nahoře %1$s (%2$s), dole %3$s (%4$s).</string>
+    <string name="pulse_widget_halving_left">zbývá asi %1$s</string>
+    <string name="pulse_widget_halving_note">Odhad podle kalendáře</string>
+</resources>

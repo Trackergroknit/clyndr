@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allgemeine Aktionen (Knöpfe, Menüs) -->
+    <string name="action_back">חזרה</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_clear">ניקוי</string>
+    <string name="action_close">סגירה</string>
+    <string name="action_keep">השאירו</string>
+    <string name="action_delete">מחיקה</string>
+    <string name="action_edit">עריכה</string>
+    <string name="action_more">אפשרויות נוספות</string>
+    <string name="action_learn_more">מידע נוסף</string>
+    <string name="action_refresh">רענון</string>
+    <string name="action_retry">ניסיון חוזר</string>
+    <string name="action_save">שמירה</string>
+    <string name="action_sort">מיון</string>
+    <string name="action_sort_done">סיום</string>
+    <string name="action_undo">ביטול</string>
+    <string name="action_view">הצגה</string>
+
+    <!-- Tabs der Hauptnavigation -->
+    <string name="tab_market_phase">שוק</string>
+    <string name="tab_portfolio">תיק השקעות</string>
+    <string name="tab_settings">הגדרות</string>
+    <string name="tab_watchlist">רשימה</string>
+
+    <!-- Allgemeine Zustände und Fehler -->
+    <string name="check_error_generic_prefix">שגיאה: %1$s</string>
+    <string name="error_exchange_unreachable">הבורסה לא זמינה כרגע – המחירים האחרונים נשארים מוצגים.</string>
+    <string name="error_exchange_unreachable_short">הבורסה לא זמינה כרגע</string>
+    <!-- HTTP 451: Börse sperrt Abrufe aus der Region des Geräts (Binance TR, Tokocrypto, Binance in den USA) -->
+    <string name="error_exchange_region_blocked">הבורסה חסומה באזור זה</string>
+    <string name="error_exchange_access_denied">הבורסה דחתה את הגישה</string>
+    <string name="loading_hint">טוען…</string>
+    <string name="option_off">כבוי</string>
+    <string name="something_went_wrong">משהו השתבש</string>
+    <string name="time_just_now">הרגע</string>
+    <string name="try_again">ניסיון חוזר</string>
+
+    <!-- Verbindungsstatus (Status-Pille) -->
+    <string name="offline_status">אין חיבור</string>
+    <string name="offline_status_since">אין חיבור · עדכון אחרון %1$s</string>
+    <string name="status_live">חי</string>
+
+    <!-- App-Verknüpfungen (langes Tippen auf das App-Symbol) -->
+    <string name="shortcut_add">הוספת צמד</string>
+    <string name="shortcut_alarms">כל ההתראות</string>
+    <string name="shortcut_cycle">שוק</string>
+    <!-- Lange Beschriftung der App-Verknüpfungen (Launcher mit Platz), höchstens 25 Zeichen -->
+    <string name="shortcut_add_long">הוספת צמד חדש</string>
+    <string name="shortcut_alarms_long">הצגת כל ההתראות</string>
+    <string name="shortcut_cycle_long">פתיחת סקירת השוק</string>
+
+    <string name="log_box_title">יומן</string>
+    <string name="label_value">%1$s: %2$s</string>
+</resources>

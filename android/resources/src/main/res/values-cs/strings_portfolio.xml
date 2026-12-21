@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: Tab, leere Ansicht, Einschalten, Sperre -->
+    <string name="app_lock_unavailable">V tomto zařízení není nastaven zámek obrazovky. Nejprve ho nastav v nastavení systému.</string>
+    <string name="app_lock_unlock">Odemknout</string>
+    <!-- ⋯ › «Portfolio leeren» (rot, mit Rückfrage) und Banner nach dem Wischen auf einer Transaktion -->
+    <string name="portfolio_clear">Vyprázdnit portfolio</string>
+    <plurals name="portfolio_clear_confirm_count">
+        <item quantity="one">Smazat %d transakci? Sledované adresy zůstanou. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="few">Smazat všechny %d transakce? Sledované adresy zůstanou. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="many">Smazat všechny transakce (%d)? Sledované adresy zůstanou. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="other">Smazat všech %d transakcí? Sledované adresy zůstanou. Hned poté to můžeš vrátit zpět.</item>
+    </plurals>
+    <string name="portfolio_empty_action">Zadat první nákup</string>
+    <string name="portfolio_empty_address">Jen sledovat adresu peněženky</string>
+    <string name="portfolio_empty_csv">Koupeno na burze? Importovat soubor</string>
+    <string name="portfolio_empty_example_plain">Příklad: %1$s BTC koupeno 1. března. Aplikace pak ukáže, kolik má dnes hodnotu a zda jsi v plusu, nebo v minusu – uloženo jen v tomto zařízení.</string>
+    <string name="portfolio_empty_title">Zatím žádné transakce</string>
+    <string name="portfolio_enable_ask_text">Transakce je uložená. Karta Portfolio ukazuje tvůj stav a jeho hodnotu.</string>
+    <string name="portfolio_enable_ask_title">Zapnout kartu Portfolio?</string>
+    <string name="portfolio_enable_later_hint">Transakce uložena. Kartu Portfolio zapneš v Nastavení › Portfolio.</string>
+    <string name="portfolio_enabled_banner">Portfolio zapnuto – najdeš ho na kartě Portfolio.</string>
+    <string name="portfolio_lock_reason">Odemknout portfolio</string>
+    <string name="portfolio_locked_text">Odemkni ho a uvidíš své pozice a hodnoty.</string>
+    <string name="portfolio_locked_title">Portfolio je zamčené</string>
+    <string name="portfolio_setting_hint">Volitelné: zaznamenávej nákupy a prodeje a sleduj hodnotu a zisk/ztrátu na samostatné kartě.</string>
+    <!-- Status-Pille wie in der Merkliste: Kurse älter als die Frische-Schwelle, Gerät online. Offline: offline_status_since, alles aktuell: watchlist_all_fresh -->
+    <string name="portfolio_status_stale">Zastaralé · stav %1$s</string>
+    <plurals name="portfolio_system_restore_invalid">
+        <item quantity="one">%d položka ze systémové zálohy byla neplatná a nebyla obnovena.</item>
+        <item quantity="few">%d položek ze systémové zálohy bylo neplatných a nebyly obnoveny.</item>
+        <item quantity="many">%d položek ze systémové zálohy bylo neplatných a nebyly obnoveny.</item>
+        <item quantity="other">%d položek ze systémové zálohy bylo neplatných a nebyly obnoveny.</item>
+    </plurals>
+    <string name="portfolio_title">Portfolio</string>
+    <string name="portfolio_unassigned_fee">Poplatek nepřiřazen – pořizovací cena neznámá: %1$s</string>
+    <string name="portfolio_updated">Kurzy z %1$s</string>
+
+    <!-- Portfolio: Gesamtwert-Kopf (Heute · 7 T · Gesamt) und Aufteilung -->
+    <string name="portfolio_allocation_other">Ostatní</string>
+    <string name="portfolio_allocation_title">Rozložení</string>
+    <string name="portfolio_card_details">Podrobnosti</string>
+    <!-- Screenreader, Kennzahl ohne Wert; %1$s Beschriftung (z. B. «7 Tage») -->
+    <string name="portfolio_card_figure_none_a11y">%1$s: zatím není k dispozici</string>
+    <string name="portfolio_card_hints_count">Poznámky (%1$d)</string>
+    <string name="portfolio_card_today">Dnes</string>
+    <!-- Gesamt = Gewinn/Verlust seit Kauf (unrealisiert) -->
+    <string name="portfolio_card_total">Celkem</string>
+    <string name="portfolio_hide_amounts">Skrýt částky</string>
+    <string name="portfolio_hide_amounts_hint">Zobrazí částky a hodnoty v portfoliu, ve widgetu portfolia, na hodinkách a v upozorněních portfolia jako ••• – procenta zůstanou viditelná.</string>
+    <string name="portfolio_invested">Pořizovací cena</string>
+    <string name="portfolio_total_no_fx">Chybí směnný kurz pro %1$s – částky v USDT</string>
+    <string name="portfolio_total_value">Celková hodnota</string>
+    <string name="portfolio_value">Hodnota</string>
+
+    <!-- Portfolio: Bestand, offene Positionen, Durchschnittspreis -->
+    <string name="portfolio_avg_and_now">Prům. %1$s · nyní %2$s</string>
+    <string name="portfolio_avg_only">Prům. %1$s</string>
+    <string name="portfolio_avg_open_lots">Prům. pořizovací cena držených mincí</string>
+    <string name="portfolio_avg_partial">Prům. z %1$s s nákupní cenou</string>
+    <string name="portfolio_avg_price">Prům. nákupní cena</string>
+    <string name="portfolio_avg_price_hint">Prům. nákupní cena: průměr všech nákupů vážený množstvím. Prodeje se oceňují tímto průměrem.</string>
+    <plurals name="portfolio_closed">
+        <item quantity="one">Uzavřená pozice (%1$d)</item>
+        <item quantity="few">Uzavřené pozice (%1$d)</item>
+        <item quantity="many">Uzavřené pozice (%1$d)</item>
+        <item quantity="other">Uzavřené pozice (%1$d)</item>
+    </plurals>
+    <string name="portfolio_fifo_hint">FIFO: prodeje berou nejdřív tvé nejstarší mince. Prům. = zbývající pořizovací cena ÷ množství s nákupní cenou.</string>
+    <string name="portfolio_holdings">Držba</string>
+    <string name="portfolio_lost_fee_cost">Pořizovací cena síťového poplatku bez zaplaceného lotu: %1$s</string>
+    <string name="portfolio_open_lots">Otevřené nákupní loty (%1$d)</string>
+    <string name="portfolio_open_lots_avg">S nákupní cenou (Ø)</string>
+    <string name="portfolio_open_lots_no_cost">Bez nákupní ceny</string>
+    <string name="portfolio_open_lots_without_price">bez nákupní ceny</string>
+    <string name="portfolio_realized">Realizovaný zisk/ztráta</string>
+    <string name="portfolio_unrealized">Nerealizovaný zisk/ztráta</string>
+    <string name="portfolio_unrealized_without_unpriced">bez %1$s bez nákupní ceny</string>
+    <string name="portfolio_withdrawn_gain">Vybráno: %1$s (změna hodnoty do výběru)</string>
+
+    <!-- Portfolio: Kurse und Umrechnung -->
+    <string name="portfolio_convert_to">Přepočítat na</string>
+    <string name="portfolio_convert_to_value">Přepočítat na: %1$s</string>
+    <string name="portfolio_current_missing">Žádný aktuální kurz pro %1$s</string>
+    <string name="portfolio_current_price">Aktuální kurz</string>
+    <string name="portfolio_price_missing">Chybí cena</string>
+    <string name="portfolio_price_missing_hint">U některých nákupů chybí cena. Doplň nákupní cenu a uvidíš zisk/ztrátu.</string>
+    <string name="portfolio_price_source">Kurzy: Binance · USDT za tržní kurz</string>
+    <string name="portfolio_price_source_routes">Kurzy: %1$s, jinak Binance · USDT za tržní kurz</string>
+    <string name="portfolio_price_unavailable">Kurz teď není k dispozici</string>
+    <string name="portfolio_price_unchecked">Cena neověřena</string>
+    <string name="portfolio_price_no_market">Bez trhu</string>
+    <string name="portfolio_price_via_base">≈ kurz %1$s (přemostěný/zabalený)</string>
+    <string name="portfolio_usdt_as_usd">USDT přepočteno tržním kurzem v USD</string>
+    <string name="portfolio_usdt_assumed">Chybí dolarový kurz USDT – počítáno jako 1 americký dolar</string>
+
+    <!-- Portfolio: Transaktionen erfassen und bearbeiten -->
+    <string name="portfolio_add_from_watch">Přidat do portfolia</string>
+    <string name="portfolio_add_tx">Zaznamenat transakci</string>
+    <string name="portfolio_buy">Nákup</string>
+    <string name="portfolio_coin">Mince</string>
+    <string name="portfolio_coin_invalid">Zadej symbol</string>
+    <string name="portfolio_coin_search">Hledat symbol, např. BTC</string>
+    <string name="portfolio_discard_confirm">Zahodit</string>
+    <string name="portfolio_discard_keep">Pokračovat v úpravách</string>
+    <string name="portfolio_discard_title">Zahodit změny?</string>
+    <string name="portfolio_edit_tx">Upravit transakci</string>
+    <string name="portfolio_invalid">Zadej platné číslo větší než 0.</string>
+    <string name="number_ambiguous">Nejasné: %1$s, nebo %2$s? Napiš jednu z obou podob.</string>
+    <string name="portfolio_oversold">Prodeje převyšují držené množství – zkontroluj transakce.</string>
+    <string name="portfolio_sell">Prodej</string>
+    <string name="portfolio_sell_exceeds">Více, než držíš (%1$s)</string>
+    <string name="portfolio_sell_exceeds_fee">Množství s poplatkem je víc než tvůj stav (%1$s)</string>
+    <string name="portfolio_sell_exceeds_wallet">Víc než tvůj stav v %2$s (%1$s)</string>
+    <string name="portfolio_transactions">Transakce</string>
+    <string name="portfolio_tx_acquired_date">Původní datum nákupu (nepovinné)</string>
+    <string name="portfolio_tx_acquired_date_hint">Pro dobu držení v daňovém exportu</string>
+    <string name="portfolio_tx_amount">Množství</string>
+    <string name="portfolio_tx_coin_fee">Poplatek v minci (nepovinné)</string>
+    <string name="portfolio_tx_date">Datum</string>
+    <string name="portfolio_tx_delete_confirm">Tato transakce bude z portfolia odstraněna.</string>
+    <string name="portfolio_tx_delete_title">Smazat transakci?</string>
+    <string name="portfolio_tx_deposit">Vklad</string>
+    <string name="portfolio_tx_entry_currency">Zadat v</string>
+    <string name="portfolio_tx_explain_deposit">Stav bez obchodu, např. dřívější mince</string>
+    <string name="portfolio_tx_explain_gift">Coiny opustí držbu jako výběr – zcizení v tržní hodnotě jen tam, kde země takto daní dary (UK, CA, AU)</string>
+    <string name="portfolio_tx_explain_payment">Zaplaceno za zboží nebo služby – zcizení v tržní hodnotě jako prodej, bez přijetí peněz</string>
+    <string name="portfolio_tx_explain_reward">Pořizovací cena = tržní hodnota při přijetí</string>
+    <string name="portfolio_tx_explain_swap">Mince za minci: prodej odevzdané, nákup přijaté mince</string>
+    <string name="portfolio_tx_explain_transfer">Žádný zisk – pořizovací cena se přesouvá s mincemi</string>
+    <string name="portfolio_tx_explain_withdrawal">Stav opouští portfolio – žádný prodej, žádný zisk</string>
+    <string name="portfolio_tx_fee_consumes_amount">Poplatek je stejně velký jako přijaté množství – nic by nezůstalo.</string>
+    <string name="portfolio_tx_fees_toggle">Poplatky</string>
+    <string name="portfolio_tx_fiat_converted">≈ %1$s v kurzu z %2$s</string>
+    <string name="portfolio_tx_fiat_loading">Načítám směnný kurz…</string>
+    <string name="portfolio_tx_fiat_no_fx">Pro tento den chybí směnný kurz – zadej částku v USDT.</string>
+    <string name="portfolio_tx_gift">Dar</string>
+    <string name="portfolio_tx_gift_price_hint">V USDT. Prázdné = závěrečný kurz dne (odhad).</string>
+    <string name="portfolio_tx_gift_spouse">Manželovi / partnerovi</string>
+    <string name="portfolio_tx_gift_spouse_hint">Spojené království a Kanada: bez zisku a bez ztráty – partner převezme tvou pořizovací cenu. Ostatní země to ignorují.</string>
+    <string name="portfolio_tx_market_value">Tržní hodnota za coin</string>
+    <string name="portfolio_tx_more_buy">Poplatek, burza, poznámka</string>
+    <string name="portfolio_tx_network_fee">Síťový poplatek v minci (nepovinné)</string>
+    <string name="portfolio_tx_note">Poznámka (volitelné)</string>
+    <string name="portfolio_tx_payment">Zaplaceno</string>
+    <string name="portfolio_tx_price">Cena za minci</string>
+    <string name="portfolio_tx_price_hint">V USDT. Nech prázdné, pokud nevíš.</string>
+    <string name="portfolio_tx_price_historic">Ověřená denní uzavírací cena z %1$s – v případě potřeby uprav</string>
+    <string name="portfolio_tx_price_invalid">Zadej platné číslo (0 nebo více), nebo pole nech prázdné.</string>
+    <string name="portfolio_tx_price_past_hint">Zadej cenu ze dne obchodu – nech prázdné, pokud ji neznáš</string>
+    <string name="portfolio_tx_price_receipt_hint">V USDT. Prázdné = stav bez pořizovací ceny.</string>
+    <string name="portfolio_tx_price_zero">Cena 0 není u importovaných transakcí možná – nech prázdné pro tržní cenu</string>
+    <string name="portfolio_tx_removed">Transakce smazána</string>
+    <string name="portfolio_tx_reward">Odměna</string>
+    <string name="portfolio_tx_save_failed">Transakci se nepodařilo uložit. Tvoje údaje tu zůstaly – zkus to znovu.</string>
+    <string name="portfolio_tx_swap">Směna</string>
+    <string name="portfolio_tx_swap_fee_received">Poplatek v %1$s: snižuje přijaté množství, cena není potřeba.</string>
+    <string name="portfolio_tx_swap_from">Směna z %1$s</string>
+    <string name="portfolio_tx_swap_given_amount">Odevzdané množství</string>
+    <string name="portfolio_tx_swap_given_coin">Odevzdaná mince</string>
+    <string name="portfolio_tx_swap_received_amount">Přijaté množství</string>
+    <string name="portfolio_tx_swap_received_coin">Přijatá mince</string>
+    <string name="portfolio_tx_swap_same_coin">Zvol jinou minci než odevzdanou</string>
+    <string name="portfolio_tx_swap_to">Směna na %1$s</string>
+    <string name="portfolio_tx_swap_value">Hodnota směny (nepovinné)</string>
+    <string name="portfolio_tx_swap_value_hint">Celková hodnota. Prázdné = neznámá – zisk zůstane neúplný (s USDT ve směně automaticky).</string>
+    <string name="portfolio_tx_third_fee_amount">Množství poplatku</string>
+    <string name="portfolio_tx_third_fee_coin">Mince poplatku</string>
+    <string name="portfolio_tx_third_fee_incomplete">Bez ceny se poplatek nezapočítá do pořizovací ceny ani výnosu; daňový export takové prodeje označí.</string>
+    <string name="portfolio_tx_third_fee_price">Cena za minci poplatku (nepovinné)</string>
+    <string name="portfolio_tx_third_fee_toggle">Poplatek v jiné minci</string>
+    <string name="portfolio_tx_total">Celkem: %1$s</string>
+    <string name="portfolio_tx_transfer">Převod</string>
+    <string name="portfolio_tx_transfer_from">Odkud (nepovinné)</string>
+    <string name="portfolio_tx_transfer_to">Kam (nepovinné)</string>
+    <string name="portfolio_tx_transfer_to_hint">Burza nebo peněženka – od teď oceňováno tam.</string>
+    <string name="portfolio_tx_type_select">Typ: %1$s</string>
+    <string name="portfolio_tx_value_received">Hodnota za minci při přijetí (nepovinné)</string>
+    <string name="portfolio_tx_withdrawal">Výběr</string>
+    <string name="portfolio_tx_withdrawal_gift_hint">Darováno nebo jím zaplaceno? Zapiš jako ‹Dar› nebo ‹Zaplaceno› – podle země je to daňově prodej.</string>
+    <string name="portfolio_tx_withdrawal_price_hint">Nepovinné: tržní hodnota v USDT, jen pro historii (prázdné = denní kurz). Mince vždy odcházejí za pořizovací cenu.</string>
+    <string name="portfolio_wallet_did_you_mean">Myslel jsi %1$s? Jiný zápis se počítá jako samostatná peněženka.</string>
+    <string name="portfolio_wallet_shortfall">Stav v %1$s nestačí – chybí převod?</string>
+
+    <!-- Portfolio: Wertverlauf (Zeitraum, Vergleich Währung | USDT, Währungseffekt) -->
+    <!-- Höchster Tageswert des Zeitraums am Punkt («Hoch 12’345») -->
+    <string name="portfolio_chart_high">Max. %1$s</string>
+    <string name="portfolio_compare">Porovnání</string>
+    <!-- Umschalter «Vergleich», Screenreader: %1$s Währung -->
+    <string name="portfolio_compare_a11y">Porovnat %1$s a USDT v procentech</string>
+    <!-- %1$s Zeitraum, %2$s Währung, %3$s und %4$s Satz aus a11y_change_up/down/flat -->
+    <string name="portfolio_compare_chart_a11y">Porovnání v procentech, %1$s: %2$s %3$s, USDT %4$s</string>
+    <!-- %1$s Prozentpunkte mit Vorzeichen («−5.10%»): Veränderung in der Währung minus in USDT -->
+    <string name="portfolio_currency_effect">Měnový efekt: %1$s</string>
+    <!-- «Seit 1. Kauf» beginnt frühestens beim ersten Tag mit Kursdaten -->
+    <string name="portfolio_history_capped_data_start">Údaje o cenách sahají jen do srpna 2017 — průběh začíná tam.</string>
+    <string name="portfolio_history_chip_since_first">Od nákupu</string>
+    <string name="portfolio_history_collapse">Skrýt vývoj hodnoty</string>
+    <string name="portfolio_history_converted">Přepočteno dnešním kurzem</string>
+    <string name="portfolio_history_expand">Zobrazit vývoj hodnoty</string>
+    <string name="portfolio_history_gain_a11y">Hodnota %1$s. Zisk/ztráta, %2$s: %3$s</string>
+    <string name="portfolio_history_gain_label">Zisk/ztráta</string>
+    <!-- Umschalter, Screenreader: %1$s Währung («CHF») oder «USDT» -->
+    <string name="portfolio_history_in_a11y">Hodnota v %1$s</string>
+    <string name="portfolio_history_incl_fx">Vč. směnného kurzu</string>
+    <string name="portfolio_history_incl_withdrawn">Vč. změny hodnoty vybraných mincí</string>
+    <string name="portfolio_history_includes_trades">Zahrnuje nákupy a prodeje v tomto období</string>
+    <string name="portfolio_history_loading">Načítání vývoje hodnoty</string>
+    <string name="portfolio_history_period_1y">1 rok</string>
+    <string name="portfolio_history_period_30d">30 dní</string>
+    <string name="portfolio_history_period_7d">7 dní</string>
+    <string name="portfolio_history_period_7d_currency">7 dní (%1$s)</string>
+    <string name="portfolio_history_period_since_first">od prvního nákupu</string>
+    <string name="portfolio_history_pnl_needs_prices">Pro zisk/ztrátu chybí nákupní ceny – doplň je v transakcích.</string>
+    <string name="portfolio_history_pnl_without">Zisk/ztráta bez %1$s (chybí cena)</string>
+    <string name="portfolio_history_range_1y">1 R</string>
+    <string name="portfolio_history_range_30d">30 D</string>
+    <string name="portfolio_history_range_7d">7 D</string>
+    <string name="portfolio_history_range_a11y">Zobrazit vývoj za %1$s</string>
+    <string name="portfolio_history_range_since_first">Od 1. nákupu</string>
+    <string name="portfolio_history_scaled">Historie %1$s: historie Binance přepočtená na cenu burzy</string>
+    <string name="portfolio_history_title">Vývoj hodnoty</string>
+    <string name="portfolio_history_today">Dnes</string>
+    <string name="portfolio_history_too_short">Vývoj začíná po tvém prvním celém dni.</string>
+    <string name="portfolio_history_unavailable">Vývoj teď není k dispozici.</string>
+    <string name="portfolio_history_utc_days">Dny v UTC (denní svíčky)</string>
+    <string name="portfolio_history_without_matching">Bez %1$s (žádné odpovídající denní ceny)</string>
+    <string name="portfolio_history_entry">Vstup od první denní ceny: %1$s (dříve žádné denní ceny)</string>
+    <string name="portfolio_period_rewards">Odměny +%1$s (mimo zisk)</string>
+    <string name="portfolio_period_scaled">7 D/1 R pro %1$s: historie Binance přepočtená na cenu burzy</string>
+
+    <!-- Portfolio-Alarm («Portfolio-Wert») -->
+    <string name="portfolio_alarm_action">Alarm</string>
+    <!-- %1$s = Währung, z. B. CHF -->
+    <string name="portfolio_alarm_amount">Částka (%1$s)</string>
+    <string name="portfolio_alarm_hint">Kontroluje se po každé aktualizaci. Jako alarmy: upozorní při překročení hranice a znovu až poté, co se hodnota vrátí.</string>
+    <string name="portfolio_alarm_kind_above">Portfolio nad částkou</string>
+    <string name="portfolio_alarm_kind_below">Portfolio pod částkou</string>
+    <string name="portfolio_alarm_kind_down">Portfolio klesá</string>
+    <string name="portfolio_alarm_kind_up">Portfolio roste</string>
+    <!-- %1$s = Betrag mit Währung (oder •••) -->
+    <string name="portfolio_alarm_sentence_above">Portfolio nad %1$s</string>
+    <string name="portfolio_alarm_sentence_below">Portfolio pod %1$s</string>
+    <string name="portfolio_alarm_sentence_down">Portfolio kleslo o %1$s (%2$s)</string>
+    <!-- %1$s = Prozent, %2$s = Basis der %-Änderung kurz (24h, heute …) -->
+    <string name="portfolio_alarm_sentence_up">Portfolio vzrostlo o %1$s (%2$s)</string>
+    <string name="portfolio_alarm_title">Alarm „hodnota portfolia“</string>
+
+    <!-- Gebühr, Börse und Gewinn/Verlust einer Position -->
+    <string name="ledger_exchange">Burza (nepovinné)</string>
+    <string name="ledger_exchange_failed">%1$s: teď není kurz z %2$s – oceněno podle Binance.</string>
+    <string name="ledger_exchange_hint">Mince se oceňuje kurzem této burzy (jinak Binance). Vývoj, 7 D a 1 R: denní kurzy Binance, přepočtené.</string>
+    <string name="ledger_exchange_retired">%1$s: %2$s už neposkytuje ceny – oceněno podle Binance.</string>
+    <string name="ledger_exchange_retired_hint">%1$s už neposkytuje ceny – mince se oceňuje kurzem z Binance.</string>
+    <string name="ledger_exchange_mixed">%1$s: zadáno více burz – oceněno podle Binance. Přesunuté mince? Zapiš to jako „Převod“.</string>
+    <string name="ledger_exchange_none">Žádná (Binance)</string>
+    <string name="ledger_fee">Poplatek (nepovinné)</string>
+    <string name="ledger_fee_coin">Mince</string>
+    <string name="ledger_fee_hint">V USDT zvyšuje pořizovací cenu (prodej: snižuje výnos), v minci snižuje množství.</string>
+    <string name="ledger_fee_line">Poplatek %1$s</string>
+    <string name="ledger_fifo_cost_note">Od nákupu: cena podle FIFO vč. poplatků (nejstarší mince se prodávají první).</string>
+    <string name="ledger_gain_info">Dnes, 7 D, 1 R: změna hodnoty za období – nákupy a prodeje se nepočítají jako zisk. Od nákupu: aktuální hodnota minus pořizovací cena (průměrná cena vč. poplatků) mincí, které stále držíš.</string>
+    <string name="ledger_gain_info_a11y">Jak se počítá zisk a ztráta</string>
+    <string name="ledger_gain_info_fifo">Dnes, 7 D, 1 R: změna hodnoty za období – nákupy a prodeje se nepočítají jako zisk. Od nákupu: aktuální hodnota minus pořizovací cena (FIFO vč. poplatků) mincí, které stále držíš.</string>
+    <string name="ledger_gain_title">Zisk/ztráta</string>
+    <string name="ledger_more_toggle">Poplatek a burza</string>
+    <string name="ledger_partial_cost">„Od nákupu“ počítá jen část s nákupní cenou – bez %1$s bez nákupní ceny.</string>
+    <string name="ledger_period_without">Dnes / 7 D / 1 R bez %1$s – chybí odpovídající počáteční kurz.</string>
+    <string name="ledger_since_purchase_currency">Od nákupu (%1$s)</string>
+    <string name="ledger_since_purchase_spoken">Zisk/ztráta od nákupu, zatím neprodáno</string>
+    <plurals name="ledger_without_cost">
+        <item quantity="one">Bez %1$d mince bez nákupní ceny (%2$s) – doplň cenu, aby se započítala.</item>
+        <item quantity="few">Bez %1$d mincí bez nákupní ceny (%2$s) – doplň ceny, aby se započítaly.</item>
+        <item quantity="many">Bez %1$d mince bez nákupní ceny (%2$s) – doplň ceny, aby se započítaly.</item>
+        <item quantity="other">Bez %1$d mincí bez nákupní ceny (%2$s) – doplň ceny, aby se započítaly.</item>
+    </plurals>
+
+    <!-- USDT-Einbruch, DEX-Liquidität, Kraken-CSV, gebrückte Stablecoins -->
+    <string name="portfolio_usdt_break">Propad USDT – trh na %1$s USD</string>
+    <string name="portfolio_usdt_via_usdc">Dolarový kurz USDT přes USDC/USDT – když USDC klesne, tato hodnota nesedí</string>
+    <string name="portfolio_amount_bridged_stable">≈ vč. %1$s (přemostěno)</string>
+
+    <string name="portfolio_tx_interest">Úrok (půjčování)</string>
+    <string name="portfolio_tx_interest_hint">Počítá se jako příjem při připsání (Rakousko). U odměn ze stakingu a airdropů nech vypnuté.</string>
+    <string name="app_lock_no_screen_lock">Pro otevření portfolia nastav zámek obrazovky.</string>
+    <string name="app_lock_turn_off_action">Vypnout zámek portfolia</string>
+    <string name="app_lock_turn_off_confirm_title">Vypnout zámek portfolia?</string>
+    <string name="app_lock_turn_off_confirm_message">Bez zámku obrazovky nelze portfolio odemknout. Po vypnutí aplikace zobrazí portfolio opět bez dotazu. Až nastavíš zámek obrazovky, můžeš zámek znovu zapnout v Nastavení.</string>
+
+    <!-- Hinweis der Gesamtkarte: «Seit Kauf» und Einstand in der Anzeigewährung zum Devisenkurs des Kauftags (PortfolioCostFx); %1$s = Währung -->
+    <string name="ledger_cost_fx_note">„Od nákupu“ a pořizovací cena v %1$s: pořizovací cena podle kurzu dne nákupu, hodnota podle dnešního kurzu.</string>
+    <!-- Hinweis: Coins ohne Devisenkurs am Kauftag fehlen in «Seit Kauf» und Einstand; %1$s = Coins -->
+    <string name="ledger_cost_fx_missing">Chybí měnový kurz pro den nákupu (chybí v „Od nákupu“ a pořizovací ceně): %1$s</string>
+    <!-- Hinweis: Kauftage ohne USDT/USD-Tagesschluss mit USDT = 1 umgerechnet -->
+    <string name="ledger_cost_fx_usdt_assumed">Pořizovací cena ve dnech nákupu bez dolarového kurzu USDT počítána jako 1 americký dolar za USDT.</string>
+
+    <!-- Wertverlauf: eigene Börse nicht erreichbar, Chart aus einem älteren Stand; %1$s = Zeit dieses Stands -->
+    <string name="portfolio_history_as_of">Stav k %1$s – burza je nedostupná</string>
+
+    <!-- Wertverlauf, Hinweis unter dem Chart: Coins, die Binance nicht führt (oder Binance nicht erreichbar), mit Tageskursen einer anderen Börse der App, geprüft auf denselben Token; %1$s = «Kraken (PEPE); Bybit (XYZ)» -->
+    <string name="portfolio_history_chain_sources">Denní ceny: %1$s (místo Binance)</string>
+
+    <string name="portfolio_footer_short">Pracovní pomůcka, nejde o daňové ani investiční poradenství. Ochrana údajů: Nastavení › O aplikaci › Zásady ochrany osobních údajů.</string>
+
+    <!-- Portfolio: ganzen Coin löschen (Wischen bzw. Screenreader «Löschen»). Titel der Rückfrage, %1$s = Coin-Kürzel -->
+    <string name="portfolio_coin_delete_title">Smazat všechny transakce %1$s?</string>
+    <!-- Text der Rückfrage, %d = Zahl der Transaktionen, die mit dem Coin gelöscht werden (Tausch zählt bei beiden Coins) -->
+    <plurals name="portfolio_coin_delete_confirm">
+        <item quantity="one">Odstraní se %d transakce. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="few">Odstraní se %d transakce. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="many">Odstraní se %d transakce. Hned poté to můžeš vrátit zpět.</item>
+        <item quantity="other">Odstraní se %d transakcí. Hned poté to můžeš vrátit zpět.</item>
+    </plurals>
+    <!-- Zusatz der Rückfrage: Transaktionen anderer Coins mit Gebühr in diesem Coin verlieren diese Gebühr, %1$s = Coin-Kürzel, %2$d = Zahl -->
+    <string name="portfolio_coin_delete_fee_refs">Poplatky placené v %1$s budou odebrány i z jiných transakcí: %2$d.</string>
+    <!-- Banner nach dem Löschen (mit «Rückgängig»), %1$s = Coin-Kürzel, %2$d = Zahl der gelöschten Transaktionen -->
+    <plurals name="portfolio_coin_removed">
+        <item quantity="one">%1$s odebráno z portfolia (%2$d transakce)</item>
+        <item quantity="few">%1$s odebráno z portfolia (%2$d transakce)</item>
+        <item quantity="many">%1$s odebráno z portfolia (%2$d transakce)</item>
+        <item quantity="other">%1$s odebráno z portfolia (%2$d transakcí)</item>
+    </plurals>
+    <plurals name="portfolio_cleared">
+        <item quantity="one">Odstraněna %d transakce</item>
+        <item quantity="few">Odstraněny %d transakce</item>
+        <item quantity="many">Odstraněno %d transakce</item>
+        <item quantity="other">Odstraněno %d transakcí</item>
+    </plurals>
+    <plurals name="portfolio_address_remove_lots">
+        <item quantity="one">Odstraní se také %d položka.</item>
+        <item quantity="few">Odstraní se také %d položky.</item>
+        <item quantity="many">Odstraní se také %d položky.</item>
+        <item quantity="other">Odstraní se také %d položek.</item>
+    </plurals>
+    <plurals name="portfolio_address_remove_lots_history">
+        <item quantity="one">Odstraní se také %d položka a historie zůstatku.</item>
+        <item quantity="few">Odstraní se také %d položky a historie zůstatku.</item>
+        <item quantity="many">Odstraní se také %d položky a historie zůstatku.</item>
+        <item quantity="other">Odstraní se také %d položek a historie zůstatku.</item>
+    </plurals>
+    <string name="portfolio_address_remove_history">Odstraní se také historie zůstatku.</string>
+
+    <!-- Portfolio: Änderung nicht geschrieben (Fehler, nicht gesperrt) – Banner/Hinweis statt «entfernt» -->
+    <string name="portfolio_write_failed">Nepodařilo se uložit – zkus to prosím znovu</string>
+
+    <!-- Portfolio-Alarm mit ungültiger Schwelle («fällt um ≥ 100 %», aus einer Sicherung): Hinweis in der Alarm-Übersicht – Portfolio-Alarme haben keinen Bearbeiten-Dialog, darum löschen und neu anlegen (statt alarm_threshold_invalid_fix) -->
+    <string name="portfolio_alarm_threshold_invalid_recreate">Neplatná hranice – alarm smaž a vytvoř znovu</string>
+</resources>

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">Експорт на звітну дату…</string>
+    <string name="portfolio_tax_worksheet_action">Робочий документ…</string>
+    <string name="portfolio_export_address_unobserved">адреса в цю дату не відстежувалася – не враховано</string>
+    <string name="portfolio_export_button">Експортувати CSV</string>
+    <string name="portfolio_export_col_amount">Кількість</string>
+    <string name="portfolio_export_col_coin">Монета</string>
+    <string name="portfolio_export_col_note">Примітка</string>
+    <string name="portfolio_export_col_price">Ціна USDT</string>
+    <string name="portfolio_export_col_rate">Курс USDT→%1$s</string>
+    <string name="portfolio_export_col_value">Вартість USDT</string>
+    <string name="portfolio_export_col_value_cur">Вартість %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># Звітна дата %1$s, валюта %2$s, курс на %3$s</string>
+    <string name="portfolio_export_currency">Валюта: %1$s</string>
+    <string name="portfolio_export_date">Звітна дата</string>
+    <string name="portfolio_export_done">Експорт збережено</string>
+    <string name="portfolio_export_estv_note">Для податку на майно діють офіційні курси на кінець року з курсового листа ESTV %1$s (якщо вказані): %2$s</string>
+    <string name="portfolio_export_failed">Помилка експорту</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">Помилка експорту: не вдалося записати файл – місця збереження більше немає або воно захищене від запису</string>
+    <string name="portfolio_export_failed_prices">Помилка експорту: немає цін – немає з\'єднання або біржа не відповідає</string>
+    <string name="portfolio_export_from_address">з адреси – без ціни купівлі</string>
+    <string name="portfolio_export_hint">Активи на кінець вибраного дня, оцінені за ціною закриття дня (UTC) в USDT і перераховані за референсним курсом ЄЦБ на цей день. Валюту можна змінити в «Перерахувати в».</string>
+    <string name="portfolio_export_incomplete">неповні дані</string>
+    <string name="portfolio_export_no_fx">немає курсу</string>
+    <string name="portfolio_export_no_price">немає ціни</string>
+    <string name="portfolio_export_running">Завантаження історичних цін…</string>
+    <string name="portfolio_export_title">Експорт на звітну дату</string>
+    <string name="portfolio_export_today_hint">Сьогоднішній день ще не завершився: замість ціни закриття використовується поточний курс.</string>
+    <string name="portfolio_export_total">Разом</string>
+    <string name="portfolio_export_unchecked">не перевірено (немає відповідної ціни)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">фіктивний збиток (superficial loss) – додано до скоригованої вартості (ACB)</string>
+    <string name="tax_export_at_wallet_note">Австрія: ковзна середня за монетою та гаманцем (біржею) – перекази між гаманцями переносять вартість купівлі – винагороди з вартістю придбання 0 – нові активи без комісій (не вираховуються) – відсотки від лендингу за вартістю під час отримання (дохід за ставкою 27,5 відсотка).</string>
+    <string name="tax_export_avg_cost_rates">вартість купівлі за курсами дат купівлі (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">Податок на майно не розраховано – курсовий лист ESTV: %1$s</string>
+    <string name="tax_export_col_acquired">Дата купівлі</string>
+    <string name="tax_export_col_adjustment">Невідрахований збиток %1$s</string>
+    <string name="tax_export_col_cost">Вартість купівлі %1$s</string>
+    <string name="tax_export_col_date">Дата</string>
+    <string name="tax_export_col_days">Строк володіння (дні)</string>
+    <string name="tax_export_col_gain">Прибуток %1$s</string>
+    <string name="tax_export_col_gross">Ціна до комісій %1$s</string>
+    <string name="tax_export_col_long_term">володіння &gt; 1 року</string>
+    <string name="tax_export_col_portfolio_value">Вартість портфеля %1$s</string>
+    <string name="tax_export_col_proceeds">Виручка %1$s</string>
+    <string name="tax_export_col_sold">Дата продажу</string>
+    <string name="tax_export_cost_incomplete">загальна вартість придбання неповна</string>
+    <string name="tax_export_cost_missing">немає ціни купівлі</string>
+    <string name="tax_export_fee_consumed">Комісія поглинає все надходження</string>
+    <string name="tax_export_fee_leg">комісія в іншій монеті</string>
+    <string name="tax_export_fee_row">Комісія</string>
+    <string name="tax_export_fee_value_missing">без вартості комісії в третій монеті</string>
+    <string name="tax_export_gains">Реалізовані відчуження (CSV)</string>
+    <string name="tax_export_gains_title">Реалізовані відчуження %1$s</string>
+    <string name="tax_export_gift">Дарування</string>
+    <string name="tax_export_holdings_cutoff">Залишок на %1$s (CSV)</string>
+    <string name="tax_export_holdings_title">Залишок на %1$s</string>
+    <string name="tax_export_income">Доходи (CSV)</string>
+    <string name="tax_export_income_title">Доходи %1$s</string>
+    <string name="tax_export_info_template">Шаблон: %1$s · Метод: %2$s · Податковий рік: %3$s · Валюта: %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">вартість мережевої комісії без оплаченого лоту</string>
+    <string name="tax_export_match_pool">спільний пул за Section 104 (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">той самий день (HMRC)</string>
+    <string name="tax_export_match_thirty_day">правило 30 днів (HMRC)</string>
+    <string name="tax_export_method_change_warning">Метод або шаблон змінено? Попередні роки теж перераховуються – порівняй з уже поданою декларацією.</string>
+    <string name="tax_export_method_overridden">Шаблон рахує %1$s – не %2$s</string>
+    <string name="tax_export_new_holding">придбано з 01.03.2021</string>
+    <string name="tax_export_no">ні</string>
+    <string name="tax_export_old_holding">придбано до 01.03.2021</string>
+    <string name="tax_export_oversold">продано більше за записане</string>
+    <string name="tax_export_payment">Оплата криптовалютою</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">немає ціни продажу</string>
+    <string name="tax_export_proceeds_without_cost">Виручка без ціни купівлі</string>
+    <string name="tax_export_realized_differs">Податковий CSV може відрізнятися від «реалізовано» (податкові правила країни).</string>
+    <string name="tax_export_rule">&gt; 1 року: продано пізніше дати купівлі + 1 календарний рік. Дати за місцевим часом. Курси: денний курс ЄЦБ на день операції; якщо його немає — останній курс не більше ніж за 7 днів до того.</string>
+    <string name="tax_export_rules_date">Правила станом на: %1$s</string>
+    <string name="tax_export_rules_stale">Правила станом на %1$s – для %2$s ставки та пільги могли змінитися. Перевір значення.</string>
+    <string name="tax_export_spouse_gift">чоловіку/дружині/партнеру – без прибутку й збитку</string>
+    <string name="tax_export_summary">Річний підсумок %1$s (CSV)</string>
+    <string name="tax_export_swap">обмін</string>
+    <string name="tax_export_tax_year">Податковий рік</string>
+    <string name="tax_export_transfer_fee_info">Комісія за переказ в USDT/фіаті – не збиток, не у вартості купівлі, лише для довідки</string>
+    <string name="tax_export_unassigned_fee">комісію не розподілено – вартість невідома</string>
+    <string name="tax_export_usdt_usd_note">USDT перераховано за денним закриттям USDT/USD; без закриття 1 USD (позначено в рядку)</string>
+    <string name="tax_export_value_estimated">Вартість оцінено (закриття дня)</string>
+    <string name="tax_export_value_missing">немає вартості під час отримання</string>
+    <string name="tax_export_wallet">Гаманець: %1$s</string>
+    <string name="tax_export_wallet_unspecified">не вказано</string>
+    <string name="tax_export_withdrawal_fee">Комісія за виведення</string>
+    <string name="tax_export_withdrawal_fee_info">Комісія за виведення в USDT/фіаті – не збиток, лише для довідки</string>
+    <string name="tax_export_workpaper_disclaimer">Робочий документ – не податкова декларація і не податкова консультація</string>
+    <string name="tax_export_workpaper_title">Робочий документ</string>
+    <string name="tax_export_year_local_zone">Дати за місцевим часом (%1$s)</string>
+    <string name="tax_export_yes">так</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">Відсотки від лендингу (вартість під час отримання)</string>
+    <string name="tax_line_at_old_long">Придбано до 01.03.2021 – володіння &gt; 1 року: як правило, не оподатковується – перевір</string>
+    <string name="tax_line_at_rate">Спеціальна ставка 27,5 відсотка: нетто з придбаного з 01.03.2021 і проданого з 01.03.2022 + відсотки</string>
+    <string name="tax_line_au_discounted">Чистий приріст капіталу після збитків і знижки 50 відсотків</string>
+    <string name="tax_line_ca_taxable">Оподатковуваний приріст капіталу (частка включення 1/2)</string>
+    <string name="tax_line_ch_income">Винагороди наведено – порядок див. робочий документ ESTV</string>
+    <string name="tax_line_ch_private">Приріст капіталу в приватному майні: не розраховано – класифікація див. ESTV</string>
+    <string name="tax_line_ch_wealth">Податок на майно: не розраховується – CSV залишків використовує курс біржі × USD/CHF на 31.12 – податкові вартості: курсовий лист ESTV</string>
+    <string name="tax_line_de_long">Володіння &gt; 1 року: за § 23 EStG, як правило, не оподатковується – перевір</string>
+    <string name="tax_line_denied_loss">Невідраховані збитки (фіктивний збиток / superficial loss)</string>
+    <string name="tax_line_fr_outflow">Вибуття без продажу (виведення) – загальна вартість придбання зменшена пропорційно</string>
+    <string name="tax_line_fr_rate">Фіксована ставка 12,8 відсотка плюс соціальні внески (або шкала на вибір)</string>
+    <string name="tax_line_fr_threshold">Відчуження до 305 € на рік: як правило, звільнені (сума цін продажу) – перевір</string>
+    <string name="tax_line_gains">Прибуток</string>
+    <string name="tax_line_income">Доходи (винагороди за вартістю під час отримання)</string>
+    <string name="tax_line_jp_misc">Інші доходи (雑所得): чистий прибуток + доходи</string>
+    <string name="tax_line_long_net">Нетто – володіння &gt; 1 року</string>
+    <string name="tax_line_losses">Збитки</string>
+    <string name="tax_line_net">Чистий прибуток/збиток</string>
+    <string name="tax_line_new_net">Нетто – придбано з 01.03.2021, продано з 01.03.2022</string>
+    <string name="tax_line_old_long_net">Нетто – придбано до 01.03.2021 – володіння &gt; 1 року</string>
+    <string name="tax_line_old_short_net">Нетто – спекулятивні угоди (попередні правила): придбано до 01.03.2021 і володіння ≤ 1 року або продано до 01.03.2022</string>
+    <string name="tax_line_proceeds">Виручка</string>
+    <string name="tax_line_short_net">Нетто – володіння ≤ 1 року</string>
+    <string name="tax_line_transfer_fees">Комісії за переказ (власні гаманці)</string>
+    <string name="tax_line_uk_after_exempt">Чистий прибуток понад неоподатковувану суму (лише крипто)</string>
+    <string name="tax_line_uk_exempt">Річна неоподатковувана сума (Annual Exempt Amount) – діє для всіх відчужень разом, тут враховано повністю</string>
+    <string name="tax_line_us_terms">Короткостроково (≤ 1 року): звичайні ставки – довгостроково (&gt; 1 року): ставки на приріст капіталу</string>
+    <string name="tax_line_withdrawal_fees">Комісії за виведення</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">нижче порогу</string>
+    <string name="tax_de_col_item">Стаття</string>
+    <string name="tax_de_disclaimer">Орієнтир – не податкова декларація і не податкова консультація.</string>
+    <string name="tax_de_explain_below">До %1$s: нижче порогу (орієнтир).</string>
+    <string name="tax_de_explain_loss">Чистий збиток: податку на ці продажі немає. Збитки за § 23 EStG зараховуються лише проти прибутку від приватних продажів – у тому самому році або перенесенням на попередній рік і на наступні роки (§ 23 Abs. 3 / § 10d EStG). Зазнач збиток у податковій декларації щоб його зафіксували.</string>
+    <string name="tax_de_explain_reached">Від %1$s враховується вся сума (поріг звільнення – не відрахування).</string>
+    <string name="tax_de_explain_unknown">Неможливо перевірити: немає валютних курсів / цін купівлі або строків володіння.</string>
+    <string name="tax_de_income_limit">Поріг звільнення послуги (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">Пороги діють для всіх приватних продажів або послуг за рік разом – зокрема поза застосунком.</string>
+    <string name="tax_de_loading">Обчислення…</string>
+    <string name="tax_de_long_gains">Прибуток – володіння &gt; 1 року</string>
+    <string name="tax_de_long_losses">Збитки – володіння &gt; 1 року</string>
+    <string name="tax_de_loss">чистий збиток – зараховується лише проти прибутку від приватних продажів (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">Поріг звільнення приватні продажі (§ 23 EStG)</string>
+    <string name="tax_de_reached">поріг досягнуто – як правило, враховується вся сума – перевір</string>
+    <string name="tax_de_short_gains">Прибуток – володіння ≤ 1 року</string>
+    <string name="tax_de_short_losses">Збитки – володіння ≤ 1 року</string>
+    <string name="tax_de_unclassified">Без строку володіння</string>
+    <string name="tax_de_unknown">неможливо перевірити</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">Австрія</string>
+    <string name="tax_template_au">Австралія</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">Бета: правила країни спрощено, їх ще не перевірив податковий фахівець, перевір перед поданням податкової декларації. Бачиш помилку? Повідом про неї на %1$s – це допомагає всім.</string>
+    <string name="tax_template_ca">Канада</string>
+    <string name="tax_template_ch">Швейцарія</string>
+    <string name="tax_template_confirm_text">Бета, спрощені правила, транзакцій з інших платформ немає – перевір перед поданням декларації.</string>
+    <string name="tax_template_confirm_title">Податковий шаблон (бета)</string>
+    <string name="tax_template_current">Шаблон: %1$s · Метод: %2$s · Валюта: %3$s</string>
+    <string name="tax_template_de">Німеччина</string>
+    <string name="tax_template_fr">Франція</string>
+    <string name="tax_template_hint">Лише орієнтир: визначає метод / податковий рік і підсумок робочого документа. Картка «Портфель» лишається нейтральною – подарунки й комісії за перекази можуть відрізнятися від робочого документа.</string>
+    <string name="tax_template_jp">Японія</string>
+    <string name="tax_template_neutral">Нейтральний (усі країни)</string>
+    <string name="tax_template_suggestion">Пропозиція для твого регіону: %1$s</string>
+    <string name="tax_template_title">Податковий шаблон</string>
+    <string name="tax_template_uk">Велика Британія</string>
+    <string name="tax_template_us">США</string>
+    <string name="tax_template_use">Використати %1$s</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">Старі/нові активи – ковзна середня</string>
+    <string name="tax_method_ca_acb">Середня скоригована вартість (ACB – правило фіктивного збитку / superficial loss)</string>
+    <string name="tax_method_fr_pta">Загальна ціна придбання (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">Загальна середня (総平均法)</string>
+    <string name="tax_method_uk_pool">Спільний пул за Section 104 (Section 104 pool – той самий день / 30 днів)</string>
+    <string name="tax_note_at">Ковзна середня за монетою та гаманцем – не за всіма гаманцями разом (KryptowährungsVO § 2). Винагороди надходять до нових активів із вартістю придбання 0 (BMF: стейкінг / аірдропи) – файл доходів указує їх за вартістю під час отримання. Комісії не вираховуються для активів, придбаних з 01.03.2021 (§ 27a абз. 4 п. 2, § 20 абз. 2 EStG): вартість і виручка без комісій. Відсотки від лендингу (тип з імпорту CSV або нотатки) – дохід під час отримання за ставкою 27,5 відсотка, ця вартість лишається вартістю придбання.</string>
+    <string name="tax_note_at_staking">Стейкінг власних монет і аірдропи: вартість під час отримання для податку не важлива – за законом вартість придбання дорівнює 0 (§ 27b Abs. 2 EStG; BMF «Kryptowährungen»). Податок виникає лише під час продажу.</string>
+    <string name="tax_note_fr">Продажі й комісії в криптовалюті вважаються відчуженням – обмін відкладається. Комісія в криптовалюті під час продажу входить у ціну до комісій – інакше це окреме відчуження за її вартістю. Вартість портфеля за денними цінами закриття – якщо однієї немає вартість купівлі лишається порожньою.</string>
+    <string name="tax_note_network_fee">Мережева комісія в криптовалюті (переказ на власний гаманець, виведення) – це відчуження монет комісії за ринковою вартістю: прибуток або збиток лише за цими монетами, а не збиток на всю комісію (%1$s). Без указаної ціни – ціна закриття того самого дня (UTC); без ціни закриття виручка лишається порожньою.</string>
+    <string name="tax_note_specific_id">Конкретна ідентифікація (Specific Identification) не підтримується – діє FIFO (першим куплено – першим продано).</string>
+    <string name="tax_note_spouse_gift">Подарунок із позначкою «чоловіку/дружині / партнеру» – без прибутку й збитку: виручка = твоя вартість придбання, яку переймає партнер (%1$s).</string>
+    <string name="tax_note_stable_swap">Продаж за стейблкоїн (USDT/USDC/DAI …), який ти залишаєш собі, тут вважається обміном криптовалюти на криптовалюту й не оподатковується – запиши його як обмін на стейблкоїн. Оподатковується лише продаж за євро – «Продаж» вважається продажем за євро.</string>
+    <string name="tax_note_transfer_fee">Те саме стосується комісії в USDT або фіаті під час переказу між власними гаманцями: вона не додається до вартості купівлі й показана лише для довідки.</string>
+    <string name="tax_note_uk">Зіставлення за HMRC: той самий день → потім наступні 30 днів → потім спільний пул за Section 104 (Section 104 pool).</string>
+    <string name="tax_note_us_transition">Перехід 1.1.2025 (Rev. Proc. 2024-28, safe harbor): якщо в попередні роки застосовувався FIFO по всіх гаманцях, залишки партій на 31.12.2024 переходять до гаманців, де лежать монети – гаманець із найстарішими монетами отримує найранішу вартість. Цей розподіл — правило застосунку; звір його з власними записами.</string>
+    <string name="tax_note_us_wallet">З 2025 податкового року IRS вимагає вартість купівлі за кожним гаманцем/біржею (Rev. Proc. 2024-28) – експорт з 2025 року рахує FIFO за гаманцем – до 2025 року FIFO за всіма гаманцями разом або FIFO за гаманцем, якщо це твій метод розрахунку вартості купівлі.</string>
+    <string name="tax_note_withdrawal_fee">Комісія за виведення в USDT або фіаті – не збиток: фіатна комісія не віднімається, комісія в USDT – відчуження за номіналом без прибутку; вона показана лише для довідки (%1$s).</string>
+    <string name="tax_summary_at_interest_income">враховується: дохід під час отримання за спеціальною ставкою 27,5 відсотка (§ 27b абз. 2 п. 1 EStG / BMF) – монети зберігають цю вартість як вартість придбання</string>
+    <string name="tax_summary_at_reward_info">лише для інформації – у жодній сумі: винагороди надходять до нових активів із вартістю придбання 0 й оподатковуються лише під час продажу (уже в прибутку) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">01.01–28.02.2022: можлива опція ставки 27,5 відсотка</string>
+    <string name="tax_summary_at_withdrawal_fee">Комісія за виведення – не зарахована в нові активи (витрати не вираховуються за спецставкою, § 20 абз. 2 EStG)</string>
+    <string name="tax_summary_ch_fifo_info">лише для інформації – розрахунок FIFO застосунку – без класифікації – див. ESTV</string>
+    <string name="tax_summary_ch_year_end_value">вартість на 31.12 у CSV залишків = біржовий курс × USD/CHF – не податкові вартості з курсового листа ESTV</string>
+    <string name="tax_summary_de_withdrawal_fee">Комісія за виведення – не зарахована за § 23, перевір вирахування як витрати (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">не розраховано – курсовий лист ESTV: %1$s</string>
+    <string name="tax_summary_orientation">Орієнтир</string>
+    <string name="tax_summary_orientation_block">Орієнтир – не податкова консультація – не податкове нарахування</string>
+    <string name="tax_summary_orientation_item">Орієнтир: %1$s</string>
+    <string name="tax_summary_title">Річний підсумок %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">Комісії за переказ в USDT/фіаті – не збиток і не вартість купівлі, лише для довідки</string>
+    <string name="tax_summary_withdrawal_fee_info">Комісії за виведення в USDT/фіаті – не рахуються збитком, лише для довідки</string>
+
+    <string name="tax_line_at_old_speculation_limit">Спекулятивні угоди (попередні правила, утримувалося ≤ 1 року): неоподатковувана межа (§ 31 абз. 3 EStG, стара редакція)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">Відсотки від лендингу до 01.03.2022 (вартість під час отримання)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">Відсотки до 01.03.2022: попереднє законодавство (шкала), не 27,5 відсотка</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">до 01.03.2022 – уточни у фахівця</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">Відсотки – оподатковуються при отриманні</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">Стейкінг – лише для інформації (вартість придбання 0, оподаткування при продажу)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">Разом відсотки (оподатковувані)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">Разом стейкінг (інформація)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">Чистий капітальний збиток (перенесення)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">без опції: включно з продажами 01.01–28.02.2022</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">Стейкінг до 01.03.2022: вартість придбання прийнято за 0 – уточни у фахівця</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">Правило 30 днів ще може змінити ці суми (купівлі до %1$s)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">Виручка до вирахування комісій понад поріг звітності (50 000 £; 2020/21–2022/23: 49 200 £): повідом HMRC, якщо маєш реєстрацію в Self Assessment, навіть без оподатковуваного прибутку</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">Вартість майна на 31.12.%1$s (орієнтир)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">Визначальним є курсовий лист ESTV (ictax.admin.ch). Для монет без запису в листі, як правило, застосовується ціна закриття біржі. Податок на майно не розраховується.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – залишок %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">не розраховано</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">Не вдалося прочитати відстежувані адреси – їхні баланси відсутні в цьому файлі</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">Партії відстежуваних адрес враховуються з дати купівлі; якщо поточний баланс адреси нижчий, їх буде зменшено.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">Відстежувані адреси входять до загальної вартості, але не мають вартості придбання – тому прибуток, ймовірно, завищений. Внеси вартість як купівлю.</string>
+    <string name="tax_summary_fr_rewards_income">Сума припускає, що винагороди оподатковувалися як дохід під час отримання (вартість на момент отримання у ціні придбання) – інакше обережним прочитанням була б ціна придбання 0.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">Ринкова вартість без указаної ціни (комісії, подаровано/сплачено, обмін, винагороди, мережеві комісії, вартість портфеля) за денною ціною закриття (UTC) дня операції</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">Файли містять залишки, суми, дати й адреси.</string>
+</resources>

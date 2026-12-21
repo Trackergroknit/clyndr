@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Widgets: allgemein (Einrichten, Beschreibung, Hintergrund) -->
+    <string name="widget_background">Φόντο</string>
+    <string name="widget_configure_hint">Επίλεξε φόντο και αδιαφάνεια. Το χρώμα ακολουθεί την εφαρμογή. Το widget δείχνει τη λίστα σου ή την ομάδα που επιλέγεις παρακάτω· πάτησε μια γραμμή για να ανοίξει η εφαρμογή.</string>
+    <string name="widget_configure_title">Ρύθμιση widget</string>
+    <string name="widget_description">Εμφανίζει την τιμή ενός ζεύγους από τη λίστα παρακολούθησης.</string>
+    <string name="widget_empty">Δεν υπάρχουν ζεύγη στη λίστα παρακολούθησης ακόμα.</string>
+    <string name="widget_group_hint">Εμφάνιση μόνο των ζευγών αυτής της ομάδας.</string>
+    <string name="widget_kind_single">Ένα νόμισμα</string>
+    <string name="widget_loading_prices">Φόρτωση τιμών</string>
+    <string name="widget_opacity">Αδιαφάνεια φόντου: %1$s</string>
+    <string name="widget_pulse_description">Τι ξεχωρίζει τώρα στην αγορά: τίτλος, σύντομη περίληψη καθώς και Bitcoin, Ethereum και Solana.</string>
+
+    <!-- Widgets: veraltete Kurse (Regel wie in der Merkliste) -->
+    <!-- Allein, wenn für «outdated · 06:42» der Platz fehlt (Kopfzeile Listen-Widget) -->
+    <string name="widget_outdated">παρωχημένο</string>
+    <!-- Statt der Uhrzeit: «outdated · 06:42» (heute) bzw. «outdated · 5 Oct, 06:42» -->
+    <string name="widget_outdated_time">παρωχημένο · %1$s</string>
+
+    <!-- Widgets: Chart und Zeitraum -->
+    <string name="widget_chart_candles">Κεριά</string>
+    <string name="widget_chart_line">Γραμμή</string>
+    <string name="widget_chart_range">Εύρος γραφήματος</string>
+    <string name="widget_chart_type">Τύπος γραφήματος</string>
+    <!-- «1 Jahr» im Chart des Aktionsblatts (365 Tageskerzen; Chip neben 24h · 7T · 30T) -->
+    <string name="widget_range_1y">1 έτος</string>
+    <string name="widget_range_24h">24h</string>
+    <string name="widget_range_30d">30 ημέρες</string>
+    <string name="widget_range_7d">7 ημέρες</string>
+    <string name="widget_range_short_1y">1Ε</string>
+    <string name="widget_range_short_24h">24h</string>
+    <string name="widget_range_short_30d">30Η</string>
+    <string name="widget_range_short_7d">7Η</string>
+
+    <!-- Portfolio-Widget -->
+    <!-- Fusszeile, %1$s Uhrzeit ohne Sekunden («Stand 15:19») -->
+    <string name="widget_portfolio_as_of">Στις %1$s</string>
+    <!-- Statt des Wertverlaufs, solange es zu wenige Stundenwerte gibt -->
+    <string name="widget_portfolio_chart_pending">Η εξέλιξη έρχεται σύντομα</string>
+    <string name="widget_portfolio_description">Συνολική αξία του χαρτοφυλακίου σου και σημερινή μεταβολή</string>
+    <string name="widget_portfolio_entries">Κινήσεις κάτω από τα νομίσματα</string>
+    <string name="widget_portfolio_entries_both">Και τα δύο</string>
+    <string name="widget_portfolio_entries_buys">Αγορές</string>
+    <string name="widget_portfolio_entries_hint">Εμφανίζονται μόνο αν υπάρχει χώρος κάτω από τα νομίσματα. Οι αγορές περιλαμβάνουν καταθέσεις, οι πωλήσεις αναλήψεις· με «Και τα δύο» οι γραμμές δίνουν το υπόλοιπο.</string>
+    <string name="widget_portfolio_entries_off">Ανενεργό</string>
+    <string name="widget_portfolio_entries_sells">Πωλήσεις</string>
+    <string name="widget_portfolio_display">Εμφάνιση</string>
+    <string name="widget_portfolio_display_conversion">Μόνο μετατροπή</string>
+    <string name="widget_portfolio_display_conversion_usdt">Μετατροπή + USDT</string>
+    <string name="widget_portfolio_display_hint">Η γραμμή USDT δεν εμφανίζεται όταν το νόμισμα μετατροπής είναι stablecoin σε USD (π.χ. USDC).</string>
+    <string name="widget_portfolio_display_usdt">Μόνο USDT</string>
+    <string name="widget_portfolio_empty">Πρόσθεσε αγορές στην καρτέλα Χαρτοφυλάκιο</string>
+    <string name="widget_portfolio_list_hint">Άνοιξε την εφαρμογή για να εμφανιστούν εδώ οι θέσεις σου.</string>
+    <string name="widget_portfolio_locked_hint">Κλειδωμένο – ξεκλείδωσε στην εφαρμογή</string>
+    <!-- Offene Coins ohne Kurs zählen im Gesamtwert als 0 -->
+    <plurals name="widget_portfolio_missing_coins">
+        <item quantity="one">χωρίς %1$d νόμισμα</item>
+        <item quantity="other">χωρίς %1$d νομίσματα</item>
+    </plurals>
+    <plurals name="widget_portfolio_more">
+        <item quantity="one">+ %1$d ακόμη</item>
+        <item quantity="other">+ %1$d ακόμη</item>
+    </plurals>
+    <string name="widget_portfolio_name">Χαρτοφυλάκιο</string>
+    <string name="widget_portfolio_off_hint">Ενεργοποίησέ το στο %1$s.</string>
+    <string name="widget_portfolio_off_short">Χαρτοφυλάκιο ανενεργό</string>
+    <string name="widget_portfolio_off_title">Το χαρτοφυλάκιο είναι ανενεργό</string>
+    <string name="widget_portfolio_partly_stale">εν μέρει παλιά τιμή</string>
+    <string name="widget_portfolio_period">Περίοδος</string>
+    <string name="widget_portfolio_period_without">%1$s χωρίς %2$s</string>
+    <string name="widget_portfolio_range_48h">48h</string>
+    <!-- Gewählter Zeitraum ohne geladene Tageskurse (Widget zeigt 24 h); %1$s Kurzform des Zeitraums (widget_range_short_7d/30d/1y) -->
+    <string name="widget_portfolio_range_fallback">%1$s φορτώνεται ακόμα</string>
+    <string name="widget_portfolio_range_short_48h">48h</string>
+    <string name="widget_portfolio_today_without">Σήμερα χωρίς %1$s</string>
+    <string name="widget_portfolio_view">Προβολή</string>
+    <string name="widget_portfolio_view_chart">Γράφημα</string>
+    <string name="widget_portfolio_view_list">Λίστα</string>
+    <string name="widget_portfolio_view_overview">Επισκόπηση</string>
+
+    <!-- Einzel-Widget -->
+    <string name="single_widget_choose">Επιλογή ζεύγους</string>
+    <string name="single_widget_description">Δείχνει ένα νόμισμα σε μεγάλο μέγεθος με τιμή, μεταβολή και γράφημα 24 ωρών.</string>
+    <string name="single_widget_label">Crypto Checker – ένα νόμισμα</string>
+    <string name="single_widget_title">Ρύθμιση widget ενός νομίσματος</string>
+
+    <!-- Widgets aus der App hinzufügen -->
+    <string name="widgets_add">Προσθήκη</string>
+    <!-- Screenreader: Knopf «Add» mit dem Namen des Widgets -->
+    <string name="widgets_add_named">Προσθήκη widget %1$s</string>
+    <string name="widgets_manual_text">Η αρχική σου οθόνη δεν μπορεί να προσθέσει widget από την εφαρμογή. Πάτα παρατεταμένα ένα κενό σημείο στην αρχική οθόνη, επίλεξε «Widget» και αναζήτησε το «Crypto Checker».</string>
+    <!-- Startbildschirm (Launcher) kann keine Widgets aus der App annehmen -->
+    <string name="widgets_manual_title">Πρόσθεσε το widget χειροκίνητα</string>
+    <string name="widgets_sheet_title">Προσθήκη widget</string>
+
+    <!-- Nur iOS: Widget selbst hinzufügen (drei Schritte) -->
+    <string name="widgets_ios_intro" tools:ignore="UnusedResources">Το iOS δεν επιτρέπει στις εφαρμογές να προσθέτουν widget μόνες τους. Χρειάζεται μόνο μια στιγμή:</string>
+    <string name="widgets_ios_kinds" tools:ignore="UnusedResources">Διαθέσιμα widget</string>
+    <string name="widgets_ios_step1" tools:ignore="UnusedResources">Πάτα παρατεταμένα ένα κενό σημείο στην οθόνη Αφετηρίας μέχρι να αρχίσουν να κουνιούνται οι εφαρμογές.</string>
+    <string name="widgets_ios_step2" tools:ignore="UnusedResources">Πάτα επάνω «Επεξεργασία» › «Προσθήκη widget» (ή «+» σε παλαιότερες εκδόσεις iOS).</string>
+    <string name="widgets_ios_step3" tools:ignore="UnusedResources">Αναζήτησε «Crypto Checker», επίλεξε ένα widget και πάτα «Προσθήκη widget».</string>
+
+    <!-- Merkliste-Widget: Screenreader-Text des Countdowns während der 15-s-Sperre (WidgetRefreshState) -->
+    <string name="widget_refresh_blocked_a11y">Ανανέωση – ξανά δυνατό σε %1$d δ</string>
+    <string name="settings_watch">Ρολόι</string>
+    <string name="settings_watch_hint">Νομίσματα για την εφαρμογή ρολογιού σε Wear OS (έως %1$d). Τα αγαπημένα ★ κρατούν το ακριβές ζεύγος τους, μαζί με futures και άλλα νομίσματα αποτίμησης· η δική σου λίστα έχει τιμή έναντι USDT.</string>
+    <string name="settings_watch_mode_phone">Όπως στο κινητό (αγαπημένα ★)</string>
+    <string name="settings_watch_mode_own">Δική σου λίστα</string>
+    <string name="settings_watch_own_title">Δική σου λίστα: %1$d από %2$d</string>
+    <string name="settings_watch_none">Δεν υπάρχουν ακόμη αγαπημένα</string>
+    <string name="settings_watch_prices">Τιμές στο ρολόι</string>
+    <string name="settings_watch_prices_phone">Τιμές από το τηλέφωνο, αλλιώς τις φέρνει το ρολόι</string>
+    <string name="settings_watch_prices_self">Το ρολόι τις φέρνει πάντα μόνο του</string>
+    <string name="settings_watch_portfolio">Αξία χαρτοφυλακίου στο ρολόι</string>
+    <string name="settings_watch_portfolio_hint">Η αξία φαίνεται στον καρπό.</string>
+
+    <!-- Nur iOS: Untertitel von «Umrechnung + USDT» in der Einrichtung des Portfolio-Widgets – die Ansicht «Liste» hat keine USDT-Zeile und zeigt dort «Umrechnung» (App Intents können die Möglichkeit nicht je Ansicht ausblenden; Android bietet sie bei «Liste» nicht an) -->
+    <string name="widget_portfolio_display_not_list" tools:ignore="UnusedResources">Χωρίς γραμμή USDT στη «Λίστα»</string>
+    <!-- Nur iOS: Untertitel von 24 h und 7 Tage beim Zeitraum des Portfolio-Widgets – die Ansicht «Übersicht» zeigt «Heute» und «7 T» schon fest und nimmt dafür 30 Tage (Android bietet dort nur 30 T und 1 J an) -->
+    <string name="widget_portfolio_range_overview" tools:ignore="UnusedResources">Στην «Επισκόπηση» ως 30 ημέρες</string>
+    <string name="pulse_widget_view_impulse">Ώθηση</string>
+    <string name="pulse_widget_view_movers">Κερδισμένοι και χαμένοι</string>
+    <string name="pulse_widget_lead_up">Μεγαλύτερη άνοδος: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_down">Μεγαλύτερη πτώση: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_mixed">Πρώτο %1$s (%2$s), τελευταίο %3$s (%4$s).</string>
+    <string name="pulse_widget_halving_left">απομένουν περίπου %1$s</string>
+    <string name="pulse_widget_halving_note">Εκτίμηση βάσει ημερολογίου</string>
+</resources>

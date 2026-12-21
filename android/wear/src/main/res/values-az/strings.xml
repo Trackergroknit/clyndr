@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Koin seçilməyib</string>
+    <string name="watch_loading">Yüklənir…</string>
+    <string name="watch_error">Birjalar əlçatan deyil</string>
+    <string name="watch_updated">Vəziyyət: %1$s</string>
+    <string name="watch_refresh">Yenilə</string>
+    <string name="watch_choose">Koin seç</string>
+    <string name="watch_notify_channel">Telefondan</string>
+    <string name="watch_alarm_channel">Telefondan xəbərdarlıqlar</string>
+    <string name="watch_choose_hint">Koinlər: maks. %1$d</string>
+    <string name="watch_complication_label">Qiymət</string>
+    <string name="a11y_watch_row">%1$s %2$s, 24 saatda %3$s</string>
+    <string name="watch_list_from_phone">Siyahı telefondan</string>
+    <string name="watch_phone_empty">Telefonda seçilmişlər yoxdur</string>
+    <string name="watch_portfolio">Portfel</string>
+    <string name="watch_portfolio_today">bu gün %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">məbləğ gizlədilib</string>
+    <string name="watch_portfolio_off">qapalı</string>
+    <string name="watch_portfolio_turn_on">telefonda aktiv edin</string>
+    <string name="a11y_watch_outdated">Qiymət köhnəlib</string>
+    <string name="a11y_watch_no_price_unreachable">qiymət yoxdur, %1$s əlçatan deyil</string>
+    <string name="a11y_watch_no_price_phone_only">qiymət yoxdur, saat bu cütü yükləyə bilmir</string>
+    <string name="a11y_watch_no_price_via_phone">qiymət yoxdur, saat %1$s qiymətlərini yalnız telefondan alır</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">qiymət yoxdur, birjalar hazırda əlçatan deyil</string>
+    <string name="watch_no_price_phone">yalnız telefondan</string>
+    <string name="watch_no_price_unreachable">əlçatan deyil</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">son yenilənmə %1$d dəqiqə əvvəl</item>
+        <item quantity="other">son yenilənmə %1$d dəqiqə əvvəl</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">son yenilənmə %1$d saat əvvəl</item>
+        <item quantity="other">son yenilənmə %1$d saat əvvəl</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">son yenilənmə %1$d gün əvvəl</item>
+        <item quantity="other">son yenilənmə %1$d gün əvvəl</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s artıq qiymət vermir</string>
+</resources>

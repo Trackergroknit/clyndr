@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">Export à date de référence…</string>
+    <string name="portfolio_tax_worksheet_action">Document de travail…</string>
+    <string name="portfolio_export_address_unobserved">adresse non suivie à cette date – non incluse</string>
+    <string name="portfolio_export_button">Exporter en CSV</string>
+    <string name="portfolio_export_col_amount">Quantité</string>
+    <string name="portfolio_export_col_coin">Coin</string>
+    <string name="portfolio_export_col_note">Remarque</string>
+    <string name="portfolio_export_col_price">Prix USDT</string>
+    <string name="portfolio_export_col_rate">Taux USDT→%1$s</string>
+    <string name="portfolio_export_col_value">Valeur USDT</string>
+    <string name="portfolio_export_col_value_cur">Valeur %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># Date de référence %1$s, devise %2$s, taux de change du %3$s</string>
+    <string name="portfolio_export_currency">Devise : %1$s</string>
+    <string name="portfolio_export_date">Date de référence</string>
+    <string name="portfolio_export_done">Export enregistré</string>
+    <string name="portfolio_export_estv_note">Pour l’impôt sur la fortune s’appliquent les cours officiels de fin d’année de la liste des cours AFC %1$s (si répertoriés) : %2$s</string>
+    <string name="portfolio_export_failed">Échec de l\'export</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">Échec de l\'export : impossible d\'écrire le fichier – l\'emplacement n\'existe plus ou est protégé en écriture</string>
+    <string name="portfolio_export_failed_prices">Échec de l\'export : cours manquants – pas de connexion ou la plateforme ne répond pas</string>
+    <string name="portfolio_export_from_address">depuis l’adresse – sans prix d’achat</string>
+    <string name="portfolio_export_hint">Avoirs à la fin du jour choisi, valorisés au cours de clôture du jour (UTC) en USDT et convertis au taux de référence de la BCE de ce jour. Changer la devise via « Convertir en ».</string>
+    <string name="portfolio_export_incomplete">incomplet</string>
+    <string name="portfolio_export_no_fx">aucun taux de change</string>
+    <string name="portfolio_export_no_price">aucun prix</string>
+    <string name="portfolio_export_running">Récupération des cours historiques…</string>
+    <string name="portfolio_export_title">Export à date de référence</string>
+    <string name="portfolio_export_today_hint">La journée n\'est pas encore terminée : le cours actuel est utilisé à la place du cours de clôture.</string>
+    <string name="portfolio_export_total">Total</string>
+    <string name="portfolio_export_unchecked">non vérifié (aucun cours concordant)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">perte apparente (superficial loss) – ajoutée au prix de base rajusté (PBR/ACB)</string>
+    <string name="tax_export_at_wallet_note">Autriche : moyenne mobile par coin et par wallet (plateforme) – les transferts entre wallets emportent le coût de revient – récompenses au coût d’acquisition 0 – nouveau stock sans frais (non déductibles) – intérêts de prêt à la valeur à la réception (revenu à 27,5 pour cent).</string>
+    <string name="tax_export_avg_cost_rates">coût de revient aux cours des dates d’achat (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">Impôt sur la fortune non calculé – liste des cours AFC : %1$s</string>
+    <string name="tax_export_col_acquired">Date d’achat</string>
+    <string name="tax_export_col_adjustment">Perte non déductible %1$s</string>
+    <string name="tax_export_col_cost">Coût de revient %1$s</string>
+    <string name="tax_export_col_date">Date</string>
+    <string name="tax_export_col_days">Durée de détention (jours)</string>
+    <string name="tax_export_col_gain">Gain %1$s</string>
+    <string name="tax_export_col_gross">Prix avant frais %1$s</string>
+    <string name="tax_export_col_long_term">détenu &gt; 1 an</string>
+    <string name="tax_export_col_portfolio_value">Valeur du portefeuille %1$s</string>
+    <string name="tax_export_col_proceeds">Produit de cession %1$s</string>
+    <string name="tax_export_col_sold">Date de vente</string>
+    <string name="tax_export_cost_incomplete">prix total d’acquisition incomplet</string>
+    <string name="tax_export_cost_missing">prix d’achat manquant</string>
+    <string name="tax_export_fee_consumed">Les frais absorbent toute la réception</string>
+    <string name="tax_export_fee_leg">frais dans un autre coin</string>
+    <string name="tax_export_fee_row">Frais</string>
+    <string name="tax_export_fee_value_missing">sans valeur des frais dans un troisième coin</string>
+    <string name="tax_export_gains">Cessions réalisées (CSV)</string>
+    <string name="tax_export_gains_title">Cessions réalisées %1$s</string>
+    <string name="tax_export_gift">Don</string>
+    <string name="tax_export_holdings_cutoff">Avoirs au %1$s (CSV)</string>
+    <string name="tax_export_holdings_title">Avoirs au %1$s</string>
+    <string name="tax_export_income">Revenus (CSV)</string>
+    <string name="tax_export_income_title">Revenus %1$s</string>
+    <string name="tax_export_info_template">Modèle : %1$s · Méthode : %2$s · Année fiscale : %3$s · Devise : %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">coût de revient des frais de réseau sans lot payé</string>
+    <string name="tax_export_match_pool">pool commun (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">même jour (HMRC)</string>
+    <string name="tax_export_match_thirty_day">règle des 30 jours (HMRC)</string>
+    <string name="tax_export_method_change_warning">Méthode ou modèle modifié ? Les années précédentes sont aussi recalculées – compare avec ce que tu as déjà déclaré.</string>
+    <string name="tax_export_method_overridden">Le modèle calcule %1$s – pas %2$s</string>
+    <string name="tax_export_new_holding">acquis à partir du 1.3.2021</string>
+    <string name="tax_export_no">non</string>
+    <string name="tax_export_old_holding">acquis avant le 1.3.2021</string>
+    <string name="tax_export_oversold">vendu plus que saisi</string>
+    <string name="tax_export_payment">Paiement en crypto</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">prix de vente manquant</string>
+    <string name="tax_export_proceeds_without_cost">Produit de cession sans prix d’achat</string>
+    <string name="tax_export_realized_differs">Le CSV fiscal peut différer de « réalisé » (règles fiscales du pays).</string>
+    <string name="tax_export_rule">&gt; 1 an : vendu après la date d’achat + 1 année civile. Dates en heure locale. Cours : cours journalier BCE du jour de l’opération ; à défaut, le dernier cours jusqu’à 7 jours avant.</string>
+    <string name="tax_export_rules_date">Règles en vigueur au : %1$s</string>
+    <string name="tax_export_rules_stale">Les règles datent de %1$s – pour %2$s, les taux et les abattements ont pu changer. Vérifie les valeurs.</string>
+    <string name="tax_export_spouse_gift">au conjoint/partenaire – ni plus- ni moins-value</string>
+    <string name="tax_export_summary">Récapitulatif annuel %1$s (CSV)</string>
+    <string name="tax_export_swap">échange</string>
+    <string name="tax_export_tax_year">Année fiscale</string>
+    <string name="tax_export_transfer_fee_info">Frais de transfert en USDT/espèces – pas une perte, hors coût de revient, à titre d’information</string>
+    <string name="tax_export_unassigned_fee">frais non attribués – coût de revient inconnu</string>
+    <string name="tax_export_usdt_usd_note">USDT converti au cours de clôture quotidien USDT/USD ; sans clôture 1 USD (indiqué par ligne)</string>
+    <string name="tax_export_value_estimated">Valeur estimée (clôture du jour)</string>
+    <string name="tax_export_value_missing">valeur à la réception manquante</string>
+    <string name="tax_export_wallet">Wallet : %1$s</string>
+    <string name="tax_export_wallet_unspecified">non indiqué</string>
+    <string name="tax_export_withdrawal_fee">Frais de retrait</string>
+    <string name="tax_export_withdrawal_fee_info">Frais de retrait en USDT/espèces – pas une perte, à titre d’information</string>
+    <string name="tax_export_workpaper_disclaimer">Document de travail – ni déclaration fiscale ni conseil fiscal</string>
+    <string name="tax_export_workpaper_title">Document de travail</string>
+    <string name="tax_export_year_local_zone">Dates en heure locale (%1$s)</string>
+    <string name="tax_export_yes">oui</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">Intérêts de prêt (valeur à la réception)</string>
+    <string name="tax_line_at_old_long">Acquis avant le 1.3.2021 – détenu &gt; 1 an : en règle générale non imposable – à vérifier</string>
+    <string name="tax_line_at_rate">Taux spécial 27,5 pour cent : net acquis à partir du 1.3.2021 et vendu à partir du 1.3.2022 + intérêts</string>
+    <string name="tax_line_au_discounted">Gain en capital net après pertes et abattement de 50 pour cent</string>
+    <string name="tax_line_ca_taxable">Gain en capital imposable (taux d’inclusion 1/2)</string>
+    <string name="tax_line_ch_income">Récompenses listées – traitement voir document de travail AFC</string>
+    <string name="tax_line_ch_private">Gains en capital de la fortune privée : non calculés – classification voir AFC</string>
+    <string name="tax_line_ch_wealth">Impôt sur la fortune : non calculé – le CSV des avoirs utilise le cours de la plateforme × USD/CHF au 31.12 – valeurs fiscales : liste des cours AFC</string>
+    <string name="tax_line_de_long">Détenu &gt; 1 an : en règle générale non imposable selon § 23 EStG – à vérifier</string>
+    <string name="tax_line_denied_loss">Pertes non déductibles (perte apparente / superficial loss)</string>
+    <string name="tax_line_fr_outflow">Sorties sans vente (retraits) – prix total d’acquisition réduit au prorata</string>
+    <string name="tax_line_fr_rate">Prélèvement forfaitaire 12,8 pour cent plus prélèvements sociaux (ou barème sur option)</string>
+    <string name="tax_line_fr_threshold">Cessions jusqu’à 305 € par an : en règle générale exonérées (total des prix de cession) – à vérifier</string>
+    <string name="tax_line_gains">Gains</string>
+    <string name="tax_line_income">Revenus (récompenses à leur valeur à la réception)</string>
+    <string name="tax_line_jp_misc">Revenus divers (雑所得) : gains nets + revenus</string>
+    <string name="tax_line_long_net">Net – détenu &gt; 1 an</string>
+    <string name="tax_line_losses">Pertes</string>
+    <string name="tax_line_net">Gains/pertes nets</string>
+    <string name="tax_line_new_net">Net – acquis à partir du 1.3.2021, vendu à partir du 1.3.2022</string>
+    <string name="tax_line_old_long_net">Net – acquis avant le 1.3.2021 – détenu &gt; 1 an</string>
+    <string name="tax_line_old_short_net">Net – opérations spéculatives (ancien régime) : acquis avant le 1.3.2021 et détenu ≤ 1 an, ou vendu avant le 1.3.2022</string>
+    <string name="tax_line_proceeds">Produits de cession</string>
+    <string name="tax_line_short_net">Net – détenu ≤ 1 an</string>
+    <string name="tax_line_transfer_fees">Frais de transfert (propres wallets)</string>
+    <string name="tax_line_uk_after_exempt">Gains nets au-delà de l’abattement (crypto uniquement)</string>
+    <string name="tax_line_uk_exempt">Abattement annuel (Annual Exempt Amount) – vaut pour toutes les cessions ensemble, ici imputé en totalité</string>
+    <string name="tax_line_us_terms">Court terme (≤ 1 an) : taux ordinaires – long terme (&gt; 1 an) : taux des plus-values</string>
+    <string name="tax_line_withdrawal_fees">Frais de retrait</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">sous le seuil</string>
+    <string name="tax_de_col_item">Poste</string>
+    <string name="tax_de_disclaimer">À titre indicatif – ni déclaration fiscale ni conseil fiscal.</string>
+    <string name="tax_de_explain_below">Jusqu’à %1$s : sous le seuil (indicatif).</string>
+    <string name="tax_de_explain_loss">Perte nette : aucun impôt sur ces ventes. Les pertes au sens du § 23 EStG ne s’imputent que sur les gains de ventes privées – la même année ou par report sur l’année précédente et sur les années suivantes (§ 23 Abs. 3 / § 10d EStG). Déclare la perte dans ta déclaration d’impôt afin qu’elle soit constatée.</string>
+    <string name="tax_de_explain_reached">À partir de %1$s tout le montant compte (seuil d’exonération – pas un abattement).</string>
+    <string name="tax_de_explain_unknown">Non vérifiable : il manque des taux de change / des prix d’achat ou des durées de détention.</string>
+    <string name="tax_de_income_limit">Seuil d’exonération prestations (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">Les seuils s’appliquent à l’ensemble des ventes privées ou des prestations de l’année – y compris hors de l’app.</string>
+    <string name="tax_de_loading">Calcul en cours…</string>
+    <string name="tax_de_long_gains">Gains – détenu &gt; 1 an</string>
+    <string name="tax_de_long_losses">Pertes – détenu &gt; 1 an</string>
+    <string name="tax_de_loss">perte nette – imputable uniquement sur les gains de ventes privées (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">Seuil d’exonération ventes privées (§ 23 EStG)</string>
+    <string name="tax_de_reached">seuil atteint – en règle générale tout le montant compte – à vérifier</string>
+    <string name="tax_de_short_gains">Gains – détenu ≤ 1 an</string>
+    <string name="tax_de_short_losses">Pertes – détenu ≤ 1 an</string>
+    <string name="tax_de_unclassified">Sans durée de détention</string>
+    <string name="tax_de_unknown">non vérifiable</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">Autriche</string>
+    <string name="tax_template_au">Australie</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">Bêta : règles nationales simplifiées, pas encore vérifiées par un fiscaliste, à vérifier avant ta déclaration d’impôts. Tu as trouvé une erreur ? Signale-la sur %1$s – ça aide tout le monde.</string>
+    <string name="tax_template_ca">Canada</string>
+    <string name="tax_template_ch">Suisse</string>
+    <string name="tax_template_confirm_text">Bêta, règles simplifiées, les transactions d’autres plateformes manquent – à vérifier avant ta déclaration d’impôts.</string>
+    <string name="tax_template_confirm_title">Modèle fiscal (bêta)</string>
+    <string name="tax_template_current">Modèle : %1$s · Méthode : %2$s · Devise : %3$s</string>
+    <string name="tax_template_de">Allemagne</string>
+    <string name="tax_template_fr">France</string>
+    <string name="tax_template_hint">À titre indicatif uniquement : définit la méthode / l’année fiscale et le récapitulatif du document de travail. La carte Portefeuille reste neutre – dons et frais de transfert peuvent différer du document de travail.</string>
+    <string name="tax_template_jp">Japon</string>
+    <string name="tax_template_neutral">Neutre (tous les pays)</string>
+    <string name="tax_template_suggestion">Suggestion pour ta région : %1$s</string>
+    <string name="tax_template_title">Modèle fiscal</string>
+    <string name="tax_template_uk">Royaume-Uni</string>
+    <string name="tax_template_us">États-Unis</string>
+    <string name="tax_template_use">Utiliser %1$s</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">Ancien/nouveau stock – moyenne mobile</string>
+    <string name="tax_method_ca_acb">Prix de base rajusté moyen (PBR/ACB – règle de la perte apparente / superficial loss)</string>
+    <string name="tax_method_fr_pta">Prix total d’acquisition (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">Moyenne totale (総平均法)</string>
+    <string name="tax_method_uk_pool">Pool commun (Section 104 pool – même jour / 30 jours)</string>
+    <string name="tax_note_at">Moyenne mobile par coin et par wallet – pas sur l’ensemble des wallets (KryptowährungsVO § 2). Les récompenses entrent dans le nouveau stock au coût d’acquisition 0 (BMF : staking / airdrops) – le fichier des revenus les liste à leur valeur à la réception. Les frais ne sont pas déductibles pour le stock acquis à partir du 1.3.2021 (§ 27a al. 4 n° 2, § 20 al. 2 EStG) : coût et produit sans frais. Les intérêts de prêt (type issu de l’import CSV ou note) sont un revenu à la réception à 27,5 pour cent et gardent cette valeur comme coût d’acquisition.</string>
+    <string name="tax_note_at_staking">Staking avec des coins déjà détenus et airdrops : la valeur à la réception ne compte pas fiscalement – le coût d’acquisition est de 0 selon la loi (§ 27b Abs. 2 EStG ; BMF « Kryptowährungen »). L’impôt ne s’applique qu’à la vente.</string>
+    <string name="tax_note_fr">Les ventes et les frais payés en crypto sont des cessions – les échanges sont en sursis. Des frais en crypto lors d’une vente comptent dans le prix avant frais – sinon ils constituent une cession distincte à leur valeur. Valeur du portefeuille d’après les clôtures journalières – une clôture manquante laisse le coût vide.</string>
+    <string name="tax_note_network_fee">Des frais de réseau payés en crypto (transfert vers ton propre wallet, retrait) sont une cession des coins de frais à leur valeur de marché – plus- ou moins-value seulement sur ces coins, pas une perte de la totalité des frais (%1$s). Sans prix saisi : clôture du jour même (UTC) ; sans clôture le produit reste vide.</string>
+    <string name="tax_note_specific_id">L’identification spécifique (Specific Identification) n’est pas prise en charge – FIFO s’applique (premier acheté – premier vendu).</string>
+    <string name="tax_note_spouse_gift">Un don marqué « au conjoint / partenaire » est sans plus- ni moins-value : produit = ton prix de revient, que ton partenaire reprend (%1$s).</string>
+    <string name="tax_note_stable_swap">Une vente contre un stablecoin (USDT/USDC/DAI …) que tu conserves est ici un échange crypto contre crypto et n’est pas imposable – saisis-la comme échange vers le stablecoin. Seule une vente contre des euros est imposable – « Vente » compte comme vente contre des euros.</string>
+    <string name="tax_note_transfer_fee">Il en va de même pour des frais en USDT ou en espèces lors d’un transfert entre tes propres wallets : ils ne s’ajoutent pas au coût de revient et figurent à titre d’information.</string>
+    <string name="tax_note_uk">Rapprochement selon HMRC : même jour → puis les 30 jours suivants → puis le pool commun (Section 104 pool).</string>
+    <string name="tax_note_us_transition">Transition au 1.1.2025 (Rev. Proc. 2024-28, safe harbor) : si les années précédentes utilisaient le FIFO sur tous les portefeuilles, les lots restants au 31.12.2024 vont aux portefeuilles qui détiennent les coins – le portefeuille aux coins les plus anciens reçoit le coût le plus ancien. Cette répartition est une règle de l’app – à comparer avec tes propres relevés.</string>
+    <string name="tax_note_us_wallet">À partir de l’année fiscale 2025 l’IRS exige le coût de revient par wallet/plateforme (Rev. Proc. 2024-28) – l’export applique FIFO par wallet dès 2025 – avant 2025 FIFO sur tous les wallets, ou FIFO par wallet si c’est ta méthode du coût de revient.</string>
+    <string name="tax_note_withdrawal_fee">Des frais de retrait en USDT ou en espèces ne sont pas une perte : des frais en espèces ne sont pas déductibles, des frais en USDT sont une cession au pair sans plus-value – ils figurent à titre d’information (%1$s).</string>
+    <string name="tax_summary_at_interest_income">compte : revenu à la réception au taux spécial de 27,5 pour cent (§ 27b al. 2 n° 1 EStG / BMF) – les coins gardent cette valeur comme coût d’acquisition</string>
+    <string name="tax_summary_at_reward_info">pour information uniquement – dans aucun total : les récompenses entrent dans le nouveau stock au coût d’acquisition 0 et ne sont imposées qu’à la vente (déjà dans les gains) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">1.1.–28.2.2022 : option pour 27,5 pour cent possible</string>
+    <string name="tax_summary_at_withdrawal_fee">Frais de retrait – non imputés sur les nouveaux avoirs (frais non déductibles au taux spécial, § 20 al. 2 EStG)</string>
+    <string name="tax_summary_ch_fifo_info">pour information uniquement – calcul FIFO de l’app – non classé – voir AFC</string>
+    <string name="tax_summary_ch_year_end_value">valeur au 31.12 dans le CSV des avoirs = cours de la plateforme × USD/CHF – pas les valeurs fiscales de la liste des cours AFC</string>
+    <string name="tax_summary_de_withdrawal_fee">Frais de retrait – non compensés au titre du § 23, vérifier une éventuelle déduction comme frais professionnels (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">non calculé – liste des cours AFC : %1$s</string>
+    <string name="tax_summary_orientation">À titre indicatif</string>
+    <string name="tax_summary_orientation_block">À titre indicatif – pas un conseil fiscal – pas une imposition</string>
+    <string name="tax_summary_orientation_item">À titre indicatif : %1$s</string>
+    <string name="tax_summary_title">Récapitulatif annuel %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">Frais de transfert en USDT/espèces – ni perte ni coût de revient, à titre d’information</string>
+    <string name="tax_summary_withdrawal_fee_info">Frais de retrait en USDT/espèces – non comptés comme perte, à titre d’information</string>
+
+    <string name="tax_line_at_old_speculation_limit">Opérations spéculatives (ancien régime, détenu ≤ 1 an) : seuil d’exonération (§ 31 al. 3 EStG, ancienne version)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">Intérêts de prêt avant le 1.3.2022 (valeur à la réception)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">Intérêts avant le 1.3.2022 : ancien régime (barème), pas 27,5 pour cent</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">avant le 1.3.2022 – à vérifier avec un professionnel</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">Intérêts – imposables à l’encaissement</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">Staking – pour information uniquement (coût d’acquisition 0, imposé à la vente)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">Total intérêts (imposables)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">Total staking (information)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">Perte en capital nette (report)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">sans option : ventes du 1.1. au 28.2.2022 incluses</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">Staking avant le 1.3.2022 : coût d’acquisition fixé à 0 – à vérifier avec un professionnel</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">La règle des 30 jours peut encore modifier ces chiffres (achats jusqu’au %1$s)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">Produits de cession avant frais supérieurs au seuil de déclaration (50 000 £ ; 2020/21–2022/23 : 49 200 £) : déclaration à HMRC si tu es inscrit au Self Assessment, même sans plus-value imposable</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">Valeur de la fortune au 31.12.%1$s (à titre indicatif)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">La liste des cours de l’AFC (ictax.admin.ch) fait foi. Pour les coins sans cours dans la liste, le cours de clôture de la plateforme s’applique en règle générale. Impôt sur la fortune non calculé.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – avoir %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">non calculé</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">Impossible de lire les adresses suivies – leurs soldes manquent dans ce fichier</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">Les lots des adresses surveillées comptent à partir de leur date d’achat ; si le solde actuel de l’adresse est plus bas, ils sont réduits.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">Les adresses surveillées comptent dans la valeur globale mais n\'ont pas de prix d\'acquisition – la plus-value est donc plutôt surestimée. Saisis le prix d\'acquisition comme achat.</string>
+    <string name="tax_summary_fr_rewards_income">Le montant suppose que les récompenses ont été imposées comme revenu à la réception (valeur à la réception dans le prix d’acquisition) – sinon, la lecture prudente serait un prix d’acquisition de 0.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">Valeurs de marché sans prix saisi (frais, donné/payé, échange, récompenses, frais de réseau, valeur du portefeuille) à la clôture journalière (UTC) du jour de la transaction</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">Les fichiers contiennent avoirs, montants, dates et adresses.</string>
+</resources>

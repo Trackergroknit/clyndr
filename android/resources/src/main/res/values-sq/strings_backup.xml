@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">Para se të ndërrosh pajisjen, krijo një skedar kopjeje rezervë – të dhënat e enkriptuara hapen vetëm në këtë pajisje.</string>
+    <string name="backup_encryption_pending">Enkriptimi ende nuk është aktiv – aplikacioni do të provojë sërish në nisjen e ardhshme.</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">Krijo kopje</string>
+    <string name="backup_exported">Kopja u ruajt.</string>
+    <string name="backup_failed">Nuk funksionoi. A është kopje e Crypto Checker?</string>
+    <string name="backup_hint">Ruan listën me shënime dhe grupe, alarmet, të preferuarat, portofolin dhe cilësimet në një skedar që e mban vetë – p.sh. për një telefon të ri.</string>
+    <string name="backup_import">Rikthe</string>
+    <string name="auto_backup_title">Kopje rezervë automatike</string>
+    <string name="auto_backup_hint">Përafërsisht një herë në javë, e enkriptuar, në një dosje që zgjidhni (p.sh. në re). Ruhen 4 skedarët më të rinj. Fjalëkalimi mbetet në këtë pajisje që rezervimi të bëhet vetë – prandaj skedarët, edhe në re, janë po aq të sigurt sa kyçja e ekranit të kësaj pajisjeje.</string>
+    <string name="auto_backup_now">Bëj kopje tani</string>
+    <string name="auto_backup_change_folder">Ndrysho dosjen</string>
+    <string name="auto_backup_last">Kopja e fundit: %1$s</string>
+    <string name="auto_backup_never">Ende pa kopje</string>
+    <string name="auto_backup_failed">Kopja e fundit automatike dështoi – kontrolloni dosjen ose bëni kopje tani.</string>
+    <string name="auto_backup_password_hint">Fjalëkalimi ruhet vetëm në këtë pajisje që kopja të bëhet vetë. Ju duhet për rikthimin.</string>
+    <string name="backup_title">Ruajtje dhe rikthim</string>
+    <string name="backup_too_large">Skedari është shumë i madh ose nuk është kopje e vlefshme (maks. 64 MB).</string>
+    <string name="backup_export_too_large">Kopja do të ishte më e madhe se 64 MB dhe nuk do të mund të rikthehej, prandaj nuk u ruajt.</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">Fjalëkalimi</string>
+    <string name="backup_password_continue">Vazhdo</string>
+    <string name="backup_password_hide">Fshih fjalëkalimin</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">Të paktën %1$d karaktere</string>
+    <string name="backup_password_mismatch">Fjalëkalimet nuk përputhen</string>
+    <string name="backup_password_prompt">Fut fjalëkalimin e kësaj kopjeje rezervë.</string>
+    <string name="backup_password_repeat">Përsërit fjalëkalimin</string>
+    <string name="backup_password_show">Shfaq fjalëkalimin</string>
+    <string name="backup_password_title">Kopje rezervë me fjalëkalim</string>
+    <string name="backup_password_too_weak">Shumë e lehtë për t’u gjetur – jo vetëm shifra, jo një shenjë e përsëritur, pa vargje të zakonshme si «12345678» ose «password».</string>
+    <string name="backup_password_warning">Pa fjalëkalimin, kopja rezervë nuk mund të rikthehet.</string>
+    <string name="backup_password_wrong">Fjalëkalim i gabuar ose skedar i dëmtuar. Provo përsëri.</string>
+    <string name="backup_protect">Mbro me fjalëkalim</string>
+    <string name="backup_protect_hint">Enkripton skedarin (AES-256). Rekomandohet kur përmban të dhëna të portofolit.</string>
+    <string name="backup_protect_required">Gjithmonë aktiv: skedari përmban të dhëna të portofolit.</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">Ruaje pa fjalëkalim</string>
+    <string name="backup_plain_confirm_text">Skedari nuk është i enkriptuar. Kushdo që e merr mund të lexojë:</string>
+    <string name="backup_plain_confirm_title">Të ruhet pa fjalëkalim?</string>
+    <string name="backup_plain_contents_base">Lista e ndjekjes me shënime dhe grupe, alarmet, të preferuarat dhe cilësimet</string>
+    <string name="backup_restore_app_lock_kept">Kyçja e portofolit mbetet aktive – një kopje e paenkriptuar nuk mund ta çaktivizojë.</string>
+    <string name="backup_restore_confirm">Rikthimi zëvendëson listën (me shënime dhe grupe), alarmet, të preferuarat, portofolin dhe cilësimet me kopjen.</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="one">%d hyrje në kopje (portofol ose alarm) është e pavlefshme dhe nuk do të rikthehet.</item>
+        <item quantity="other">%d hyrje në kopje (portofol ose alarme) janë të pavlefshme dhe nuk do të rikthehen.</item>
+    </plurals>
+    <string name="backup_restore_newer_version">Kjo kopje është nga një version më i ri i aplikacionit – përditëso fillimisht aplikacionin. Nuk u rikthye asgjë.</string>
+    <string name="backup_restore_unencrypted_warning">Kjo kopje nuk është e enkriptuar – kontrollo që është jotja. Cilësimet zbatohen – përveç ndryshimeve që ulin mbrojtjen (Kyçja e portofolit, Server i yti për adresat, Fshih shumat, Portofoli në kopjen e sistemit).</string>
+    <string name="backup_restore_unencrypted_replaces">Pa fjalëkalim nuk mund të kontrollohet nëse dikush e ka ndryshuar skedarin – ai zëvendëson edhe transaksionet, sinjalizimet e portofolit dhe adresat e ndjekura.</string>
+    <string name="backup_restored">U rikthyen: %1$s, %2$s.</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="one">%1$d alarm</item>
+        <item quantity="other">%1$d alarme</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="one">%1$d çift</item>
+        <item quantity="other">%1$d çifte</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">Mbi kufijtë (%3$s çifte, %4$s alarme për çift), nuk do të rikthehen: %1$s, %2$s.</string>
+    <string name="backup_restored_over_limits">Mbi kufijtë (%3$s çifte, %4$s alarme për çift), nuk u rikthyen: %1$s, %2$s.</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">Kjo pajisje nuk e ka më çelësin e të dhënave të enkriptuara të aplikacionit, prandaj ai nisi bosh. Nuk u fshi asgjë. Për të rikthyer listën dhe portofolin, rikthe një skedar kopjeje te cilësimet, nën «%1$s».</string>
+    <string name="storage_recovery_title">Të dhënat e ruajtura nuk u zhbllokuan</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">Nuk ka mjaftueshëm memorie të lirë për të mbrojtur ose hapur kopjen rezervë me fjalëkalim. Mbyll aplikacionet e tjera dhe provo përsëri.</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">Rikthe kopjen rezervë</string>
+    <string name="storage_recovery_acknowledge">Kuptova</string>
+    <string name="storage_recovery_restored_title">Të dhënat e ruajtura u zhbllokuan sërish</string>
+    <string name="storage_recovery_restored_message">Një çelës i mëparshëm i kësaj pajisjeje i hapi sërish të dhënat e lëna mënjanë, ndaj ato u kthyen. Ato që u ruajtën ndërkohë mbetën të pandryshuara pranë tyre.</string>
+    <string name="settings_reset_notice_title">Cilësimet u rivendosën</string>
+    <string name="settings_reset_notice">Cilësimet nuk u lexuan dot dhe u rivendosën në vlerat e parazgjedhura. Kontrollo kyçjen e portofolit, intervalin e alarmeve dhe monedhën.</string>
+    <string name="backup_restore_interrupted_title">Rikthimi u ndërpre</string>
+    <string name="backup_restore_interrupted_rolled_back">Aplikacioni u mbyll gjatë rikthimit të një kopjeje rezervë. Të dhënat e mëparshme u kthyen; nga kopja nuk u mbajt asgjë.</string>
+    <string name="backup_restore_interrupted_incomplete">Aplikacioni u mbyll gjatë rikthimit të një kopjeje rezervë dhe të dhënat e mëparshme nuk u kthyen plotësisht. Kontrollo listën e ndjekjes dhe portofolin, ose rikthe sërish kopjen te «%1$s» në Cilësime.</string>
+    <string name="backup_not_verified">Skedari i kopjes rezervë nuk u verifikua pas ruajtjes – i rilexuar ndryshon. Ruaje kopjen në një skedar të ri.</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">Portofoli nuk u rikthye nga kopja rezervë e sistemit</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">Kopja e portofolit nga kopja rezervë e sistemit Android nuk u lexua as në provën e dytë dhe u fshi. Nëse ke një skedar kopjeje rezervë, rikthe atë te Cilësimet, nën “%1$s”.</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">Të dhënat e ruajtura nuk mund të lexohen tani, ndaj portofoli nuk shfaqet dhe nuk mund të ndryshohet. Rinis aplikacionin.</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">Të dhënat e ruajtura nuk mund të lexohen tani, ndaj lista nuk shfaqet dhe nuk mund të ndryshohet. Rinis aplikacionin.</string>
+    <string name="watchlist_storage_locked">Lista nuk mund të ndryshohet: të dhënat e ruajtura nuk mund të lexohen tani. Rinis aplikacionin.</string>
+    <string name="alarm_save_storage_locked">Alarmet nuk mund të ruhen: të dhënat e ruajtura nuk mund të lexohen tani. Rinis aplikacionin.</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">Kopja rezervë dhe rikthimi nuk janë të mundura tani: të dhënat e ruajtura nuk mund të lexohen. Rinis aplikacionin dhe provo përsëri.</string>
+    <string name="backup_restore_storage_in_memory">Rikthimi nuk është i mundur tani: aplikacioni nuk po ruan të dhëna për momentin (enkriptimi ende jo aktiv), prandaj të dhënat e rikthyera do të humbisnin pas rinisjes. Rinis aplikacionin dhe provo përsëri.</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">Rikthimi nuk është i mundur tani: kopja e sigurisë e të dhënave të tua aktuale nuk u ruajt dot (çelësi nuk është i disponueshëm për momentin). Nuk u ndryshua asgjë. Provo përsëri më vonë ose rinis aplikacionin.</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">Enkriptimi ende nuk është aktiv – portofoli nuk po ruhet dhe ndryshimet humbasin kur mbyllet aplikacioni. Aplikacioni do të provojë sërish në nisjen e ardhshme.</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">Të dhënat e ruajtura nuk mund të lexohen tani, ndaj ndryshimet nuk janë të mundshme. Rinis aplikacionin.</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">Kjo pajisje nuk po jep çelës tani – lista nuk po ruhet dhe ndryshimet humbasin kur mbyllet aplikacioni. Alarmet në sfond janë pezulluar. Aplikacioni do të provojë sërish në nisjen e ardhshme.</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">«Server i yti për adresat» nuk u rikthye – një kopje e paenkriptuar nuk mund ta ndryshojë.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">«Server i yti për adresat» u hoq si në kopje – adresat Bitcoin pyeten sërish te nyje publike.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">«Server i yti për adresat» u zëvendësua me atë nga kopja: %1$s – adresat Bitcoin tani kërkohen atje.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">«Server i yti për adresat» u vendos nga kopja: %1$s – adresat Bitcoin tani kërkohen atje.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">«Portofoli në kopjen e sistemit» u aktivizua nga kopja.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">«Fshih shumat» u çaktivizua nga kopja.</string>
+    <string name="backup_restore_storage_unavailable">Rikthimi nuk është i mundur tani: hapësira ruajtëse e aplikacionit nuk është e disponueshme. Rinis aplikacionin dhe provo përsëri. Të dhënat e tua aktuale nuk kanë ndryshuar.</string>
+    <string name="backup_restore_app_lock_off">Kyçja e portofolit u çaktivizua nga kopja.</string>
+    <string name="backup_save_failed">Kopja nuk u ruajt dot.</string>
+</resources>

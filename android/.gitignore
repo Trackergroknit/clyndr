@@ -1,0 +1,36 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Build-Ausgaben
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Lokale Einstellungen (SDK-Pfad usw.)
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vs/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Signierung — niemals einchecken
+keystore.properties
+*.jks
+*.keystore
+
+# SQLite-Nebendateien – nie einchecken
+*.db-wal
+*.db-shm

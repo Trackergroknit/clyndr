@@ -1,0 +1,272 @@
+{
+  "_comment": "Börsen-Logos (ExchangeLogos): jede registrierte Börse hat genau ein mitgeliefertes Logo (Name im Paket exchange_logos.bin; Futures und Ableger teilen das der Mutterbörse) oder ein festes Symbol (DexScreener, EZB). Das Paket enthält genau die Namen aus ExchangeLogos, jedes Logo ist ein PNG. Android ExchangeLogosParityTest, iOS ExchangeLogosParityTests.",
+  "keys": {
+    "Coinbase": {
+      "logo": "gdax"
+    },
+    "Kraken": {
+      "logo": "kraken"
+    },
+    "GateIo": {
+      "logo": "gate"
+    },
+    "Binance": {
+      "logo": "binance"
+    },
+    "BinanceUs": {
+      "logo": "binanceus"
+    },
+    "Kucoin": {
+      "logo": "kucoin"
+    },
+    "Okex": {
+      "logo": "okex"
+    },
+    "OkexFutures": {
+      "logo": "okex"
+    },
+    "BinanceFutures": {
+      "logo": "binance"
+    },
+    "Bybit": {
+      "logo": "bybit"
+    },
+    "BybitFutures": {
+      "logo": "bybit"
+    },
+    "Bitget": {
+      "logo": "bitget"
+    },
+    "BitgetFutures": {
+      "logo": "bitget"
+    },
+    "Mexc": {
+      "logo": "mexc"
+    },
+    "MexcFutures": {
+      "logo": "mexc"
+    },
+    "Htx": {
+      "logo": "htx"
+    },
+    "HtxFutures": {
+      "logo": "htx"
+    },
+    "Bitfinex": {
+      "logo": "bitfinex"
+    },
+    "Bitstamp": {
+      "logo": "bitstamp"
+    },
+    "Bitvavo": {
+      "logo": "bitvavo"
+    },
+    "CryptoCom": {
+      "logo": "cryptocom"
+    },
+    "Gemini": {
+      "logo": "gemini"
+    },
+    "Hyperliquid": {
+      "logo": "hyperliquid"
+    },
+    "Aster": {
+      "logo": "aster"
+    },
+    "BingX": {
+      "logo": "bingx"
+    },
+    "BingXFutures": {
+      "logo": "bingx"
+    },
+    "Lighter": {
+      "logo": "lighter"
+    },
+    "Woo": {
+      "logo": "woo"
+    },
+    "WooFutures": {
+      "logo": "woo"
+    },
+    "Deribit": {
+      "logo": "deribit"
+    },
+    "Phemex": {
+      "logo": "phemex"
+    },
+    "PhemexFutures": {
+      "logo": "phemex"
+    },
+    "BitunixFutures": {
+      "logo": "bitunix"
+    },
+    "Poloniex": {
+      "logo": "poloniex"
+    },
+    "OneTrading": {
+      "logo": "onetrading"
+    },
+    "Upbit": {
+      "logo": "upbit"
+    },
+    "Bithumb": {
+      "logo": "bithumb"
+    },
+    "BitFlyer": {
+      "logo": "bitflyer"
+    },
+    "Bitbank": {
+      "logo": "bitbank"
+    },
+    "Coincheck": {
+      "logo": "coincheck"
+    },
+    "Btcturk": {
+      "logo": "btcturk"
+    },
+    "Paribu": {
+      "logo": "paribu"
+    },
+    "Icrypex": {
+      "logo": "icrypex"
+    },
+    "Bitso": {
+      "logo": "bitso"
+    },
+    "MercadoBitcoin": {
+      "logo": "mercadobitcoin"
+    },
+    "Indodax": {
+      "logo": "indodax"
+    },
+    "ZebPay": {
+      "logo": "zebpay"
+    },
+    "CoinDcx": {
+      "logo": "coindcx"
+    },
+    "HashKey": {
+      "logo": "hashkey"
+    },
+    "IndependentReserve": {
+      "logo": "independentreserve"
+    },
+    "BtcMarkets": {
+      "logo": "btcmarkets"
+    },
+    "Luno": {
+      "logo": "luno"
+    },
+    "Bitkub": {
+      "logo": "bitkub"
+    },
+    "BinanceTh": {
+      "logo": "binance"
+    },
+    "CoinsPh": {
+      "logo": "coinsph"
+    },
+    "Coinone": {
+      "logo": "coinone"
+    },
+    "WhiteBit": {
+      "logo": "whitebit"
+    },
+    "MaxMaicoin": {
+      "logo": "maxmaicoin"
+    },
+    "BitoPro": {
+      "logo": "bitopro"
+    },
+    "BinanceTr": {
+      "logo": "binance"
+    },
+    "Foxbit": {
+      "logo": "foxbit"
+    },
+    "Bit2Me": {
+      "logo": "bit2me"
+    },
+    "Valr": {
+      "logo": "valr"
+    },
+    "WazirX": {
+      "logo": "wazirx"
+    },
+    "Buda": {
+      "logo": "buda"
+    },
+    "Tokocrypto": {
+      "logo": "tokocrypto"
+    },
+    "UpbitTh": {
+      "logo": "upbit"
+    },
+    "UpbitId": {
+      "logo": "upbitid"
+    },
+    "CoinJar": {
+      "logo": "coinjar"
+    },
+    "GmoCoin": {
+      "logo": "gmocoin"
+    },
+    "Latoken": {
+      "logo": "latoken"
+    },
+    "NonKyc": {
+      "logo": "nonkyc"
+    },
+    "Bitpanda": {
+      "logo": "bitpanda"
+    },
+    "CoinSpot": {
+      "logo": "coinspot"
+    },
+    "Quidax": {
+      "logo": "quidax"
+    },
+    "Swyftx": {
+      "logo": "swyftx"
+    },
+    "Ndax": {
+      "logo": "ndax"
+    },
+    "BitOasis": {
+      "logo": "bitoasis"
+    },
+    "DexScreener": {
+      "symbol": "DEX"
+    },
+    "EcbReference": {
+      "symbol": "FOREX"
+    },
+    "NbuReference": {
+      "symbol": "FOREX"
+    },
+    "NbpReference": {
+      "symbol": "FOREX"
+    }
+  },
+  "shared": [
+    [
+      "Binance",
+      "BinanceFutures",
+      "BinanceTh",
+      "BinanceTr"
+    ],
+    [
+      "Upbit",
+      "UpbitTh"
+    ],
+    [
+      "Okex",
+      "OkexFutures"
+    ],
+    [
+      "Bybit",
+      "BybitFutures"
+    ]
+  ],
+  "distinct": 66
+}

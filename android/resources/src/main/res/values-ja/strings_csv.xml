@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: CSV-Import -->
+    <string name="portfolio_csv_import_action">CSV を読み込む</string>
+    <string name="portfolio_csv_import_all_transfer">すべて自分のウォレットへ</string>
+    <string name="portfolio_csv_import_all_withdrawal">すべてポートフォリオから外す</string>
+    <string name="portfolio_csv_import_choice_proposed">候補：%1$s と一致</string>
+    <string name="portfolio_csv_import_choice_transfer">自分のウォレットへ（振替）</string>
+    <string name="portfolio_csv_import_choice_withdrawal">ポートフォリオから外れる（出庫）</string>
+    <string name="portfolio_csv_import_choose_each">出庫ごとに行き先を選んでください。</string>
+    <string name="portfolio_csv_import_columns">認識した列：%1$s</string>
+    <string name="portfolio_csv_import_duplicate_lines">読み込み済み：%1$s 行目</string>
+    <string name="portfolio_csv_import_confirm">読み込む（%1$d）</string>
+    <string name="portfolio_csv_import_date_day_first">日/月</string>
+    <string name="portfolio_csv_import_date_month_first">月/日</string>
+    <string name="portfolio_csv_import_date_order">あいまいな日付（例：03/04/2024）の読み方：</string>
+    <string name="portfolio_csv_import_decimal">あいまいな数値（例：%1$s）の読み方：</string>
+    <plurals name="portfolio_csv_import_done">
+        <item quantity="other">%d 件の取引を読み込みました</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_duplicates">
+        <item quantity="other">インポート済み %d 件（スキップ）</item>
+    </plurals>
+    <string name="portfolio_csv_import_format">形式：%1$s</string>
+    <string name="portfolio_csv_import_line">%1$d 行目：%2$s</string>
+    <string name="portfolio_csv_import_loading">ファイルと日次レートを読み込み中…</string>
+    <string name="portfolio_csv_import_progress">%2$s 行中 %1$s 行目</string>
+    <string name="portfolio_csv_import_saving">取引を保存しています…</string>
+    <string name="portfolio_csv_import_missing_fx">%1$s 行目の日次レートがありません – 価格・手数料が欠けています。</string>
+    <string name="portfolio_csv_import_missing_price">%1$s 行目はファイルに価格がありません – 価格なしで読み込みました。</string>
+    <string name="portfolio_csv_import_fee_in_price">%1$s 行目に手数料が 2 件あります：法定通貨の手数料は価格に含め、コインの手数料は受け取った数量を減らすか渡した数量を増やします。</string>
+    <string name="portfolio_csv_import_pending_differs">%1$s 行目：同じ入庫または出庫の保留中と記帳済みの記録で数量が異なります – 両方を読み込みました、残高を確認。</string>
+    <string name="portfolio_csv_import_more">+ 他 %1$d 件</string>
+    <plurals name="portfolio_csv_import_new">
+        <item quantity="other">新しい取引 %d 件</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_skipped">
+        <item quantity="other">%d 行をスキップ</item>
+    </plurals>
+    <string name="portfolio_csv_import_stable_swaps">ステーブルコイン（USDT、USDC …）での売買はスワップとして記録されます – ステーブルコインは保有量に表示されます。</string>
+    <string name="portfolio_csv_import_transfer_ambiguous">候補が複数あります – 正しいものを選ぶか、選ばないでください。</string>
+    <string name="portfolio_csv_import_transfer_loose">手数料が高いか到着が遅れています – 同じ送金か確認してください。</string>
+    <string name="portfolio_csv_import_transfer_fee">ネットワーク手数料：%1$s</string>
+    <string name="portfolio_csv_import_transfer_link">1件の振替として記録</string>
+    <string name="portfolio_csv_import_transfer_stored">以前のインポートの対応取引</string>
+    <string name="portfolio_csv_import_transfers_hint">同じコインの出庫とそれに合う入庫を1件の振替にまとめます：取得価格と保有期間は引き継がれ、差額はネットワーク手数料になります。</string>
+    <string name="portfolio_csv_import_transfers_title">アカウント間の振替</string>
+    <string name="portfolio_csv_import_unreadable">対応している取引が見つかりません。対応形式：Relai、Swissquote、Kraken、Binance、Coinbase、Bitpanda の CSV エクスポート。</string>
+    <!-- Datei über 16 MB bzw. über den Zeilen-/Spaltengrenzen; %1$s = Zeilengrenze (200 000) -->
+    <string name="portfolio_csv_import_too_large">ファイルが大きすぎてインポートできません（上限 16 MB・%1$s 行）。期間を短く分けてエクスポートし、順番にインポートしてください。</string>
+    <string name="portfolio_csv_import_failed">インポートできませんでした。何も保存されていません。もう一度お試しください。</string>
+    <string name="portfolio_csv_import_locked">インポートできません：保存済みのデータを今は読み取れません。アプリを再起動してください。</string>
+    <string name="portfolio_csv_import_withdrawals_title">出庫 – コインはどこへ？</string>
+    <string name="portfolio_csv_import_zone">タイムゾーンのない時刻の扱い：%1$s</string>
+    <string name="portfolio_csv_import_zone_device">端末（%1$s）</string>
+    <string name="portfolio_csv_skip_bad_date">日付を読み取れません</string>
+    <string name="portfolio_csv_skip_bad_number">数値を読み取れません</string>
+    <string name="portfolio_csv_skip_fee_exceeds">手数料 ≥ 受取数量</string>
+    <string name="portfolio_csv_skip_internal_move">自分のアカウント間の移動 – 記録するものはありません</string>
+    <string name="portfolio_csv_skip_missing">項目が不足</string>
+    <string name="portfolio_csv_skip_ambiguous">同じ秒に区別できない複数の取引 – 手動で入力</string>
+    <string name="portfolio_csv_skip_not_crypto">暗号資産ではない</string>
+    <string name="portfolio_csv_skip_possible_duplicate">インポート済みの可能性（ほぼ同じ取引） – 手動で確認してください</string>
+    <string name="portfolio_csv_skip_two_fees">単位の異なる手数料が2つ – スワップを手動で入力</string>
+    <string name="portfolio_csv_skip_unsupported">未対応の種類</string>
+
+    <!-- Portfolio: Importe ansehen und rückgängig machen -->
+    <string name="portfolio_import_undo">元に戻す</string>
+    <plurals name="portfolio_import_undo_confirm">
+        <item quantity="other">このインポートの取引 %d 件を削除しますか？手入力の記録と他のインポートは残ります。</item>
+    </plurals>
+    <string name="portfolio_import_undo_title">インポートを元に戻しますか？</string>
+    <plurals name="portfolio_import_undone">
+        <item quantity="other">インポートした取引 %d 件を削除しました</item>
+    </plurals>
+    <plurals name="portfolio_imports_count">
+        <item quantity="other">%d 件の取引</item>
+    </plurals>
+    <string name="portfolio_imports_empty">インポートなし</string>
+    <string name="portfolio_imports_title">インポート</string>
+
+    <string name="portfolio_csv_skip_duplicate_txid_different">同じ取引 ID で数量が異なる – 手動で確認</string>
+    <string name="portfolio_csv_skip_staking_unpaired">対応する記帳のないステーキング記帳 – 残高を確認</string>
+    <string name="portfolio_csv_skip_amount_too_small">数量が小さすぎます – 保存時に0になります</string>
+    <string name="portfolio_csv_skip_invalid_swap">有効な受け取ったコインまたは数量のないスワップ</string>
+
+    <!-- CSV-Import: Lesart (Zeitzone, Tag/Monat, Dezimalzeichen) geändert, Datei wird neu gelesen -->
+    <string name="portfolio_csv_import_rereading">ファイルを読み直しています…</string>
+    <!-- CSV-Import-Vorschau: Anzahl Zeilen eines Hinweises (darunter der Satz mit den ersten Zeilennummern) -->
+    <plurals name="portfolio_csv_import_line_count">
+        <item quantity="other">%d 行</item>
+    </plurals>
+    <!-- CSV-Import: Zeitzone des Kurstags, Tageskurse nicht geladen, «Trotzdem importieren» bei Zeilen ohne Tageskurs und die Vermerke in der Notiz -->
+    <string name="portfolio_csv_import_fx_zone">日次レートの基準日（暦日）のタイムゾーン：%1$s</string>
+    <string name="portfolio_csv_import_rates_failed">日次レートを読み込めませんでした。</string>
+    <string name="portfolio_csv_import_anyway">このまま読み込む</string>
+    <string name="portfolio_csv_import_anyway_hint">日次レートがない場合、価格または手数料は入力するまで欠けたままです。再試行するか、そのままインポートしてください。該当する取引にはメモが付きます。</string>
+    <string name="portfolio_csv_note_price_no_rate">日次レートなしの価格</string>
+    <string name="portfolio_csv_note_fee_no_rate">日次レートなしの手数料</string>
+    <string name="portfolio_csv_import_no_rates_for">%1$s には日次レートがないため、再試行しても解決しません。このまま読み込む場合、その取引にはメモが付きます。</string>
+    <string name="portfolio_csv_import_blocked_rates">先に上で、日次レートのない行の扱いを決めてください。</string>
+</resources>

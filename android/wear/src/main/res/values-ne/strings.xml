@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">कुनै कोइन छानिएको छैन</string>
+    <string name="watch_loading">लोड हुँदैछ…</string>
+    <string name="watch_error">एक्सचेन्जहरूमा पुग्न सकिएन</string>
+    <string name="watch_updated">%1$s सम्मको</string>
+    <string name="watch_refresh">रिफ्रेस गर्नुहोस्</string>
+    <string name="watch_choose">कोइन छान्नुहोस्</string>
+    <string name="watch_notify_channel">फोनबाट</string>
+    <string name="watch_alarm_channel">फोनबाट सचेतनाहरू</string>
+    <string name="watch_choose_hint">कोइन: बढीमा %1$d</string>
+    <string name="watch_complication_label">मूल्य</string>
+    <string name="a11y_watch_row">%1$s %2$s, 24 घण्टामा %3$s</string>
+    <string name="watch_list_from_phone">फोनको सूची</string>
+    <string name="watch_phone_empty">फोनमा कुनै मनपर्ने छैन</string>
+    <string name="watch_portfolio">पोर्टफोलियो</string>
+    <string name="watch_portfolio_today">आज %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">रकम लुकाइएको</string>
+    <string name="watch_portfolio_off">बन्द</string>
+    <string name="watch_portfolio_turn_on">फोनमा सक्रिय गर्नुहोस्</string>
+    <string name="a11y_watch_outdated">मूल्य पुरानो भयो</string>
+    <string name="a11y_watch_no_price_unreachable">मूल्य छैन, %1$s सम्म पुग्न सकिएन</string>
+    <string name="a11y_watch_no_price_phone_only">मूल्य छैन, घडीले यो जोडी लोड गर्न सक्दैन</string>
+    <string name="a11y_watch_no_price_via_phone">मूल्य छैन, घडीले %1$s का मूल्यहरू फोनबाट मात्र पाउँछ</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">मूल्य छैन, अहिले एक्सचेन्जहरूमा पुग्न सकिएन</string>
+    <string name="watch_no_price_phone">फोनबाट मात्र</string>
+    <string name="watch_no_price_unreachable">पुग्न सकिएन</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">%1$d मिनेटअघि अन्तिम पटक अपडेट गरिएको</item>
+        <item quantity="other">%1$d मिनेटअघि अन्तिम पटक अपडेट गरिएको</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">%1$d घण्टाअघि अन्तिम पटक अपडेट गरिएको</item>
+        <item quantity="other">%1$d घण्टाअघि अन्तिम पटक अपडेट गरिएको</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">%1$d दिनअघि अन्तिम पटक अपडेट गरिएको</item>
+        <item quantity="other">%1$d दिनअघि अन्तिम पटक अपडेट गरिएको</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s ले अब मूल्य दिँदैन</string>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">إضافة عنوان</string>
+    <string name="portfolio_address_count">احتساب</string>
+    <string name="portfolio_address_error">فشل التحديث</string>
+    <string name="portfolio_address_hint">عنوان عام (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) أو xpub</string>
+    <string name="portfolio_address_label">التسمية (اختياري)</string>
+    <string name="portfolio_address_not_since_buy">من عنوان · خارج «منذ الشراء»: %1$s</string>
+    <string name="portfolio_address_overlap">موجودة أيضًا في معاملاتك: %1$s – لا يُحتسب إلا ما يزيد في العنوان عن معاملاتك في هذه المحفظة.</string>
+    <string name="portfolio_address_overlap_ask">أنت تسجّل %1$s بالفعل بمعاملاتك. هل يُضاف رصيد هذا العنوان إلى المحفظة أم يُعرض فقط؟</string>
+    <string name="portfolio_address_overlap_auto">«%1$s» يُعرض الآن فقط ولا يُحتسب – %2$s موجودة أيضًا في معاملاتك.</string>
+    <string name="portfolio_address_overlap_title">نفس العملات الموجودة في معاملاتك؟</string>
+    <string name="portfolio_address_period_observed">تُحتسب العناوين المراقَبة من أول رصيد مرصود؛ والتغييرات اللاحقة تدفقات داخلة/خارجة وليست ربحًا.</string>
+    <string name="portfolio_address_privacy">يُرسَل العنوان العام فقط إلى %1$s – لا مفاتيح ولا عبارات استرداد (seed) أبدًا. يراه المزوّد مع عنوان IP الخاص بك. يُفحص مرة كل 10 دقائق على الأكثر.</string>
+    <string name="portfolio_address_remove">إزالة العنوان</string>
+    <string name="portfolio_address_retarget">تغيير الوجهة</string>
+    <string name="portfolio_address_retarget_ask">تحويل %1$s: الوجهة «%2$s» ← «%3$s»؟</string>
+    <string name="portfolio_address_retarget_confirm">تغيير</string>
+    <string name="portfolio_address_show_only">العرض فقط، دون إضافة إلى المحفظة</string>
+    <string name="portfolio_address_show_only_short">العرض فقط</string>
+    <string name="portfolio_address_tokens">احتساب الرموز المميزة</string>
+    <string name="portfolio_address_withdrawal_match">نفس كمية تحويلك إلى «%1$s» – اجعل الوجهة هذا العنوان، وإلا فستُحتسب مرتين.</string>
+    <string name="portfolio_address_xpub_privacy">يكشف xpub جميع عناوين هذه المحفظة الرقمية. تُشتق على جهازك؛ ولا تُرسل إلى %1$s إلا عناوين منفردة – 40 طلبًا على الأقل في البحث الأول ثم أقل. لا تُقبل المفاتيح الخاصة (xprv) أبدًا.</string>
+    <string name="portfolio_address_xpub_gap">يتوقف البحث عندما يبلغ عدد العناوين غير المستخدمة المتتالية %1$d (معيار BIP44 الذي تستخدمه معظم المحافظ). لا يُحتسب عنوان مستخدم يقع بعد هذه الفجوة – أضفه بشكل منفصل.</string>
+    <string name="portfolio_address_xpub_used">العناوين المستخدمة: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">عناوين مستخدمة كثيرة جدًا للتحديث</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">عناوين كثيرة جدًا – قد لا يتم التعرّف على الدفعات الجديدة إلى العناوين القديمة الفارغة</string>
+    <string name="portfolio_addresses_title">العناوين</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">لا يمكن مراقبة عناوين Bitcoin Cash: لا توجد خدمة عامة مجانية بلا مفتاح API تسمح شروطها بذلك.</string>
+    <string name="address_bep2_shutdown">أُوقفت BNB Beacon Chain (BEP-2) في 2024 – الأرصدة الآن على BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">المجموع الاختباري خاطئ – خطأ في الكتابة؟</string>
+    <string name="address_doge_unsupported">لا يمكن مراقبة عناوين Dogecoin: لا توجد خدمة عامة مجانية بلا مفتاح API تسمح شروطها بذلك.</string>
+    <string name="address_duplicate">هذا العنوان مضاف بالفعل</string>
+    <string name="address_ens">أسماء ENS غير مدعومة – أدخل عنوان 0x</string>
+    <string name="address_invalid">ليس عنوانًا صالحًا لشبكة مدعومة</string>
+    <string name="address_limit">20 عنوانًا كحد أقصى</string>
+    <string name="address_secret">يبدو هذا مفتاحًا خاصًا أو عبارة استرداد (seed) – لا تُدخله في أي مكان أبدًا. العناوين العامة فقط.</string>
+    <string name="address_testnet">عناوين Testnet غير مدعومة</string>
+    <string name="address_unsupported">نوع العنوان هذا غير مدعوم</string>
+    <string name="address_wrong_chain">العنوان يتبع شبكة أخرى</string>
+    <string name="address_xpub_multisig">مفاتيح multisig (Ypub/Zpub) غير مدعومة</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">حساب Taproot ‏(BIP86): تُشتق من هذا المفتاح عناوين bc1p…، للاستلام والفكّة.</string>
+    <string name="portfolio_address_taproot_hint">محفظة Taproot؟ الصق بدلًا من ذلك الواصف tr(…) من محفظتك – إذ يُبحث في xpub العادي عن عناوين Legacy وSegWit فقط.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">تعذّر الوصول إلى الخادم الخاص</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">من يشغّل %1$s يرى كل العناوين المستعلَم عنها من هذه المحفظة ويمكنه ربطها ببعضها وبعنوان IP الخاص بك.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">لتجنّب ذلك أدخل خادمك الخاص من الإعدادات › المحفظة › خادم خاص للعناوين.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="zero">+%1$d رمز غير معروف (غير محتسب)</item>
+        <item quantity="one">+%1$d رمز غير معروف (غير محتسب)</item>
+        <item quantity="two">+%1$d رمزان غير معروفين (غير محتسبين)</item>
+        <item quantity="few">+%1$d رموز غير معروفة (غير محتسبة)</item>
+        <item quantity="many">+%1$d رمزًا غير معروف (غير محتسبة)</item>
+        <item quantity="other">+%1$d رمز غير معروف (غير محتسبة)</item>
+    </plurals>
+</resources>

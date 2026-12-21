@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Kurse direkt bei den Börsen (Binance, Bybit, OKX); keine weiteren Berechtigungen -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- «Auf der Uhr zeigen» (Handy-Schalter): Mitteilungen des Handys zeigt die Uhr-App selbst -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-feature android:name="android.hardware.type.watch" />
+
+    <!-- dataExtractionRules gilt ab Android 12 (API 31, minSdk 30); bis Android 11 deckt allowBackup="false" den Fall
+         ab, darum kein fullBackupContent (Lint DataExtractionRules unterdrückt) -->
+    <application
+        tools:ignore="DataExtractionRules"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_watch"
+        android:label="@string/watch_app_name"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@android:style/Theme.DeviceDefault"
+        tools:targetApi="31">
+
+        <!-- Eigenständig: läuft ohne die Handy-App -->
+        <meta-data
+            android:name="com.google.android.wearable.standalone"
+            android:value="true" />
+
+        <activity
+            android:name=".WatchActivity"
+            android:exported="true"
+            android:taskAffinity="">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Vom Handy über die Wear-Daten-Schicht: Wahl und Coin-Kürzel, Kurse, die das Handy schon hat, und (nur mit
+             Schalter) der Portfolio-Wert (/cc/watch, /cc/watch/quotes, /cc/watch/portfolio) -->
+        <service
+            android:name=".WatchDataListener"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.DATA_CHANGED" />
+                <data
+                    android:host="*"
+                    android:pathPrefix="/cc/watch"
+                    android:scheme="wear" />
+            </intent-filter>
+            <!-- Bitte des Handys: Zähler für «Akku & Aktivität» jetzt schicken -->
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED" />
+                <data
+                    android:host="*"
+                    android:path="/cc/usage/request"
+                    android:scheme="wear" />
+                <!-- «Auf der Uhr zeigen»: Mitteilung vom Handy zeigen bzw. entfernen -->
+                <data
+                    android:host="*"
+                    android:path="/cc/notify"
+                    android:scheme="wear" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".PriceComplicationService"
+            android:exported="true"
+            android:icon="@mipmap/ic_watch"
+            android:label="@string/watch_complication_label"
+            android:permission="com.google.android.wearable.permission.BIND_COMPLICATION_PROVIDER">
+            <intent-filter>
+                <action android:name="android.support.wearable.complications.ACTION_COMPLICATION_UPDATE_REQUEST" />
+            </intent-filter>
+            <meta-data
+                android:name="android.support.wearable.complications.SUPPORTED_TYPES"
+                android:value="SHORT_TEXT,LONG_TEXT" />
+            <meta-data
+                android:name="android.support.wearable.complications.UPDATE_PERIOD_SECONDS"
+                android:value="900" />
+        </service>
+
+        <!-- Portfolio-Wert vom Handy (nur mit «Portfolio-Wert auf der Uhr»); neu gezeichnet bei jedem neuen Wert,
+             alle 15 Min. nur für das Alter -->
+        <!-- Kachel: die ersten Favoriten mit Kurs, Tippen öffnet die App -->
+        <service
+            android:name=".PriceTileService"
+            android:exported="true"
+            android:icon="@mipmap/ic_watch"
+            android:label="@string/watch_app_name"
+            android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
+            <intent-filter>
+                <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />
+            </intent-filter>
+            <meta-data
+                android:name="androidx.wear.tiles.PREVIEW"
+                android:resource="@mipmap/ic_watch" />
+        </service>
+        <service
+            android:name=".PortfolioComplicationService"
+            android:exported="true"
+            android:icon="@mipmap/ic_watch"
+            android:label="@string/watch_portfolio"
+            android:permission="com.google.android.wearable.permission.BIND_COMPLICATION_PROVIDER">
+            <intent-filter>
+                <action android:name="android.support.wearable.complications.ACTION_COMPLICATION_UPDATE_REQUEST" />
+            </intent-filter>
+            <meta-data
+                android:name="android.support.wearable.complications.SUPPORTED_TYPES"
+                android:value="SHORT_TEXT,LONG_TEXT" />
+            <meta-data
+                android:name="android.support.wearable.complications.UPDATE_PERIOD_SECONDS"
+                android:value="900" />
+        </service>
+    </application>
+</manifest>

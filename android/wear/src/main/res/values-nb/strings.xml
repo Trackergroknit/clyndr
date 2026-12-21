@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Ingen mynter valgt</string>
+    <string name="watch_loading">Laster…</string>
+    <string name="watch_error">Børser kan ikke nås</string>
+    <string name="watch_updated">Kl. %1$s</string>
+    <string name="watch_refresh">Oppdater</string>
+    <string name="watch_choose">Velg mynter</string>
+    <string name="watch_notify_channel">Fra telefonen</string>
+    <string name="watch_alarm_channel">Varsler fra telefonen</string>
+    <string name="watch_choose_hint">Mynter: maks. %1$d</string>
+    <string name="watch_complication_label">Kurs</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s på 24 timer</string>
+    <string name="watch_list_from_phone">Liste fra telefonen</string>
+    <string name="watch_phone_empty">Ingen favoritter på telefonen</string>
+    <string name="watch_portfolio">Portefølje</string>
+    <string name="watch_portfolio_today">%1$s i dag</string>
+    <string name="a11y_watch_portfolio_hidden">beløp skjult</string>
+    <string name="watch_portfolio_off">av</string>
+    <string name="watch_portfolio_turn_on">slå på i telefonen</string>
+    <string name="a11y_watch_outdated">Kursen er utdatert</string>
+    <string name="a11y_watch_no_price_unreachable">ingen kurs, %1$s kan ikke nås</string>
+    <string name="a11y_watch_no_price_phone_only">ingen kurs, klokken kan ikke hente dette paret</string>
+    <string name="a11y_watch_no_price_via_phone">ingen kurs, klokken får kurser fra %1$s bare via telefonen</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">ingen kurs, børsene kan ikke nås akkurat nå</string>
+    <string name="watch_no_price_phone">bare via telefonen</string>
+    <string name="watch_no_price_unreachable">kan ikke nås</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">sist oppdatert for %1$d minutt siden</item>
+        <item quantity="other">sist oppdatert for %1$d minutter siden</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">sist oppdatert for %1$d time siden</item>
+        <item quantity="other">sist oppdatert for %1$d timer siden</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">sist oppdatert for %1$d dag siden</item>
+        <item quantity="other">sist oppdatert for %1$d dager siden</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s leverer ikke lenger priser</string>
+</resources>

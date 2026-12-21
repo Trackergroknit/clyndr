@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uhr-App; watch_updated: %1$s Uhrzeit; watch_choose_hint: %1$d Höchstzahl; a11y_watch_row: Coin, Kurs, Änderung -->
+    <string name="watch_app_name" translatable="false">Crypto Checker</string>
+    <string name="watch_empty">No coins chosen</string>
+    <string name="watch_loading">Loading…</string>
+    <string name="watch_error">Exchanges not reachable</string>
+    <string name="watch_updated">As of %1$s</string>
+    <string name="watch_refresh">Refresh</string>
+    <string name="watch_choose">Choose coins</string>
+    <string name="watch_notify_channel">From the phone</string>
+    <string name="watch_alarm_channel">Alerts from the phone</string>
+    <string name="watch_choose_hint">Coins: max. %1$d</string>
+    <string name="watch_complication_label">Price</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s in 24 hours</string>
+    <string name="watch_list_from_phone">List from phone</string>
+    <string name="watch_phone_empty">No favorites on the phone</string>
+    <!-- Portfolio-Wert vom Handy; watch_portfolio_today: %1$s = Veränderung «+1.20%» -->
+    <string name="watch_portfolio">Portfolio</string>
+    <string name="watch_portfolio_today">%1$s today</string>
+    <string name="a11y_watch_portfolio_hidden">amount hidden</string>
+    <!-- Portfolio-Komplikation ohne Wert (Schalter «Portfolio-Wert auf der Uhr» aus): kurz watch_portfolio / watch_portfolio_off (möglichst kurz), lang «Portfolio · watch_portfolio_turn_on» -->
+    <string name="watch_portfolio_off">off</string>
+    <string name="watch_portfolio_turn_on">turn on on the phone</string>
+    <!-- Veraltet (WatchFreshness): «Kurs veraltet, zuletzt aktualisiert vor 47 Minuten» — wie a11y_price_outdated / a11y_updated_* der Handy-App -->
+    <string name="a11y_watch_outdated">Price outdated</string>
+    <!-- Kein Kurs («—»), Grund für den Screenreader: %1$s = Börse des Paars vom Handy («Binance Futures») -->
+    <string name="a11y_watch_no_price_unreachable">no price, %1$s not reachable</string>
+    <string name="a11y_watch_no_price_phone_only">no price, the watch cannot load this pair</string>
+    <string name="a11y_watch_no_price_via_phone">no price, the watch gets %1$s prices only from the phone</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">no price, exchanges not reachable right now</string>
+    <!-- Kein Kurs («—»): sichtbarer Kurzgrund in der zweiten Zeile (PHONE_ONLY/VIA_PHONE bzw. OWN_UNREACHABLE/UNREACHABLE) -->
+    <string name="watch_no_price_phone">only via phone</string>
+    <string name="watch_no_price_unreachable">not reachable</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">last updated %1$d minute ago</item>
+        <item quantity="other">last updated %1$d minutes ago</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">last updated %1$d hour ago</item>
+        <item quantity="other">last updated %1$d hours ago</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">last updated %1$d day ago</item>
+        <item quantity="other">last updated %1$d days ago</item>
+    </plurals>
+    <!-- Uhr: Börse des Paars stillgelegt (ExchangeRetirement); %1$s = Name der Börse -->
+    <string name="watch_no_price_retired">%1$s no longer provides prices</string>
+</resources>

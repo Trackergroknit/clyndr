@@ -1,0 +1,4538 @@
+{
+  "_comment": "CSV-Import Relai/Swissquote (CsvImportParser.kt/.swift). Zeiten: ISO-UTC oder Epoch-ms. Beträge als exakter Text. dates: zone = Zeitzone der Zeit ohne Versatz (fehlt = Standard); Herbst-Doppelstunde = späterer Versatz (Winterzeit), Frühlingslücke um ihre Länge vorgerückt (02:30 → 03:30 Sommerzeit), auch westlich von UTC.",
+  "files": [
+    {
+      "name": "relai_basic",
+      "csv": "Date,Transaction Type,BTC Amount,BTC Price,Currency Pair,Fiat Amount (excl. fees),Fiat Currency,Fee,Fee Currency,Destination,Operation ID,Counterparty\r\n2024-09-15T14:23:17Z,Sell,-0.02847593,92341.28,BTC/CHF,2629.45,CHF,0.00,CHF,CH0000000000000000000,op-0001,Relai Switzerland\r\n2024-07-22T09:41:06Z,Buy,0.00284516,95287.63,BTC/CHF,271.05,CHF,2.45,CHF,bc1qexample0000000000000000000000000001,op-0002,Relai Switzerland\r\n2024-06-18T16:52:31Z,Savings plan,0.00371249,,BTC/EUR,321.45,EUR,2.90,EUR,bc1qexample0000000000000000000000000002,op-0003,Relai AG\r\n2024-06-20T08:00:00Z,Withdrawal,0.00500000,,,,,0.00001000,BTC,bc1qexample0000000000000000000000000003,op-0004,\r\n2024-06-21T10:00:00Z,Referral bonus,0.00010000,60000.00,BTC/CHF,6.00,CHF,,CHF,bc1qexample0000000000000000000000000004,op-0005,Relai Switzerland\r\n2024-06-22T10:00:00Z,Cancelled,0.00010000,60000.00,BTC/CHF,6.00,CHF,,CHF,,op-0006,Relai Switzerland\r\n2024-13-01T10:00:00Z,Buy,0.00010000,60000.00,BTC/CHF,6.00,CHF,,CHF,,op-0007,Relai Switzerland\r\n2024-06-23T10:00:00Z,Buy,abc,60000.00,BTC/CHF,6.00,CHF,,CHF,,op-0008,Relai Switzerland\r\n",
+      "format": "RELAI",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SELL",
+          "rawKind": "Sell",
+          "coin": "BTC",
+          "amount": "0.02847593",
+          "price": "92341.28",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-09-15T14:23:17Z",
+          "externalId": "op-0001",
+          "key": "RELAI|op-0001"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.00284516",
+          "price": "95287.63",
+          "quote": "CHF",
+          "fee": "2.45",
+          "feeUnit": "CHF",
+          "time": "2024-07-22T09:41:06Z",
+          "externalId": "op-0002",
+          "key": "RELAI|op-0002"
+        },
+        {
+          "line": 4,
+          "kind": "BUY",
+          "rawKind": "Savings plan",
+          "coin": "BTC",
+          "amount": "0.00371249",
+          "price": "86586.09181438872562619697292113918",
+          "quote": "EUR",
+          "fee": "2.9",
+          "feeUnit": "EUR",
+          "time": "2024-06-18T16:52:31Z",
+          "externalId": "op-0003",
+          "key": "RELAI|op-0003"
+        },
+        {
+          "line": 5,
+          "kind": "WITHDRAWAL",
+          "rawKind": "Withdrawal",
+          "coin": "BTC",
+          "amount": "0.005",
+          "price": null,
+          "quote": null,
+          "fee": "0.00001",
+          "feeUnit": "BTC",
+          "time": "2024-06-20T08:00:00Z",
+          "externalId": "op-0004",
+          "key": "RELAI|op-0004"
+        },
+        {
+          "line": 6,
+          "kind": "REWARD",
+          "rawKind": "Referral bonus",
+          "coin": "BTC",
+          "amount": "0.0001",
+          "price": "60000",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-06-21T10:00:00Z",
+          "externalId": "op-0005",
+          "key": "RELAI|op-0005"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 7,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 8,
+          "reason": "BAD_DATE"
+        },
+        {
+          "line": 9,
+          "reason": "BAD_NUMBER"
+        }
+      ]
+    },
+    {
+      "name": "relai_sats_semicolon_bom",
+      "csv": "﻿Datum;Transaktionstyp;Sats Amount;BTC Price;Fiat Currency;Fee;Fee Currency;Operation ID\n15.01.2024 09:30;Kauf;\"284'516\";\"95'287,63\";CHF;\"2,45\";CHF;op-1001\n2024-07-01 12:00:00;Sparplan;100000;\"61'000,5\";chf;;CHF;op-1002\n2024-07-02 12:00:00;Senden;50000;;;1500;SATS;op-1003\n\"27.10.2024 02:30:00\";Verkauf;\"-1'000'000\";\"65.432,10\";CHF;\"1,20\";CHF;op-1004\n31.03.2024 02:30;Kauf;1000;\"60'000\";CHF;-;CHF;op-1005\n",
+      "format": "RELAI",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Kauf",
+          "coin": "BTC",
+          "amount": "0.00284516",
+          "price": "95287.63",
+          "quote": "CHF",
+          "fee": "2.45",
+          "feeUnit": "CHF",
+          "time": "2024-01-15T08:30:00Z",
+          "externalId": "op-1001",
+          "key": "RELAI|op-1001"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Sparplan",
+          "coin": "BTC",
+          "amount": "0.001",
+          "price": "61000.5",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-07-01T10:00:00Z",
+          "externalId": "op-1002",
+          "key": "RELAI|op-1002"
+        },
+        {
+          "line": 4,
+          "kind": "WITHDRAWAL",
+          "rawKind": "Senden",
+          "coin": "BTC",
+          "amount": "0.0005",
+          "price": null,
+          "quote": null,
+          "fee": "0.000015",
+          "feeUnit": "BTC",
+          "time": "2024-07-02T10:00:00Z",
+          "externalId": "op-1003",
+          "key": "RELAI|op-1003"
+        },
+        {
+          "line": 5,
+          "kind": "SELL",
+          "rawKind": "Verkauf",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "65432.1",
+          "quote": "CHF",
+          "fee": "1.2",
+          "feeUnit": "CHF",
+          "time": "2024-10-27T01:30:00Z",
+          "externalId": "op-1004",
+          "key": "RELAI|op-1004"
+        },
+        {
+          "line": 6,
+          "kind": "BUY",
+          "rawKind": "Kauf",
+          "coin": "BTC",
+          "amount": "0.00001",
+          "price": "60000",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-31T01:30:00Z",
+          "externalId": "op-1005",
+          "key": "RELAI|op-1005"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "swissquote_en",
+      "csv": "Date;Order #;Transaction;Symbol;Name;ISIN;Quantity;Unit price;Costs;Accrued Interest;Net Amount;Balance;Currency\n24-08-2022 07:00:15;00000000;Debit;;;;1.0;2000.00;2.00;0.00;-2002.00;6612.40;CHF\n10-08-2022 15:30:02;113947121;Buy;ORFN;SOME ESG ETF;US0000000000;200.0;19.85;5.96;0.00;-3975.96;168660.08;USD\n09-08-2022 12:22:24;113885172;Buy;BTC;Bitcoin;;0.05;23456.78;11.73;0.00;-1184.57;8614.40;CHF\n09-08-2022 12:22:24;113885172;Buy;BTC;Bitcoin;;0.05;23456.78;0.00;0.00;-1172.84;7441.56;CHF\n16-06-2022 13:14:35;110152600;Sell;ETH;Ethereum;;1.5;1'085.40;8.14;0.00;1619.96;111207.71;USD\n30-06-2022 18:01:13;00000000;Custody Fees;;;;1.0;50.00;3.85;0.00;-53.85;28197.90;CHF\n01-07-2022 10:00:00;00000000;Crypto Withdrawal;BTC;Bitcoin;;0.02;;;0.00;0.00;;CHF\n30-06-2022 16:35:13;00000000;Dividend;VEUD;VANGUARD FTSE EUROPE UCITS ETF;IE00B945VV12;1.0;486.58;0.00;0.00;486.58;941.93;EUR\n",
+      "format": "SWISSQUOTE",
+      "rows": [
+        {
+          "line": 4,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.05",
+          "price": "23456.78",
+          "quote": "CHF",
+          "fee": "11.73",
+          "feeUnit": "CHF",
+          "time": "2022-08-09T10:22:24Z",
+          "externalId": "113885172",
+          "key": "SWISSQUOTE|113885172|L1660047744000|0.05"
+        },
+        {
+          "line": 5,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.05",
+          "price": "23456.78",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2022-08-09T10:22:24Z",
+          "externalId": "113885172",
+          "key": "SWISSQUOTE|113885172|L1660047744000|0.05#2"
+        },
+        {
+          "line": 6,
+          "kind": "SELL",
+          "rawKind": "Sell",
+          "coin": "ETH",
+          "amount": "1.5",
+          "price": "1085.4",
+          "quote": "USD",
+          "fee": "8.14",
+          "feeUnit": "USD",
+          "time": "2022-06-16T11:14:35Z",
+          "externalId": "110152600",
+          "key": "SWISSQUOTE|110152600|L1655385275000|1.5"
+        },
+        {
+          "line": 8,
+          "kind": "WITHDRAWAL",
+          "rawKind": "Crypto Withdrawal",
+          "coin": "BTC",
+          "amount": "0.02",
+          "price": null,
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2022-07-01T08:00:00Z",
+          "externalId": null,
+          "key": "SWISSQUOTE|WITHDRAWAL|BTC|L1656669600000|0.02|-"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 3,
+          "reason": "NOT_CRYPTO"
+        },
+        {
+          "line": 7,
+          "reason": "NOT_CRYPTO"
+        },
+        {
+          "line": 9,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "swissquote_de_15col",
+      "csv": "Transaktionen Export 07-01-2023\r\nDatum;Auftrag #;Transaktionen;Symbol;Name;ISIN;Anzahl;Stückpreis;Kosten;Aufgelaufene Zinsen;Nettobetrag;Währung Nettobetrag;Nettobetrag in der Währung des Kontos;Saldo;Währung;\r\n05-01-2023 09:15:00; 120000001; Kauf; ETH; Ethereum; ; 2.0; 1250.50; 12.51; 0.00; -2513.51; EUR; -2450.00; 1000.00; CHF;\r\n06-01-2023 10:00:00; 120000002; Verkauf; BTC; Bitcoin; ; 0.1; 15800.00; 15.80; 0.00; 1564.20; USD; 1450.00; 2450.00; CHF;\r\n06-01-2023 11:00:00; 120000003; Forex-Gutschrift; ; ; ; 1.0; 1600.00; 0.00; 0.00; 1600.00; USD; 1600.00; 64.89; USD;",
+      "format": "SWISSQUOTE",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Kauf",
+          "coin": "ETH",
+          "amount": "2",
+          "price": "1250.5",
+          "quote": "EUR",
+          "fee": "12.51",
+          "feeUnit": "EUR",
+          "time": "2023-01-05T08:15:00Z",
+          "externalId": "120000001",
+          "key": "SWISSQUOTE|120000001|L1672910100000|2"
+        },
+        {
+          "line": 4,
+          "kind": "SELL",
+          "rawKind": "Verkauf",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": "15800",
+          "quote": "USD",
+          "fee": "15.8",
+          "feeUnit": "USD",
+          "time": "2023-01-06T09:00:00Z",
+          "externalId": "120000002",
+          "key": "SWISSQUOTE|120000002|L1672999200000|0.1"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 5,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "generic_tab",
+      "csv": "Timestamp\tType\tAsset\tAmount\tPrice\tCurrency\tFee\tFee Currency\tID\n2024-02-01T10:00:00+01:00\tStaking Reward\teth\t0.0012\t2100.5\tusd\t\t\ttx-1\n2024-02-02 08:00:00.250\tDeposit\tSOL\t3\t\t\t\t\t\n2024-02-03T00:00:00Z\t\"Buy\nmarket\"\tBTC\t0.01\t\tUSD\t0.0001\tETH\t\n2024-02-04T00:00:00Z\tBuy\t\t0.01\t40000\tUSD\t\t\t\n2024-02-05T00:00:00Z\tBuy\tBTC\t0.01\t40000\t\t\t\t",
+      "format": "GENERIC",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "REWARD",
+          "rawKind": "Staking Reward",
+          "coin": "ETH",
+          "amount": "0.0012",
+          "price": "2100.5",
+          "quote": "USD",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-02-01T09:00:00Z",
+          "externalId": "tx-1",
+          "key": "GENERIC|tx-1|REWARD|ETH|1706778000000|0.0012"
+        },
+        {
+          "line": 3,
+          "kind": "DEPOSIT",
+          "rawKind": "Deposit",
+          "coin": "SOL",
+          "amount": "3",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": 1706857200250,
+          "externalId": null,
+          "key": "GENERIC|DEPOSIT|SOL|L1706860800250|3|-"
+        },
+        {
+          "line": 4,
+          "kind": "BUY",
+          "rawKind": "Buy\nmarket",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": null,
+          "quote": "USD",
+          "fee": "0.0001",
+          "feeUnit": "ETH",
+          "time": "2024-02-03T00:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1706918400000|0.01|-"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 6,
+          "reason": "MISSING_FIELD"
+        },
+        {
+          "line": 7,
+          "reason": "MISSING_FIELD"
+        }
+      ]
+    },
+    {
+      "name": "unknown",
+      "csv": "foo,bar\n1,2\n",
+      "format": "UNKNOWN",
+      "rows": [],
+      "skipped": []
+    },
+    {
+      "name": "empty",
+      "csv": "﻿\n\n",
+      "format": "UNKNOWN",
+      "rows": [],
+      "skipped": []
+    },
+    {
+      "name": "swissquote_swap_legs",
+      "format": "SWISSQUOTE",
+      "csv": "Transaktionen Export 08-01-2023\nDatum;Auftrag #;Transaktionen;Symbol;Name;ISIN;Anzahl;Stückpreis;Kosten;Aufgelaufene Zinsen;Nettobetrag;Währung Nettobetrag;Saldo;Währung;\n07-01-2023 10:00:00; 120000010; Tausch; ETH; Ethereum; ; -1.0; 1300.00; 0.00; 0.00; 1300.00; CHF; 2450.00; CHF;\n07-01-2023 10:00:00; 120000010; Tausch; BTC; Bitcoin; ; 0.08; 16250.00; 2.00; 0.00; -1302.00; CHF; 1148.00; CHF;\n08-01-2023 09:00:00; 120000011; Kauf; BTC; Bitcoin; ; 0.01; 16000.00; 1.00; 0.00; -161.00; CHF; 987.00; CHF;\n",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "SWAP",
+          "rawKind": "Tausch",
+          "coin": "ETH",
+          "amount": "1",
+          "price": null,
+          "quote": "CHF",
+          "fee": "2",
+          "feeUnit": "CHF",
+          "time": "2023-01-07T09:00:00Z",
+          "externalId": "120000010",
+          "key": "SWISSQUOTE|120000010|L1673085600000|1",
+          "toCoin": "BTC",
+          "toAmount": "0.08",
+          "swapValue": "1300"
+        },
+        {
+          "line": 5,
+          "kind": "BUY",
+          "rawKind": "Kauf",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "16000",
+          "quote": "CHF",
+          "fee": "1",
+          "feeUnit": "CHF",
+          "time": "2023-01-08T08:00:00Z",
+          "externalId": "120000011",
+          "key": "SWISSQUOTE|120000011|L1673168400000|0.01"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "generic_swap",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,To Asset,To Amount,Fiat Amount,Currency,Fee,Fee Currency,ID\n2024-03-01T12:00:00Z,Convert,ETH,0.5,BTC,0.025,1500,USD,,,c-1\n2024-03-02T12:00:00Z,Swap out,SOL,10,,,,USD,0.01,SOL,\n2024-03-02T12:00:00Z,Swap in,USDC,1500,,,,USD,,,\n2024-03-03T12:00:00Z,Swap,ADA,100,,,,USD,,,s-9\n2024-03-04T00:00:00Z,Buy,BTC,0.01,,,400,USD,,,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SWAP",
+          "rawKind": "Convert",
+          "coin": "ETH",
+          "amount": "0.5",
+          "price": null,
+          "quote": "USD",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-01T12:00:00Z",
+          "externalId": "c-1",
+          "key": "GENERIC|c-1|SWAP|ETH|1709294400000|0.5",
+          "toCoin": "BTC",
+          "toAmount": "0.025",
+          "swapValue": "1500"
+        },
+        {
+          "line": 3,
+          "kind": "SWAP",
+          "rawKind": "Swap out",
+          "coin": "SOL",
+          "amount": "10",
+          "price": null,
+          "quote": null,
+          "fee": "0.01",
+          "feeUnit": "SOL",
+          "time": "2024-03-02T12:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|SOL|1709380800000|10|-",
+          "toCoin": "USDC",
+          "toAmount": "1500",
+          "swapValue": null
+        },
+        {
+          "line": 6,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "40000",
+          "quote": "USD",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-04T00:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1709510400000|0.01|40000"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 5,
+          "reason": "MISSING_FIELD"
+        }
+      ]
+    },
+    {
+      "name": "generic_swap_two_fees",
+      "_comment": "Tausch mit Gebühr auf beiden Seiten: gleiche Einheit wird zusammengezählt; verschiedene Einheiten = beide Zeilen übersprungen (TWO_FEES), nie still eine Gebühr verwerfen",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,To Asset,To Amount,Fiat Amount,Currency,Fee,Fee Currency,ID\n2024-03-02T12:00:00Z,Swap out,SOL,10,,,,USD,0.01,USD,\n2024-03-02T12:00:00Z,Swap in,USDC,1500,,,,USD,0.02,USD,\n2024-03-05T12:00:00Z,Swap out,ETH,1,,,,USD,0.001,ETH,\n2024-03-05T12:00:00Z,Swap in,BTC,0.05,,,,USD,0.0001,BTC,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SWAP",
+          "rawKind": "Swap out",
+          "coin": "SOL",
+          "amount": "10",
+          "price": null,
+          "quote": null,
+          "fee": "0.03",
+          "feeUnit": "USD",
+          "time": "2024-03-02T12:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|SOL|1709380800000|10|-",
+          "toCoin": "USDC",
+          "toAmount": "1500",
+          "swapValue": null
+        }
+      ],
+      "skipped": [
+        {
+          "line": 4,
+          "reason": "TWO_FEES"
+        },
+        {
+          "line": 5,
+          "reason": "TWO_FEES"
+        }
+      ]
+    },
+    {
+      "name": "kraken_ledger",
+      "_comment": "Kraken Ledgers-Export: trade-Paare je refid (Geld → Kauf/Verkauf, Krypto ↔ Krypto → Tausch), Staking-Zugang = Belohnung, Earn-Umbuchung und Geld-Einzahlung übersprungen, Kürzel vereinheitlicht (XXBT → BTC, DOT.S → DOT), Zeiten in UTC",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"R1\",\"2024-03-01 10:00:00\",\"deposit\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"1000.0000\",\"0.0000\",\"1000.0000\"\n\"L2\",\"T1\",\"2024-03-02 11:00:00\",\"trade\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"-500.0000\",\"0.8000\",\"499.2000\"\n\"L3\",\"T1\",\"2024-03-02 11:00:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.0100000000\",\"0.0000000000\",\"0.0100000000\"\n\"L4\",\"T2\",\"2024-03-03 12:00:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"-0.0040000000\",\"0.0000000000\",\"0.0060000000\"\n\"L5\",\"T2\",\"2024-03-03 12:00:00\",\"trade\",\"\",\"currency\",\"XETH\",\"spot / main\",\"0.0800000000\",\"0.0001000000\",\"0.0799000000\"\n\"L6\",\"S1\",\"2024-03-04 00:00:00\",\"staking\",\"\",\"currency\",\"DOT.S\",\"spot / main\",\"0.5000000000\",\"0.0000000000\",\"10.5000000000\"\n\"L7\",\"E1\",\"2024-03-04 01:00:00\",\"earn\",\"allocation\",\"currency\",\"USDC\",\"spot / main\",\"-100.00000000\",\"0.00000000\",\"0.00000000\"\n\"L8\",\"W1\",\"2024-03-05 09:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.0500000000\",\"0.0035000000\",\"0.0264000000\"\n\"L9\",\"T3\",\"2024-03-06 15:30:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"-0.0060000000\",\"0.0000000000\",\"0.0000000000\"\n\"L10\",\"T3\",\"2024-03-06 15:30:00\",\"trade\",\"\",\"currency\",\"ZCHF\",\"spot / main\",\"330.0000\",\"0.5300\",\"329.4700\"\n",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "50000",
+          "quote": "EUR",
+          "fee": "0.8",
+          "feeUnit": "EUR",
+          "time": "2024-03-02T11:00:00Z",
+          "externalId": "T1",
+          "key": "KRAKEN|T1"
+        },
+        {
+          "line": 5,
+          "kind": "SWAP",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.004",
+          "price": null,
+          "quote": null,
+          "fee": "0.0001",
+          "feeUnit": "ETH",
+          "time": "2024-03-03T12:00:00Z",
+          "externalId": "T2",
+          "key": "KRAKEN|T2",
+          "toCoin": "ETH",
+          "toAmount": "0.08",
+          "swapValue": null
+        },
+        {
+          "line": 7,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "DOT",
+          "amount": "0.5",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-04T00:00:00Z",
+          "externalId": "S1",
+          "key": "KRAKEN|S1"
+        },
+        {
+          "line": 9,
+          "kind": "WITHDRAWAL",
+          "rawKind": "withdrawal",
+          "coin": "ETH",
+          "amount": "0.05",
+          "price": null,
+          "quote": null,
+          "fee": "0.0035",
+          "feeUnit": "ETH",
+          "time": "2024-03-05T09:00:00Z",
+          "externalId": "W1",
+          "key": "KRAKEN|W1"
+        },
+        {
+          "line": 10,
+          "kind": "SELL",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.006",
+          "price": "55000",
+          "quote": "CHF",
+          "fee": "0.53",
+          "feeUnit": "CHF",
+          "time": "2024-03-06T15:30:00Z",
+          "externalId": "T3",
+          "key": "KRAKEN|T3"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "NOT_CRYPTO"
+        },
+        {
+          "line": 8,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "generic_fee_exceeds",
+      "_comment": "Gebühr im Coin ≥ erhaltene Menge (Kauf, Tausch im erhaltenen Coin, Einzahlung): übersprungen mit FEE_EXCEEDS_AMOUNT wie das Erfassen-Blatt",
+      "csv": "Timestamp,Type,Asset,Amount,To Asset,To Amount,Fiat Amount,Currency,Fee,Fee Currency,ID\n2024-04-01T00:00:00Z,Buy,BTC,0.001,,,40,USD,0.001,BTC,b-1\n2024-04-02T00:00:00Z,Buy,BTC,0.01,,,400,USD,0.0001,BTC,b-2\n2024-04-03T00:00:00Z,Convert,ETH,0.5,BTC,0.002,100,USD,0.003,BTC,c-2\n2024-04-04T00:00:00Z,Deposit,SOL,1,,,,,2,SOL,d-1\n",
+      "format": "GENERIC",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "40000",
+          "quote": "USD",
+          "fee": "0.0001",
+          "feeUnit": "BTC",
+          "time": "2024-04-02T00:00:00Z",
+          "externalId": "b-2",
+          "key": "GENERIC|b-2|BUY|BTC|1712016000000|0.01"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "FEE_EXCEEDS_AMOUNT"
+        },
+        {
+          "line": 4,
+          "reason": "FEE_EXCEEDS_AMOUNT"
+        },
+        {
+          "line": 5,
+          "reason": "FEE_EXCEEDS_AMOUNT"
+        }
+      ]
+    },
+    {
+      "name": "generic_stable",
+      "_comment": "Kauf/Verkauf gegen Stablecoin = Tausch (FR/AT): Verkauf BTC gegen USDT → Tausch BTC → USDT (Wert = USDT-Menge), Kauf ETH mit USDT → Tausch USDT → ETH, Kauf SOL mit USDC → Tausch ohne Wert (Tagesschluss), USDT mit EUR bleibt Kauf, ohne Preis bleibt Kauf, Fiat-Betrag der Datei = Stablecoin-Menge, USDC mit USDT → Tausch",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Fiat Amount,Currency,Fee,Fee Currency,ID\n2024-04-01T10:00:00Z,Sell,BTC,0.1,60000,,USDT,6,USDT,\n2024-04-02T10:00:00Z,Buy,ETH,2,3000,,USDT,0.002,ETH,\n2024-04-03T10:00:00Z,Buy,SOL,10,150,,USDC,,,\n2024-04-04T10:00:00Z,Buy,USDT,1000,0.92,,EUR,,,\n2024-04-05 10:00:00,Sell,BTC,0.01,61000,,USDT,,,\n2024-04-06T10:00:00Z,Buy,BTC,0.01,,,USDT,,,\n2024-04-07T10:00:00Z,Sell,ADA,100,,45.5,USDT,,,a-1\n2024-04-08T10:00:00Z,Buy,USDC,500,1,,USDT,,,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SWAP",
+          "rawKind": "Sell",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": null,
+          "quote": "USDT",
+          "fee": "6",
+          "feeUnit": "USDT",
+          "time": "2024-04-01T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|BTC|1711965600000|0.1|-",
+          "toCoin": "USDT",
+          "toAmount": "6000",
+          "swapValue": "6000",
+          "stableSwap": true
+        },
+        {
+          "line": 3,
+          "kind": "SWAP",
+          "rawKind": "Buy",
+          "coin": "USDT",
+          "amount": "6000",
+          "price": null,
+          "quote": "USDT",
+          "fee": "0.002",
+          "feeUnit": "ETH",
+          "time": "2024-04-02T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|USDT|1712052000000|6000|-",
+          "toCoin": "ETH",
+          "toAmount": "2",
+          "swapValue": "6000",
+          "stableSwap": true
+        },
+        {
+          "line": 4,
+          "kind": "SWAP",
+          "rawKind": "Buy",
+          "coin": "USDC",
+          "amount": "1500",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-03T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|USDC|1712138400000|1500|-",
+          "toCoin": "SOL",
+          "toAmount": "10",
+          "swapValue": null,
+          "stableSwap": true
+        },
+        {
+          "line": 5,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "USDT",
+          "amount": "1000",
+          "price": "0.92",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-04T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|USDT|1712224800000|1000|0.92"
+        },
+        {
+          "line": 6,
+          "kind": "SWAP",
+          "rawKind": "Sell",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": 1712304000000,
+          "externalId": null,
+          "key": "GENERIC|SWAP|BTC|L1712311200000|0.01|-",
+          "toCoin": "USDT",
+          "toAmount": "610",
+          "swapValue": "610",
+          "stableSwap": true
+        },
+        {
+          "line": 7,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-06T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1712397600000|0.01|-"
+        },
+        {
+          "line": 8,
+          "kind": "SWAP",
+          "rawKind": "Sell",
+          "coin": "ADA",
+          "amount": "100",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-07T10:00:00Z",
+          "externalId": "a-1",
+          "key": "GENERIC|a-1|SWAP|ADA|1712484000000|100",
+          "toCoin": "USDT",
+          "toAmount": "45.5",
+          "swapValue": "45.5",
+          "stableSwap": true
+        },
+        {
+          "line": 9,
+          "kind": "SWAP",
+          "rawKind": "Buy",
+          "coin": "USDT",
+          "amount": "500",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-08T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|USDT|1712570400000|500|-",
+          "toCoin": "USDC",
+          "toAmount": "500",
+          "swapValue": "500",
+          "stableSwap": true
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "kraken_stable",
+      "_comment": "Kraken mit Stablecoins: EUR → USDT = Kauf USDT (Preis in EUR), BTC → USDT und USDT → ETH und USDC → USDT = Tausch (Wert = USDT-Menge), EUR → USD kein Krypto, USDT-Einzahlung = Einzahlung",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"T1\",\"2024-05-01 10:00:00\",\"trade\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"-920.0000\",\"0.0000\",\"80.0000\"\n\"L2\",\"T1\",\"2024-05-01 10:00:00\",\"trade\",\"\",\"currency\",\"USDT\",\"spot / main\",\"1000.00000000\",\"2.00000000\",\"998.00000000\"\n\"L3\",\"T2\",\"2024-05-02 10:00:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"-0.0100000000\",\"0.0000000000\",\"0.0000000000\"\n\"L4\",\"T2\",\"2024-05-02 10:00:00\",\"trade\",\"\",\"currency\",\"USDT\",\"spot / main\",\"600.00000000\",\"1.20000000\",\"1596.80000000\"\n\"L5\",\"T3\",\"2024-05-03 10:00:00\",\"trade\",\"\",\"currency\",\"USDT\",\"spot / main\",\"-500.00000000\",\"0.00000000\",\"1096.80000000\"\n\"L6\",\"T3\",\"2024-05-03 10:00:00\",\"trade\",\"\",\"currency\",\"XETH\",\"spot / main\",\"0.1600000000\",\"0.0000000000\",\"0.1600000000\"\n\"L7\",\"T4\",\"2024-05-04 10:00:00\",\"trade\",\"\",\"currency\",\"USDC\",\"spot / main\",\"-100.00000000\",\"0.00000000\",\"0.00000000\"\n\"L8\",\"T4\",\"2024-05-04 10:00:00\",\"trade\",\"\",\"currency\",\"USDT\",\"spot / main\",\"99.90000000\",\"0.00000000\",\"1196.70000000\"\n\"L9\",\"T5\",\"2024-05-05 10:00:00\",\"trade\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"-50.0000\",\"0.0000\",\"30.0000\"\n\"L10\",\"T5\",\"2024-05-05 10:00:00\",\"trade\",\"\",\"currency\",\"ZUSD\",\"spot / main\",\"54.0000\",\"0.0000\",\"54.0000\"\n\"L11\",\"D1\",\"2024-05-06 10:00:00\",\"deposit\",\"\",\"currency\",\"USDT\",\"spot / main\",\"50.00000000\",\"0.00000000\",\"1246.70000000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "trade",
+          "coin": "USDT",
+          "amount": "1000",
+          "price": "0.92",
+          "quote": "EUR",
+          "fee": "2",
+          "feeUnit": "USDT",
+          "time": "2024-05-01T10:00:00Z",
+          "externalId": "T1",
+          "key": "KRAKEN|T1"
+        },
+        {
+          "line": 4,
+          "kind": "SWAP",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": null,
+          "quote": "USDT",
+          "fee": "1.2",
+          "feeUnit": "USDT",
+          "time": "2024-05-02T10:00:00Z",
+          "externalId": "T2",
+          "key": "KRAKEN|T2",
+          "toCoin": "USDT",
+          "toAmount": "600",
+          "swapValue": "600",
+          "stableSwap": true
+        },
+        {
+          "line": 6,
+          "kind": "SWAP",
+          "rawKind": "trade",
+          "coin": "USDT",
+          "amount": "500",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-05-03T10:00:00Z",
+          "externalId": "T3",
+          "key": "KRAKEN|T3",
+          "toCoin": "ETH",
+          "toAmount": "0.16",
+          "swapValue": "500",
+          "stableSwap": true
+        },
+        {
+          "line": 8,
+          "kind": "SWAP",
+          "rawKind": "trade",
+          "coin": "USDC",
+          "amount": "100",
+          "price": null,
+          "quote": "USDT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-05-04T10:00:00Z",
+          "externalId": "T4",
+          "key": "KRAKEN|T4",
+          "toCoin": "USDT",
+          "toAmount": "99.9",
+          "swapValue": "99.9",
+          "stableSwap": true
+        },
+        {
+          "line": 12,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "USDT",
+          "amount": "50",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-05-06T10:00:00Z",
+          "externalId": "D1",
+          "key": "KRAKEN|D1"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 10,
+          "reason": "NOT_CRYPTO"
+        },
+        {
+          "line": 11,
+          "reason": "NOT_CRYPTO"
+        }
+      ]
+    },
+    {
+      "name": "kraken_two_fees",
+      "_comment": "Kraken-Kauf und -Verkauf mit Gebühr auf beiden Seiten (Fiat und gehandelter Coin): die Fiat-Gebühr kommt in den Preis (Kauf (500 + 1) / 0.01 = 50100, Verkauf (210 − 0.5) / 0.004 = 52375), die Gebühr im Coin bleibt am Geschäft (weniger erhalten bzw. mehr abgegeben) — keine eigene Gebühr-Zeile, die den ältesten Posten veräussern würde (CsvImport.fiatFeeInPrice). Vorschau nennt beide Zeilen.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"T1\",\"2024-06-01 10:00:00\",\"trade\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"-500.0000\",\"1.0000\",\"499.0000\"\n\"L2\",\"T1\",\"2024-06-01 10:00:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.0100000000\",\"0.0000200000\",\"0.0099800000\"\n\"L3\",\"T2\",\"2024-06-02 10:00:00\",\"trade\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"-0.0040000000\",\"0.0000100000\",\"0.0059700000\"\n\"L4\",\"T2\",\"2024-06-02 10:00:00\",\"trade\",\"\",\"currency\",\"ZEUR\",\"spot / main\",\"210.0000\",\"0.5000\",\"708.5000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "50100",
+          "quote": "EUR",
+          "fee": "0.00002",
+          "feeUnit": "BTC",
+          "time": "2024-06-01T10:00:00Z",
+          "externalId": "T1",
+          "key": "KRAKEN|T1",
+          "feeInPrice": true
+        },
+        {
+          "line": 4,
+          "kind": "SELL",
+          "rawKind": "trade",
+          "coin": "BTC",
+          "amount": "0.004",
+          "price": "52375",
+          "quote": "EUR",
+          "fee": "0.00001",
+          "feeUnit": "BTC",
+          "time": "2024-06-02T10:00:00Z",
+          "externalId": "T2",
+          "key": "KRAKEN|T2",
+          "feeInPrice": true
+        }
+      ],
+      "skipped": [],
+      "previewFeeInPrice": [
+        2,
+        4
+      ]
+    },
+    {
+      "name": "generic_crypto_quote",
+      "_comment": "K7: Kauf/Verkauf gegen einen Krypto-Coin (Paar «ETH/BTC») = Tausch: Kauf ETH mit BTC → Tausch BTC → ETH (BTC-Menge = Preis × Menge), Verkauf ETH gegen BTC → Tausch ETH → BTC (Gebühr im erhaltenen BTC = weniger erhalten), Fiat-Betrag der Datei = Menge des gegebenen Coins; Wert unbekannt (Tagesschluss), kein Stablecoin-Hinweis. Fiat mit Tageskurs (TRY) bleibt Kauf, ohne Preis bleibt Kauf.",
+      "format": "GENERIC",
+      "csv": "Date,Type,Coin,Pair,Amount,Price,Fiat Amount,Fee,Fee Currency\n2024-06-01T10:00:00Z,Buy,ETH,ETH/BTC,2,0.05,,0.0001,BTC\n2024-06-02T10:00:00Z,Sell,ETH,ETH/BTC,1,0.052,,0.001,BTC\n2024-06-03T10:00:00Z,Buy,SOL,SOL-ETH,10,,0.8,,\n2024-06-04T10:00:00Z,Buy,BTC,BTC/TRY,0.01,2000000,,,\n2024-06-05T10:00:00Z,Buy,DOT,DOT/BTC,5,,,,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SWAP",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": null,
+          "quote": null,
+          "fee": "0.0001",
+          "feeUnit": "BTC",
+          "time": "2024-06-01T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|BTC|1717236000000|0.1|-",
+          "toCoin": "ETH",
+          "toAmount": "2",
+          "swapValue": null,
+          "stableSwap": false
+        },
+        {
+          "line": 3,
+          "kind": "SWAP",
+          "rawKind": "Sell",
+          "coin": "ETH",
+          "amount": "1",
+          "price": null,
+          "quote": null,
+          "fee": "0.001",
+          "feeUnit": "BTC",
+          "time": "2024-06-02T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|ETH|1717322400000|1|-",
+          "toCoin": "BTC",
+          "toAmount": "0.052",
+          "swapValue": null,
+          "stableSwap": false
+        },
+        {
+          "line": 4,
+          "kind": "SWAP",
+          "rawKind": "Buy",
+          "coin": "ETH",
+          "amount": "0.8",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-06-03T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|ETH|1717408800000|0.8|-",
+          "toCoin": "SOL",
+          "toAmount": "10",
+          "swapValue": null,
+          "stableSwap": false
+        },
+        {
+          "line": 5,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "2000000",
+          "quote": "TRY",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-06-04T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1717495200000|0.01|2000000"
+        },
+        {
+          "line": 6,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "DOT",
+          "amount": "5",
+          "price": null,
+          "quote": "BTC",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-06-05T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|DOT|1717581600000|5|-"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "kraken_staking_dupes",
+      "_comment": "Doppelte Ledger-Zeile (gleiche txid L1) zählt einmal; Spot → Staking als Auszahlung XETH + Einzahlung ETH2.S (5 s auseinander) und spend/receive XETH → ETH2.S übersprungen (kein Bestand doppelt, kein Posten mit Kaufpreis ab); Staking-Belohnung ETH2.S = ETH. Bestand ETH = 1 − 0.1 − 0.001 + 0.001 = 0.9.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"R1\",\"2024-04-01 10:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L1\",\"R1\",\"2024-04-01 10:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L2\",\"B1\",\"2024-04-02 09:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.5000000000\",\"0.0000000000\",\"0.5000000000\"\n\"L3\",\"B2\",\"2024-04-02 09:00:05\",\"deposit\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"0.5000000000\",\"0.0000000000\",\"0.5000000000\"\n\"L4\",\"C1\",\"2024-04-03 09:00:00\",\"spend\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.2000000000\",\"0.0000000000\",\"0.3000000000\"\n\"L5\",\"C1\",\"2024-04-03 09:00:00\",\"receive\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"0.2000000000\",\"0.0000000000\",\"0.7000000000\"\n\"L6\",\"S1\",\"2024-04-04 00:00:00\",\"staking\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"0.0010000000\",\"0.0000000000\",\"0.7010000000\"\n\"L7\",\"W1\",\"2024-04-05 09:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.1000000000\",\"0.0010000000\",\"0.1990000000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "ETH",
+          "amount": "1",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-01T10:00:00Z",
+          "externalId": "R1",
+          "key": "KRAKEN|R1"
+        },
+        {
+          "line": 8,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "ETH",
+          "amount": "0.001",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-04T00:00:00Z",
+          "externalId": "S1",
+          "key": "KRAKEN|S1"
+        },
+        {
+          "line": 9,
+          "kind": "WITHDRAWAL",
+          "rawKind": "withdrawal",
+          "coin": "ETH",
+          "amount": "0.1",
+          "price": null,
+          "quote": null,
+          "fee": "0.001",
+          "feeUnit": "ETH",
+          "time": "2024-04-05T09:00:00Z",
+          "externalId": "W1",
+          "key": "KRAKEN|W1"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 4,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 5,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 6,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 7,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "kraken_txid_staking_unpaired",
+      "_comment": "Gleiche txid L1 mit gleicher Menge (anders geschrieben) fällt still weg, mit ANDERER Menge (1.5) → DUPLICATE_TXID_DIFFERENT in der Vorschau statt still verworfen; Einzahlung DOT.S und Auszahlung ETH2.S ohne Gegenbuchung (keine Spot-Buchung gleicher Menge) → STAKING_UNPAIRED («Bestand prüfen») statt UNSUPPORTED_KIND, nicht gebucht.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"R1\",\"2024-05-01 10:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L1\",\"R1\",\"2024-05-01 10:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0\",\"0.0000000000\",\"1.0000000000\"\n\"L1\",\"R1\",\"2024-05-01 10:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.5000000000\",\"0.0000000000\",\"1.5000000000\"\n\"L2\",\"B1\",\"2024-05-02 09:00:00\",\"deposit\",\"\",\"currency\",\"DOT.S\",\"spot / main\",\"10.0000000000\",\"0.0000000000\",\"10.0000000000\"\n\"L3\",\"B2\",\"2024-05-03 09:00:00\",\"withdrawal\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"-0.5000000000\",\"0.0000000000\",\"0.0000000000\"\n\"L4\",\"W1\",\"2024-05-04 09:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.2000000000\",\"0.0010000000\",\"0.7990000000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "ETH",
+          "amount": "1",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-05-01T10:00:00Z",
+          "externalId": "R1",
+          "key": "KRAKEN|R1"
+        },
+        {
+          "line": 7,
+          "kind": "WITHDRAWAL",
+          "rawKind": "withdrawal",
+          "coin": "ETH",
+          "amount": "0.2",
+          "price": null,
+          "quote": null,
+          "fee": "0.001",
+          "feeUnit": "ETH",
+          "time": "2024-05-04T09:00:00Z",
+          "externalId": "W1",
+          "key": "KRAKEN|W1"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 4,
+          "reason": "DUPLICATE_TXID_DIFFERENT"
+        },
+        {
+          "line": 5,
+          "reason": "STAKING_UNPAIRED"
+        },
+        {
+          "line": 6,
+          "reason": "STAKING_UNPAIRED"
+        }
+      ]
+    },
+    {
+      "name": "kraken_staking_refid_first",
+      "_comment": "Staking-Auszahlung ETH2.S refid AAA, 10 min später Spot-Einzahlung XETH refid BBB, 20 min später Spot-Einzahlung XETH refid AAA — das Paar mit gleicher refid (AAA) wird übersprungen, die Einzahlung BBB gebucht. Vorher nahm das Zeitfenster BBB weg und AAA wurde als Einzahlung gebucht.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"AAA\",\"2024-06-01 10:00:00\",\"withdrawal\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"-1.0000000000\",\"0.0000000000\",\"0.0000000000\"\n\"L2\",\"BBB\",\"2024-06-01 10:10:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L3\",\"AAA\",\"2024-06-01 10:20:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"2.0000000000\"\n",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "ETH",
+          "amount": "1",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-06-01T10:10:00Z",
+          "externalId": "BBB",
+          "key": "KRAKEN|BBB"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 4,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "kraken_staking_window_after_refid",
+      "_comment": "Staking-Auszahlung refid AAA ohne Gegenstück, Spot-Einzahlung refid CCC 1 min später, Staking-Auszahlung refid CCC 2 min später — CCC bildet ein Paar (gleiche refid zuerst), AAA bleibt STAKING_UNPAIRED. Vorher nahm AAA die Spot-Zeile über das Zeitfenster, CCC war ohne Gegenstück.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"AAA\",\"2024-06-02 10:00:00\",\"withdrawal\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"-1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L2\",\"CCC\",\"2024-06-02 10:01:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"1.0000000000\",\"0.0000000000\",\"1.0000000000\"\n\"L3\",\"CCC\",\"2024-06-02 10:02:00\",\"withdrawal\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"-1.0000000000\",\"0.0000000000\",\"0.0000000000\"\n",
+      "rows": [],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "STAKING_UNPAIRED"
+        },
+        {
+          "line": 3,
+          "reason": "UNSUPPORTED_KIND"
+        },
+        {
+          "line": 4,
+          "reason": "UNSUPPORTED_KIND"
+        }
+      ]
+    },
+    {
+      "name": "generic_utc_fiat",
+      "_comment": "Kopf «Date(UTC)» = Datumsspalte in UTC; Zeile nur in Fiat (EUR-Einzahlung) = NOT_CRYPTO.",
+      "format": "GENERIC",
+      "csv": "Date(UTC),Type,Coin,Amount,Price,Currency\n2024-05-01 23:30:00,Buy,BTC,0.01,60000,EUR\n2024-05-02 08:00:00,Deposit,EUR,1000,,EUR\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "60000",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-05-01T23:30:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|L1714606200000|0.01|60000"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 3,
+          "reason": "NOT_CRYPTO"
+        }
+      ]
+    },
+    {
+      "name": "generic_usd_close",
+      "_comment": "USDT zum Marktkurs beim Import (fx-Fall mit usdtUsd): USD-Kauf mit USD-Gebühr, CHF-Kauf an einem Tag ohne USDT/USD-Schluss.",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency,Fee,Fee Currency\n2025-03-03T10:00:00Z,Buy,BTC,0.5,20000,USD,5,USD\n2025-03-05T10:00:00Z,Buy,SOL,2,150,CHF,,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.5",
+          "price": "20000",
+          "quote": "USD",
+          "fee": "5",
+          "feeUnit": "USD",
+          "time": "2025-03-03T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1740996000000|0.5|20000"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "SOL",
+          "amount": "2",
+          "price": "150",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2025-03-05T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|SOL|1741168800000|2|150"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "generic_babydoge",
+      "_comment": "Abgeleiteter Preis (Fiat-Betrag / Menge) mit 34 gültigen Stellen statt 12 Nachkommastellen: 10^12 BABYDOGE für CHF 1234.56 → 0.00000000123456 (nicht gerundet auf 0.000000001235).",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,Fiat Amount,Currency\n2025-02-03T10:00:00Z,Buy,BABYDOGE,1000000000000,1234.56,CHF\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BABYDOGE",
+          "amount": "1000000000000",
+          "price": "0.00000000123456",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2025-02-03T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BABYDOGE|1738576800000|1000000000000|0.00000000123456"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "binance_eth2_rewards",
+      "_comment": "Binance: «ETH 2.0 Staking» (ETH → BETH) genau = Verschiebung (INTERNAL_MOVE); «ETH 2.0 Staking Rewards» = Belohnung (nicht als Teilwort «eth20staking» übersprungen).",
+      "format": "BINANCE",
+      "csv": "User_ID,UTC_Time,Account,Operation,Coin,Change,Remark\n1,2024-02-01 00:00:00,Spot,ETH 2.0 Staking,ETH,-1.00000000,\n1,2024-02-01 00:00:00,Spot,ETH 2.0 Staking,BETH,1.00000000,\n1,2024-02-02 00:00:00,Spot,ETH 2.0 Staking Rewards,BETH,0.00010000,\n",
+      "rows": [
+        {
+          "line": 4,
+          "kind": "REWARD",
+          "rawKind": "ETH 2.0 Staking Rewards",
+          "coin": "BETH",
+          "amount": "0.0001",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-02-02T00:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|REWARD|BETH|L1706832000000|0.0001|-"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 2,
+          "reason": "INTERNAL_MOVE"
+        },
+        {
+          "line": 3,
+          "reason": "INTERNAL_MOVE"
+        }
+      ]
+    },
+    {
+      "name": "kraken_staking_assets",
+      "_comment": "Kraken: Staking-Kürzel mit Ziffern vor dem Suffix → Basis (DOT28.S → DOT, ETH2.S → ETH, KAVA21.S → KAVA, SOL03.S → SOL); «.HOLD» auf Fiat = Fiat (EUR.HOLD, USD.HOLD → NOT_CRYPTO); Kürzel mit Ziffern ohne Suffix bleibt (1INCH).",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"L1\",\"S1\",\"2024-04-01 00:00:00\",\"staking\",\"\",\"currency\",\"DOT28.S\",\"spot / main\",\"0.5000000000\",\"0.0000000000\",\"10.5000000000\"\n\"L2\",\"S2\",\"2024-04-02 00:00:00\",\"staking\",\"\",\"currency\",\"ETH2.S\",\"spot / main\",\"0.0010000000\",\"0.0000000000\",\"1.0010000000\"\n\"L3\",\"S3\",\"2024-04-03 00:00:00\",\"staking\",\"\",\"currency\",\"KAVA21.S\",\"spot / main\",\"1.2000000000\",\"0.0000000000\",\"100.0000000000\"\n\"L4\",\"D1\",\"2024-04-04 00:00:00\",\"deposit\",\"\",\"currency\",\"EUR.HOLD\",\"spot / main\",\"500.0000\",\"0.0000\",\"500.0000\"\n\"L5\",\"D2\",\"2024-04-05 00:00:00\",\"deposit\",\"\",\"currency\",\"USD.HOLD\",\"spot / main\",\"300.0000\",\"0.0000\",\"300.0000\"\n\"L6\",\"S4\",\"2024-04-06 00:00:00\",\"staking\",\"\",\"currency\",\"1INCH\",\"spot / main\",\"2.0000000000\",\"0.0000000000\",\"2.0000000000\"\n\"L7\",\"S5\",\"2024-04-07 00:00:00\",\"staking\",\"\",\"currency\",\"SOL03.S\",\"spot / main\",\"0.2500000000\",\"0.0000000000\",\"5.0000000000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "DOT",
+          "amount": "0.5",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-01T00:00:00Z",
+          "externalId": "S1",
+          "key": "KRAKEN|S1"
+        },
+        {
+          "line": 3,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "ETH",
+          "amount": "0.001",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-02T00:00:00Z",
+          "externalId": "S2",
+          "key": "KRAKEN|S2"
+        },
+        {
+          "line": 4,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "KAVA",
+          "amount": "1.2",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-03T00:00:00Z",
+          "externalId": "S3",
+          "key": "KRAKEN|S3"
+        },
+        {
+          "line": 7,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "1INCH",
+          "amount": "2",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-06T00:00:00Z",
+          "externalId": "S4",
+          "key": "KRAKEN|S4"
+        },
+        {
+          "line": 8,
+          "kind": "REWARD",
+          "rawKind": "staking",
+          "coin": "SOL",
+          "amount": "0.25",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-04-07T00:00:00Z",
+          "externalId": "S5",
+          "key": "KRAKEN|S5"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 5,
+          "reason": "NOT_CRYPTO"
+        },
+        {
+          "line": 6,
+          "reason": "NOT_CRYPTO"
+        }
+      ]
+    },
+    {
+      "name": "kraken_pending_booked",
+      "_comment": "Echte Kraken-Ledger führen jede Ein-/Auszahlung zweimal mit gleicher refid: zuerst ausstehend (txid und balance leer), dann gebucht (CoinTaxman #97). Einzahlung 0.1 BTC und Auszahlung 0.5 ETH (Gebühr 0.0035) zählen je einmal (gebuchte Zeile mit ihrer Zeit, kein «#2»); die ausstehende Zeile fällt still weg. Einzahlung 0.25 ETH nur ausstehend (gebuchte Zeile fehlt im Export) → gebucht. Bestand BTC +0.1, ETH −0.5035 + 0.25.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"\",\"QGBXXXX-AAAAAA-111111\",\"2024-03-01 09:58:11\",\"deposit\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.1000000000\",\"0.0000000000\",\"\"\n\"LABCDE-FGHIJ-KLMNOP\",\"QGBXXXX-AAAAAA-111111\",\"2024-03-01 10:05:40\",\"deposit\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.1000000000\",\"0.0000000000\",\"0.1000000000\"\n\"\",\"QWYYYY-BBBBBB-222222\",\"2024-03-05 08:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.5000000000\",\"0.0035000000\",\"\"\n\"LZZZZZ-ZZZZZ-ZZZZZZ\",\"QWYYYY-BBBBBB-222222\",\"2024-03-05 08:02:13\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.5000000000\",\"0.0035000000\",\"0.0265000000\"\n\"\",\"QPPPPP-CCCCCC-333333\",\"2024-03-06 12:00:00\",\"deposit\",\"\",\"currency\",\"XETH\",\"spot / main\",\"0.2500000000\",\"0.0000000000\",\"\"\n",
+      "rows": [
+        {
+          "line": 3,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-01T10:05:40Z",
+          "externalId": "QGBXXXX-AAAAAA-111111",
+          "key": "KRAKEN|QGBXXXX-AAAAAA-111111"
+        },
+        {
+          "line": 5,
+          "kind": "WITHDRAWAL",
+          "rawKind": "withdrawal",
+          "coin": "ETH",
+          "amount": "0.5",
+          "price": null,
+          "quote": null,
+          "fee": "0.0035",
+          "feeUnit": "ETH",
+          "time": "2024-03-05T08:02:13Z",
+          "externalId": "QWYYYY-BBBBBB-222222",
+          "key": "KRAKEN|QWYYYY-BBBBBB-222222"
+        },
+        {
+          "line": 6,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "ETH",
+          "amount": "0.25",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-06T12:00:00Z",
+          "externalId": "QPPPPP-CCCCCC-333333",
+          "key": "KRAKEN|QPPPPP-CCCCCC-333333"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "kraken_pending_differs",
+      "_comment": "Kraken: ausstehende (txid leer) und gebuchte Zeile derselben Einzahlung (gleiche refid) mit ANDERER Menge (0.1 / 0.0999 BTC): beide bleiben (Schlüssel «#2»), beide als pendingDiffers markiert, die Vorschau nennt Zeile 2 und 3 («Bestand prüfen»). Die Auszahlung mit gleicher Menge fällt wie bisher still auf die gebuchte Zeile zusammen und ist nicht markiert.",
+      "format": "KRAKEN",
+      "csv": "\"txid\",\"refid\",\"time\",\"type\",\"subtype\",\"aclass\",\"asset\",\"wallet\",\"amount\",\"fee\",\"balance\"\n\"\",\"QDIFF-AAAAAA-111111\",\"2024-03-01 09:58:11\",\"deposit\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.1000000000\",\"0.0000000000\",\"\"\n\"LDIFF1-AAAAA-AAAAAA\",\"QDIFF-AAAAAA-111111\",\"2024-03-01 10:05:40\",\"deposit\",\"\",\"currency\",\"XXBT\",\"spot / main\",\"0.0999000000\",\"0.0000000000\",\"0.0999000000\"\n\"\",\"QSAME-BBBBBB-222222\",\"2024-03-05 08:00:00\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.5000000000\",\"0.0035000000\",\"\"\n\"LSAME1-BBBBB-BBBBBB\",\"QSAME-BBBBBB-222222\",\"2024-03-05 08:02:13\",\"withdrawal\",\"\",\"currency\",\"XETH\",\"spot / main\",\"-0.5000000000\",\"0.0035000000\",\"0.4965000000\"\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-01T09:58:11Z",
+          "externalId": "QDIFF-AAAAAA-111111",
+          "key": "KRAKEN|QDIFF-AAAAAA-111111",
+          "pendingDiffers": true
+        },
+        {
+          "line": 3,
+          "kind": "DEPOSIT",
+          "rawKind": "deposit",
+          "coin": "BTC",
+          "amount": "0.0999",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-01T10:05:40Z",
+          "externalId": "QDIFF-AAAAAA-111111",
+          "key": "KRAKEN|QDIFF-AAAAAA-111111#2",
+          "pendingDiffers": true
+        },
+        {
+          "line": 5,
+          "kind": "WITHDRAWAL",
+          "rawKind": "withdrawal",
+          "coin": "ETH",
+          "amount": "0.5",
+          "price": null,
+          "quote": null,
+          "fee": "0.0035",
+          "feeUnit": "ETH",
+          "time": "2024-03-05T08:02:13Z",
+          "externalId": "QSAME-BBBBBB-222222",
+          "key": "KRAKEN|QSAME-BBBBBB-222222"
+        }
+      ],
+      "skipped": [],
+      "previewPendingDiffers": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "binance_ledger_two_fees",
+      "_comment": "Binance-Transaktionsverlauf: Kauf BTC mit Gebühr in EUR und BTC → Preis (300 + 0.3) / 0.0075 = 40040, Gebühr 0.0000075 BTC am Kauf; Verkauf ETH mit Gebühr in EUR und ETH → Preis (225.5 − 0.2255) / 0.1 = 2252.745, Gebühr 0.0001 ETH am Verkauf (CsvImport.fiatFeeInPrice). Gebühr in EUR und BNB (dritter Coin) wie bisher: EUR am Kauf, BNB eigene Gebühr-Zeile.",
+      "format": "BINANCE",
+      "csv": "User_ID,UTC_Time,Account,Operation,Coin,Change,Remark\n1,2024-02-01 10:00:00,Spot,Transaction Spend,EUR,-300.00000000,\n1,2024-02-01 10:00:00,Spot,Transaction Buy,BTC,0.00750000,\n1,2024-02-01 10:00:00,Spot,Transaction Fee,EUR,-0.30000000,\n1,2024-02-01 10:00:00,Spot,Transaction Fee,BTC,-0.00000750,\n1,2024-02-02 11:00:00,Spot,Transaction Sold,ETH,-0.10000000,\n1,2024-02-02 11:00:00,Spot,Transaction Revenue,EUR,225.50000000,\n1,2024-02-02 11:00:00,Spot,Transaction Fee,EUR,-0.22550000,\n1,2024-02-02 11:00:00,Spot,Transaction Fee,ETH,-0.00010000,\n1,2024-02-03 12:00:00,Spot,Transaction Spend,EUR,-100.00000000,\n1,2024-02-03 12:00:00,Spot,Transaction Buy,SOL,1.00000000,\n1,2024-02-03 12:00:00,Spot,Transaction Fee,EUR,-0.10000000,\n1,2024-02-03 12:00:00,Spot,Transaction Fee,BNB,-0.00020000,\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Transaction Buy",
+          "coin": "BTC",
+          "amount": "0.0075",
+          "price": "40040",
+          "quote": "EUR",
+          "fee": "0.0000075",
+          "feeUnit": "BTC",
+          "time": "2024-02-01T10:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|BUY|BTC|L1706781600000|0.0075|-",
+          "feeInPrice": true
+        },
+        {
+          "line": 6,
+          "kind": "SELL",
+          "rawKind": "Transaction Sold",
+          "coin": "ETH",
+          "amount": "0.1",
+          "price": "2252.745",
+          "quote": "EUR",
+          "fee": "0.0001",
+          "feeUnit": "ETH",
+          "time": "2024-02-02T11:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SELL|ETH|L1706871600000|0.1|-",
+          "feeInPrice": true
+        },
+        {
+          "line": 10,
+          "kind": "BUY",
+          "rawKind": "Transaction Buy",
+          "coin": "SOL",
+          "amount": "1",
+          "price": "100",
+          "quote": "EUR",
+          "fee": "0.1",
+          "feeUnit": "EUR",
+          "time": "2024-02-03T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|BUY|SOL|L1706961600000|1|-"
+        },
+        {
+          "line": 10,
+          "kind": "FEE",
+          "rawKind": "Transaction Fee",
+          "coin": "BNB",
+          "amount": "0.0002",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-02-03T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|FEE|BNB|L1706961600000|0.0002|-"
+        }
+      ],
+      "skipped": [],
+      "previewFeeInPrice": [
+        2,
+        6
+      ]
+    },
+    {
+      "name": "binance_trades_two_fees",
+      "_comment": "Binance-Handelsverlauf: zwei Ausführungen derselben Order (gleiche Sekunde), Gebühr einmal in EUR, einmal in BTC → ein Kauf 0.01 BTC, Preis (500 + 0.3) / 0.01 = 50030, Gebühr 0.000004 BTC am Kauf (weniger erhalten), keine Gebühr-Zeile (CsvImport.fiatFeeInPrice).",
+      "format": "BINANCE",
+      "csv": "Date(UTC),Pair,Side,Price,Executed,Amount,Fee\n2024-03-01 09:00:00,BTCEUR,BUY,50000.00,0.00600000BTC,300.00000000EUR,0.30000000EUR\n2024-03-01 09:00:00,BTCEUR,BUY,50000.00,0.00400000BTC,200.00000000EUR,0.00000400BTC\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "BUY",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "50030",
+          "quote": "EUR",
+          "fee": "0.000004",
+          "feeUnit": "BTC",
+          "time": "2024-03-01T09:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|BUY|BTC|L1709283600000|0.01|-",
+          "feeInPrice": true
+        }
+      ],
+      "skipped": [],
+      "previewFeeInPrice": [
+        2
+      ]
+    },
+    {
+      "name": "generic_fiat_fee_reward",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Fiat Amount,Currency,Fee,Fee Currency,ID\n2024-03-01T10:00:00Z,Buy,BTC,0.1,60000,,USD,5,EUR,f-1\n2024-03-02T10:00:00Z,Buy,ETH,1,3000,,USD,4,GBP,f-2\n2024-03-03T10:00:00Z,Staking reward,ETH,0.01,,30,EUR,,,r-1\n2024-03-04T10:00:00Z,Staking reward,SOL,2,,,,,,\n2024-03-05T10:00:00Z,Swap out,ADA,100,,,,1.5,EUR,\n2024-03-05T10:00:00Z,Swap in,DOT,10,,,,,,\n2024-03-06T10:00:00Z,Staking reward,DOT,1,,5,DOT,,,\n2024-03-07T10:00:00Z,Staking reward,ETH,0.02,,60,EUR,,,\n",
+      "format": "GENERIC",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.1",
+          "price": "60000",
+          "quote": "USD",
+          "fee": "5",
+          "feeUnit": "EUR",
+          "time": "2024-03-01T10:00:00Z",
+          "externalId": "f-1",
+          "key": "GENERIC|f-1|BUY|BTC|1709287200000|0.1"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "ETH",
+          "amount": "1",
+          "price": "3000",
+          "quote": "USD",
+          "fee": "4",
+          "feeUnit": "GBP",
+          "time": "2024-03-02T10:00:00Z",
+          "externalId": "f-2",
+          "key": "GENERIC|f-2|BUY|ETH|1709373600000|1"
+        },
+        {
+          "line": 4,
+          "kind": "REWARD",
+          "rawKind": "Staking reward",
+          "coin": "ETH",
+          "amount": "0.01",
+          "price": "3000",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-03T10:00:00Z",
+          "externalId": "r-1",
+          "key": "GENERIC|r-1|REWARD|ETH|1709460000000|0.01"
+        },
+        {
+          "line": 5,
+          "kind": "REWARD",
+          "rawKind": "Staking reward",
+          "coin": "SOL",
+          "amount": "2",
+          "price": null,
+          "quote": null,
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-04T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|REWARD|SOL|1709546400000|2|-"
+        },
+        {
+          "line": 6,
+          "kind": "SWAP",
+          "rawKind": "Swap out",
+          "coin": "ADA",
+          "amount": "100",
+          "price": null,
+          "quote": null,
+          "fee": "1.5",
+          "feeUnit": "EUR",
+          "time": "2024-03-05T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|SWAP|ADA|1709632800000|100|-",
+          "toCoin": "DOT",
+          "toAmount": "10"
+        },
+        {
+          "line": 8,
+          "kind": "REWARD",
+          "rawKind": "Staking reward",
+          "coin": "DOT",
+          "amount": "1",
+          "price": null,
+          "quote": "DOT",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-06T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|REWARD|DOT|1709719200000|1|-"
+        },
+        {
+          "line": 9,
+          "kind": "REWARD",
+          "rawKind": "Staking reward",
+          "coin": "ETH",
+          "amount": "0.02",
+          "price": "3000",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-07T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|REWARD|ETH|1709805600000|0.02|3000"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "coinbase_scientific",
+      "_comment": "Coinbase in Excel gespeichert: «1.23457E+11» und «1.5E-05» in Menge, Preis, Subtotal und Gebühr wissenschaftlich gelesen (vorher fiel das E weg: 1.2345711 bzw. übersprungen/still weggelassen); Währungskürzel mit E («EUR 450.00») bleiben Kürzel.",
+      "format": "COINBASE",
+      "csv": "ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes\nCB1,2024-03-01 10:00:00 UTC,Buy,SHIB,1.23457E+11,USD,1.5E-05,\"$1,851,855.00\",\"$1,851,855.000015\",1.5E-05,Bought\nCB2,2024-03-02 10:00:00 UTC,Rewards Income,ETH,1.5E-05,EUR,\"€3,000.00\",€0.045,€0.045,€0.00,Earned\nCB3,2024-03-03 10:00:00 UTC,Sell,BTC,-0.01,EUR,EUR 45000.00,EUR 450.00,EUR 449.00,EUR 1.00,Sold\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "SHIB",
+          "amount": "123457000000",
+          "price": "0.000015",
+          "quote": "USD",
+          "fee": "0.000015",
+          "feeUnit": "USD",
+          "time": "2024-03-01T10:00:00Z",
+          "externalId": "CB1",
+          "key": "COINBASE|CB1"
+        },
+        {
+          "line": 3,
+          "kind": "REWARD",
+          "rawKind": "Rewards Income",
+          "coin": "ETH",
+          "amount": "0.000015",
+          "price": "3000",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-02T10:00:00Z",
+          "externalId": "CB2",
+          "key": "COINBASE|CB2"
+        },
+        {
+          "line": 4,
+          "kind": "SELL",
+          "rawKind": "Sell",
+          "coin": "BTC",
+          "amount": "0.01",
+          "price": "45000",
+          "quote": "EUR",
+          "fee": "1",
+          "feeUnit": "EUR",
+          "time": "2024-03-03T10:00:00Z",
+          "externalId": "CB3",
+          "key": "COINBASE|CB3"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "binance_trades_exponent_fee",
+      "_comment": "Binance-Handelsverlauf: «1E-8BNB» = 0.00000001 BNB (vorher 1 in der Einheit «E-8BNB»); Einheiten mit E am Anfang («100ENJ», «1ENJ») bleiben Einheiten.",
+      "format": "BINANCE",
+      "csv": "Date(UTC),Pair,Side,Price,Executed,Amount,Fee\n2024-03-01 10:00:00,ETHEUR,BUY,2255.00,0.02000000ETH,45.10000000EUR,1E-8BNB\n2024-03-01 11:00:00,ENJEUR,BUY,0.25,100ENJ,25.00EUR,1ENJ\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "BUY",
+          "coin": "ETH",
+          "amount": "0.02",
+          "price": "2255",
+          "quote": "EUR",
+          "fee": "0.00000001",
+          "feeUnit": "BNB",
+          "time": "2024-03-01T10:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|BUY|ETH|L1709287200000|0.02|-"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "BUY",
+          "coin": "ENJ",
+          "amount": "100",
+          "price": "0.25",
+          "quote": "EUR",
+          "fee": "1",
+          "feeUnit": "ENJ",
+          "time": "2024-03-01T11:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|BUY|ENJ|L1709290800000|100|-"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "generic_divide_once",
+      "_comment": "Preis = Fiat-Betrag / Menge exakt, einmal auf 34 Stellen gerundet: 376761.99 / 41.47463084 endet auf …362303 (38 Stellen und dann 34 ergäben …362302); der Preis steht im Schlüssel gegen doppelten Import.",
+      "format": "GENERIC",
+      "csv": "Timestamp,Type,Asset,Amount,Fiat Amount,Currency\n2025-02-04T10:00:00Z,Buy,BTC,41.47463084,376761.99,CHF\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "41.47463084",
+          "price": "9084.155358813556591019919009362303",
+          "quote": "CHF",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2025-02-04T10:00:00Z",
+          "externalId": null,
+          "key": "GENERIC|BUY|BTC|1738663200000|41.47463084|9084.155358813556591019919009362303"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "binance_trades_digit_symbols",
+      "_comment": "Binance-Handelsverlauf: Kürzel mit Ziffern am Anfang (1INCH, 1000SATS, 1MBABYDOGE, 1000CAT) werden gegen Basis und Quote des Paars (Gebühr: auch BNB) am Ende des Feldes abgetrennt, längstes zuerst — «10.51INCH» = 10.5 1INCH (vorher 10.51 «INCH»), «350000.001000SATS» = 350000 1000SATS (vorher 350000.001 «SATS»).",
+      "format": "BINANCE",
+      "csv": "Date(UTC),Pair,Side,Price,Executed,Amount,Fee\n2024-01-06 12:00:00,1INCHUSDT,BUY,0.40,10.51INCH,4.20000000USDT,0.0101INCH\n2024-01-07 12:00:00,1000SATSUSDT,BUY,0.0003,350000.001000SATS,105.00000000USDT,0.10000000USDT\n2024-01-08 12:00:00,1MBABYDOGEEUR,SELL,0.0025,2000.001MBABYDOGE,5.00EUR,0.0001BNB\n2024-01-09 12:00:00,1000CATBNB,BUY,0.00002,500.001000CAT,0.01000000BNB,0.00001BNB\n2024-01-10 12:00:00,1INCHBTC,SELL,0.00001,100.001INCH,0.00100000BTC,0.11INCH\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "SWAP",
+          "rawKind": "BUY",
+          "coin": "USDT",
+          "amount": "4.2",
+          "price": null,
+          "quote": "USDT",
+          "fee": "0.01",
+          "feeUnit": "1INCH",
+          "time": "2024-01-06T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SWAP|USDT|L1704542400000|4.2|-",
+          "toCoin": "1INCH",
+          "toAmount": "10.5",
+          "swapValue": "4.2",
+          "stableSwap": true
+        },
+        {
+          "line": 3,
+          "kind": "SWAP",
+          "rawKind": "BUY",
+          "coin": "USDT",
+          "amount": "105",
+          "price": null,
+          "quote": "USDT",
+          "fee": "0.1",
+          "feeUnit": "USDT",
+          "time": "2024-01-07T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SWAP|USDT|L1704628800000|105|-",
+          "toCoin": "1000SATS",
+          "toAmount": "350000",
+          "swapValue": "105",
+          "stableSwap": true
+        },
+        {
+          "line": 4,
+          "kind": "SELL",
+          "rawKind": "SELL",
+          "coin": "1MBABYDOGE",
+          "amount": "2000",
+          "price": "0.0025",
+          "quote": "EUR",
+          "fee": "0.0001",
+          "feeUnit": "BNB",
+          "time": "2024-01-08T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SELL|1MBABYDOGE|L1704715200000|2000|-"
+        },
+        {
+          "line": 5,
+          "kind": "SWAP",
+          "rawKind": "BUY",
+          "coin": "BNB",
+          "amount": "0.01",
+          "price": null,
+          "quote": null,
+          "fee": "0.00001",
+          "feeUnit": "BNB",
+          "time": "2024-01-09T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SWAP|BNB|L1704801600000|0.01|-",
+          "toCoin": "1000CAT",
+          "toAmount": "500"
+        },
+        {
+          "line": 6,
+          "kind": "SWAP",
+          "rawKind": "SELL",
+          "coin": "1INCH",
+          "amount": "100",
+          "price": null,
+          "quote": null,
+          "fee": "0.1",
+          "feeUnit": "1INCH",
+          "time": "2024-01-10T12:00:00Z",
+          "externalId": null,
+          "key": "BINANCE|SWAP|1INCH|L1704888000000|100|-",
+          "toCoin": "BTC",
+          "toAmount": "0.001"
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "coinbase_ascii_digits",
+      "_comment": "Coinbase: Ziffern anderer Schriften (hier arabisch-indisch) fallen weg wie Währungszeichen, auf beiden Plattformen gleich — Gebühr «€1١.00» = 1 EUR (Android verwarf sie vorher als unlesbar), Menge «2١» = 2 (Android übersprang die Zeile vorher), «١٠» allein = unlesbar.",
+      "format": "COINBASE",
+      "csv": "ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes\nCB1,2024-03-01 10:00:00 UTC,Buy,BTC,0.5,EUR,€40000.00,€20000.00,€20001.00,€1١.00,Bought\nCB2,2024-03-02 10:00:00 UTC,Buy,ETH,2١,EUR,€3000.00,€6000.00,€6000.00,€0.00,Bought\nCB3,2024-03-03 10:00:00 UTC,Buy,ETH,١٠,EUR,€3000.00,€30000.00,€30000.00,€0.00,Bought\n",
+      "rows": [
+        {
+          "line": 2,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "BTC",
+          "amount": "0.5",
+          "price": "40000",
+          "quote": "EUR",
+          "fee": "1",
+          "feeUnit": "EUR",
+          "time": "2024-03-01T10:00:00Z",
+          "externalId": "CB1",
+          "key": "COINBASE|CB1"
+        },
+        {
+          "line": 3,
+          "kind": "BUY",
+          "rawKind": "Buy",
+          "coin": "ETH",
+          "amount": "2",
+          "price": "3000",
+          "quote": "EUR",
+          "fee": null,
+          "feeUnit": null,
+          "time": "2024-03-02T10:00:00Z",
+          "externalId": "CB2",
+          "key": "COINBASE|CB2"
+        }
+      ],
+      "skipped": [
+        {
+          "line": 4,
+          "reason": "BAD_NUMBER"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "text": "1'234.50",
+      "hint": null,
+      "expected": "1234.5"
+    },
+    {
+      "text": "1’234,50",
+      "hint": null,
+      "expected": "1234.5"
+    },
+    {
+      "text": "1.234,56",
+      "hint": null,
+      "expected": "1234.56"
+    },
+    {
+      "text": "1,234.56",
+      "hint": null,
+      "expected": "1234.56"
+    },
+    {
+      "text": "0,00284516",
+      "hint": null,
+      "expected": "0.00284516"
+    },
+    {
+      "text": "1,234",
+      "hint": null,
+      "expected": "1.234"
+    },
+    {
+      "text": "1,234",
+      "hint": ".",
+      "expected": "1234"
+    },
+    {
+      "text": "1.234",
+      "hint": ",",
+      "expected": "1234"
+    },
+    {
+      "text": "1.234",
+      "hint": null,
+      "expected": "1.234"
+    },
+    {
+      "text": "1.234.567",
+      "hint": null,
+      "expected": "1234567"
+    },
+    {
+      "text": "1 234 567,8",
+      "hint": null,
+      "expected": "1234567.8"
+    },
+    {
+      "text": "-2'002.00",
+      "hint": null,
+      "expected": "-2002"
+    },
+    {
+      "text": "+5",
+      "hint": null,
+      "expected": "5"
+    },
+    {
+      "text": "−3.5",
+      "hint": null,
+      "expected": "-3.5"
+    },
+    {
+      "text": "",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "abc",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1.",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "12.34.5,6",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "0.001",
+      "hint": ",",
+      "expected": "0.001"
+    },
+    {
+      "text": "0.001",
+      "hint": null,
+      "expected": "0.001"
+    },
+    {
+      "text": "0,001",
+      "hint": ".",
+      "expected": "0.001"
+    },
+    {
+      "text": "012.345",
+      "hint": ",",
+      "expected": "12.345"
+    },
+    {
+      "text": "12.345.678",
+      "hint": null,
+      "expected": "12345678"
+    },
+    {
+      "text": "12.345.678",
+      "hint": ",",
+      "expected": "12345678"
+    },
+    {
+      "text": "1.234,56",
+      "hint": ",",
+      "expected": "1234.56"
+    },
+    {
+      "text": "0,5",
+      "hint": ",",
+      "expected": "0.5"
+    },
+    {
+      "text": "1'234.50",
+      "hint": ".",
+      "expected": "1234.5"
+    },
+    {
+      "text": "1.2.3",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "0.001,5",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1e5",
+      "hint": null,
+      "expected": "100000"
+    },
+    {
+      "text": "1.234E-05",
+      "hint": null,
+      "expected": "0.00001234"
+    },
+    {
+      "text": "1,234E-05",
+      "hint": ".",
+      "expected": "0.00001234"
+    },
+    {
+      "text": "-2.5e+3",
+      "hint": null,
+      "expected": "-2500"
+    },
+    {
+      "text": "1.5E-8",
+      "hint": ".",
+      "expected": "0.000000015"
+    },
+    {
+      "text": "2.50E2",
+      "hint": ",",
+      "expected": "250"
+    },
+    {
+      "text": "9.99E29",
+      "hint": null,
+      "expected": "999000000000000000000000000000"
+    },
+    {
+      "text": "1E30",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1E-40",
+      "hint": null,
+      "expected": "0.0000000000000000000000000000000000000001"
+    },
+    {
+      "text": "0E5",
+      "hint": null,
+      "expected": "0"
+    },
+    {
+      "text": "1.2.3E4",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1ee5",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "E5",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1E",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1E1234",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1'234E2",
+      "hint": null,
+      "expected": "123400"
+    },
+    {
+      "text": "1E-41",
+      "hint": null,
+      "expected": "0.00000000000000000000000000000000000000001"
+    },
+    {
+      "text": "1.234E-38",
+      "hint": null,
+      "expected": "0.00000000000000000000000000000000000001234"
+    },
+    {
+      "text": "1E-128",
+      "hint": null,
+      "expected": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "text": "1E-129",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1.5E-128",
+      "hint": null,
+      "expected": null
+    },
+    {
+      "text": "1.23457E+11",
+      "hint": null,
+      "expected": "123457000000"
+    },
+    {
+      "text": "1.5E-05",
+      "hint": null,
+      "expected": "0.000015"
+    }
+  ],
+  "dates": [
+    {
+      "text": "2024-09-15T14:23:17Z",
+      "expected": "2024-09-15T14:23:17Z"
+    },
+    {
+      "text": "2024-09-15T14:23:17.5Z",
+      "expected": 1726410197500
+    },
+    {
+      "text": "2024-09-15T16:23:17+02:00",
+      "expected": "2024-09-15T14:23:17Z"
+    },
+    {
+      "text": "2024-09-15T09:23:17-0500",
+      "expected": "2024-09-15T14:23:17Z"
+    },
+    {
+      "text": "2024-09-15 16:23:17",
+      "expected": "2024-09-15T14:23:17Z"
+    },
+    {
+      "text": "2024-01-15 15:23",
+      "expected": "2024-01-15T14:23:00Z"
+    },
+    {
+      "text": "2024-01-15",
+      "expected": "2024-01-14T23:00:00Z"
+    },
+    {
+      "text": "24-08-2022 07:00:15",
+      "expected": "2022-08-24T05:00:15Z"
+    },
+    {
+      "text": "5.1.2024 7:05",
+      "expected": "2024-01-05T06:05:00Z"
+    },
+    {
+      "text": "29/02/2024",
+      "expected": "2024-02-28T23:00:00Z"
+    },
+    {
+      "text": "29.02.2023 10:00",
+      "expected": null
+    },
+    {
+      "text": "2024-02-30T00:00:00Z",
+      "expected": null
+    },
+    {
+      "text": "2024-01-01 24:00:00",
+      "expected": null
+    },
+    {
+      "text": "gestern",
+      "expected": null
+    },
+    {
+      "text": "",
+      "expected": null
+    },
+    {
+      "text": "2024-10-27 02:30:00",
+      "zone": "Europe/Zurich",
+      "expected": "2024-10-27T01:30:00Z"
+    },
+    {
+      "text": "2024-03-31 02:30:00",
+      "zone": "Europe/Zurich",
+      "expected": "2024-03-31T01:30:00Z"
+    },
+    {
+      "text": "2024-07-01 12:00:00",
+      "zone": "Europe/Zurich",
+      "expected": "2024-07-01T10:00:00Z"
+    },
+    {
+      "text": "2024-11-03 01:30:00",
+      "zone": "America/New_York",
+      "expected": "2024-11-03T06:30:00Z"
+    },
+    {
+      "text": "2024-03-10 02:30:00",
+      "zone": "America/New_York",
+      "expected": "2024-03-10T07:30:00Z"
+    },
+    {
+      "text": "2024-11-03 00:30:00",
+      "zone": "America/New_York",
+      "expected": "2024-11-03T04:30:00Z"
+    },
+    {
+      "text": "2024-11-03 02:30:00",
+      "zone": "America/New_York",
+      "expected": "2024-11-03T07:30:00Z"
+    },
+    {
+      "text": "2024-07-01 12:00:00",
+      "zone": "America/New_York",
+      "expected": "2024-07-01T16:00:00Z"
+    }
+  ],
+  "classify": [
+    {
+      "text": "Buy",
+      "expected": "BUY"
+    },
+    {
+      "text": "Sell",
+      "expected": "SELL"
+    },
+    {
+      "text": "Kauf",
+      "expected": "BUY"
+    },
+    {
+      "text": "Verkauf",
+      "expected": "SELL"
+    },
+    {
+      "text": "Achat",
+      "expected": "BUY"
+    },
+    {
+      "text": "Vente",
+      "expected": "SELL"
+    },
+    {
+      "text": "Savings plan",
+      "expected": "BUY"
+    },
+    {
+      "text": "Sparplan",
+      "expected": "BUY"
+    },
+    {
+      "text": "DCA",
+      "expected": "BUY"
+    },
+    {
+      "text": "Withdrawal",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Send",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Auszahlung",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Receive",
+      "expected": "DEPOSIT"
+    },
+    {
+      "text": "Einzahlung",
+      "expected": "DEPOSIT"
+    },
+    {
+      "text": "Dépôt",
+      "expected": "DEPOSIT"
+    },
+    {
+      "text": "Staking reward",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Referral bonus",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Network fee",
+      "expected": "FEE"
+    },
+    {
+      "text": "Depotgebühren",
+      "expected": "FEE"
+    },
+    {
+      "text": "Custody Fees",
+      "expected": "FEE"
+    },
+    {
+      "text": "Dividend",
+      "expected": null
+    },
+    {
+      "text": "Forex credit",
+      "expected": null
+    },
+    {
+      "text": "Interests",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Tausch",
+      "expected": "SWAP"
+    },
+    {
+      "text": "Convert",
+      "expected": "SWAP"
+    },
+    {
+      "text": "Échange",
+      "expected": "SWAP"
+    },
+    {
+      "text": "Swap in",
+      "expected": "SWAP"
+    },
+    {
+      "text": "",
+      "expected": null
+    },
+    {
+      "text": "Auszahlung Staking",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Staking-Belohnung",
+      "expected": "REWARD"
+    },
+    {
+      "text": "retrait",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Unstaking",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Staking withdrawal",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Staking Reward",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Redeem",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Simple Earn Flexible Redemption",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Stake",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Interest",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Intérêts",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Airdrop",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Récompense de staking",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Retrait de staking",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Auszahlung Staking-Belohnung",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Staking",
+      "expected": "REWARD"
+    },
+    {
+      "text": "Senden",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Transfer out",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "TransferIn",
+      "expected": "DEPOSIT"
+    },
+    {
+      "text": "Réception",
+      "expected": "DEPOSIT"
+    },
+    {
+      "text": "Sparplankauf",
+      "expected": "BUY"
+    },
+    {
+      "text": "Selling",
+      "expected": "SELL"
+    },
+    {
+      "text": "Staking deposit",
+      "expected": "TRANSFER"
+    },
+    {
+      "text": "Withdraw",
+      "expected": "WITHDRAWAL"
+    },
+    {
+      "text": "Deposit",
+      "expected": "DEPOSIT"
+    }
+  ],
+  "fx": [
+    {
+      "file": "relai_basic",
+      "rates": {
+        "CHF": {
+          "2024-09-15": "0.85",
+          "2024-07-22": "0.8888",
+          "2024-06-21": "0.89"
+        }
+      },
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": "108636.8",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 3,
+          "priceUsdt": "107209.3046804680468046804680468047",
+          "feeUsdt": "2.756525652565256525652565256525653",
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 4,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": true,
+          "missingPrice": false
+        },
+        {
+          "line": 5,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 6,
+          "priceUsdt": "67415.73033707865168539325842696629",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        }
+      ]
+    },
+    {
+      "file": "generic_tab",
+      "rates": {},
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": "2100.5",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 3,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 4,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": true
+        }
+      ]
+    },
+    {
+      "file": "swissquote_swap_legs",
+      "rates": {
+        "CHF": {
+          "2023-01-07": "0.92",
+          "2023-01-08": "0.92"
+        }
+      },
+      "expected": [
+        {
+          "line": 3,
+          "priceUsdt": null,
+          "feeUsdt": "2.173913043478260869565217391304348",
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "1413.043478260869565217391304347826"
+        },
+        {
+          "line": 5,
+          "priceUsdt": "17391.30434782608695652173913043478",
+          "feeUsdt": "1.086956521739130434782608695652174",
+          "needsFx": false,
+          "missingPrice": false
+        }
+      ]
+    },
+    {
+      "file": "generic_swap",
+      "rates": {},
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "1500"
+        },
+        {
+          "line": 3,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": null
+        },
+        {
+          "line": 6,
+          "priceUsdt": "40000",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        }
+      ]
+    },
+    {
+      "file": "generic_stable",
+      "rates": {
+        "EUR": {
+          "2024-04-04": "0.92"
+        }
+      },
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": null,
+          "feeUsdt": "6",
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "6000"
+        },
+        {
+          "line": 3,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "6000"
+        },
+        {
+          "line": 4,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": null
+        },
+        {
+          "line": 5,
+          "priceUsdt": "1",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        },
+        {
+          "line": 6,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "610"
+        },
+        {
+          "line": 7,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": true
+        },
+        {
+          "line": 8,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "45.5"
+        },
+        {
+          "line": 9,
+          "priceUsdt": null,
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "swapValueUsdt": "500"
+        }
+      ]
+    },
+    {
+      "file": "generic_babydoge",
+      "rates": {
+        "CHF": {
+          "2025-02-03": "0.9"
+        }
+      },
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": "0.000000001371733333333333333333333333333333",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false
+        }
+      ]
+    },
+    {
+      "file": "generic_usd_close",
+      "_comment": "usdtUsd (Datum → USDT/USD-Schluss): USD → USDT = Betrag ÷ Schluss DES Tags (20000 / 0.998, Gebühr 5 / 0.998); CHF-Tag ohne Schluss: ÷ Devisenkurs × 1, usdtApproximate.",
+      "rates": {
+        "CHF": {
+          "2025-03-05": "0.9"
+        }
+      },
+      "usdtUsd": {
+        "2025-03-03": "0.998"
+      },
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": "20040.08016032064128256513026052104",
+          "feeUsdt": "5.010020040080160320641282565130261",
+          "needsFx": false,
+          "missingPrice": false,
+          "usdtApproximate": false
+        },
+        {
+          "line": 3,
+          "priceUsdt": "166.6666666666666666666666666666667",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "usdtApproximate": true
+        }
+      ]
+    },
+    {
+      "file": "generic_usd_close",
+      "_comment": "Ohne usdtUsd (null): USD gilt 1:1 als USDT, keine Markierung.",
+      "rates": {
+        "CHF": {
+          "2025-03-05": "0.9"
+        }
+      },
+      "expected": [
+        {
+          "line": 2,
+          "priceUsdt": "20000",
+          "feeUsdt": "5",
+          "needsFx": false,
+          "missingPrice": false,
+          "usdtApproximate": false
+        },
+        {
+          "line": 3,
+          "priceUsdt": "166.6666666666666666666666666666667",
+          "feeUsdt": null,
+          "needsFx": false,
+          "missingPrice": false,
+          "usdtApproximate": false
+        }
+      ]
+    }
+  ],
+  "dedupe": {
+    "file": "relai_basic",
+    "existing": [
+      "RELAI|op-0002",
+      "RELAI|op-0005",
+      "RELAI|op-9999"
+    ],
+    "freshLines": [
+      2,
+      4,
+      5
+    ],
+    "duplicateLines": [
+      3,
+      6
+    ]
+  },
+  "epochDay": [
+    {
+      "time": "2023-12-31T22:30:00Z",
+      "expected": "2023-12-31"
+    },
+    {
+      "time": "2023-12-31T23:30:00Z",
+      "expected": "2024-01-01"
+    },
+    {
+      "time": "2024-06-30T22:30:00Z",
+      "expected": "2024-07-01"
+    }
+  ],
+  "_zonesComment": "Zeitzone der Zeiten ohne Versatz (CsvImportParser.zoneFor): gewählt (override) vor Swissquote (Europe/Zurich, Schweizer Ortszeit) vor Gerät (deviceZone); localTimes = es gibt Zeiten ohne Versatz. row = Index in rows, time = erwartete UTC-Zeit.",
+  "zones": [
+    {
+      "file": "relai_sats_semicolon_bom",
+      "deviceZone": "America/New_York",
+      "override": null,
+      "zone": "America/New_York",
+      "localTimes": true,
+      "row": 0,
+      "time": "2024-01-15T14:30:00Z"
+    },
+    {
+      "file": "relai_sats_semicolon_bom",
+      "deviceZone": "America/New_York",
+      "override": "UTC",
+      "zone": "UTC",
+      "localTimes": true,
+      "row": 0,
+      "time": "2024-01-15T09:30:00Z"
+    },
+    {
+      "file": "relai_sats_semicolon_bom",
+      "deviceZone": "America/New_York",
+      "override": "Europe/Zurich",
+      "zone": "Europe/Zurich",
+      "localTimes": true,
+      "row": 0,
+      "time": "2024-01-15T08:30:00Z"
+    },
+    {
+      "file": "swissquote_en",
+      "deviceZone": "America/New_York",
+      "override": null,
+      "zone": "Europe/Zurich",
+      "localTimes": true,
+      "row": 0,
+      "time": "2022-08-09T10:22:24Z"
+    },
+    {
+      "file": "relai_basic",
+      "deviceZone": "America/New_York",
+      "override": null,
+      "zone": "America/New_York",
+      "localTimes": false,
+      "row": 0,
+      "time": "2024-09-15T14:23:17Z"
+    },
+    {
+      "file": "generic_tab",
+      "deviceZone": "Asia/Tokyo",
+      "override": null,
+      "zone": "Asia/Tokyo",
+      "localTimes": true,
+      "row": 0,
+      "time": "2024-02-01T09:00:00Z"
+    },
+    {
+      "file": "generic_tab",
+      "deviceZone": "Asia/Tokyo",
+      "override": null,
+      "zone": "Asia/Tokyo",
+      "localTimes": true,
+      "row": 1,
+      "time": 1706828400250
+    }
+  ],
+  "_keysComment": "Schlüssel: Zeit ohne Versatz in der Datei = «L» + Kalenderzeit (unabhängig von der Zeitzone).",
+  "zoneKeys": [
+    {
+      "file": "generic_tab",
+      "deviceZone": "Europe/Zurich",
+      "override": "UTC",
+      "row": 1,
+      "key": "GENERIC|DEPOSIT|SOL|L1706860800250|3|-"
+    },
+    {
+      "file": "generic_tab",
+      "deviceZone": "America/New_York",
+      "override": null,
+      "row": 1,
+      "key": "GENERIC|DEPOSIT|SOL|L1706860800250|3|-"
+    },
+    {
+      "file": "generic_tab",
+      "deviceZone": "America/New_York",
+      "override": null,
+      "row": 0,
+      "key": "GENERIC|tx-1|REWARD|ETH|1706778000000|0.0012"
+    },
+    {
+      "file": "swissquote_en",
+      "deviceZone": "Europe/Zurich",
+      "override": null,
+      "row": 1,
+      "key": "SWISSQUOTE|113885172|L1660047744000|0.05#2"
+    },
+    {
+      "file": "generic_stable",
+      "deviceZone": "Europe/Zurich",
+      "override": null,
+      "row": 0,
+      "key": "GENERIC|SWAP|BTC|1711965600000|0.1|-"
+    },
+    {
+      "file": "generic_stable",
+      "deviceZone": "Europe/Zurich",
+      "override": null,
+      "row": 4,
+      "key": "GENERIC|SWAP|BTC|L1712311200000|0.01|-"
+    },
+    {
+      "file": "generic_stable",
+      "deviceZone": "Europe/Zurich",
+      "override": null,
+      "row": 6,
+      "key": "GENERIC|a-1|SWAP|ADA|1712484000000|100"
+    }
+  ],
+  "zoneDedupe": [
+    {
+      "name": "new key, second import in another zone",
+      "file": "generic_tab",
+      "deviceZone": "Europe/Zurich",
+      "override": "America/New_York",
+      "existing": [
+        "GENERIC|DEPOSIT|SOL|L1706860800250|3|-",
+        "GENERIC|tx-1|REWARD|ETH|1706778000000|0.0012"
+      ],
+      "duplicateLines": [
+        2,
+        3
+      ]
+    }
+  ],
+  "_dateOrderComment": "Tag/Monat je Datei (CsvImportParser.detectDateOrder): Zahl > 12 vorne → DAY_FIRST, an zweiter Stelle → MONTH_FIRST, nur mehrdeutige («03/04/2024», Tag ≠ Monat) → ambiguous (Vorschau fragt, Standard DAY_FIRST, dateOrder = Auswahl). «.» immer Tag zuerst. Gelesen mit deviceZone UTC; times = Zeiten der gelesenen Zeilen.",
+  "dateOrder": [
+    {
+      "name": "only ambiguous: ask, default day first",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n03/04/2024 10:00,Buy,BTC,0.01,60000,USD\n12/05/2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": null,
+      "order": "DAY_FIRST",
+      "ambiguous": true,
+      "times": [
+        "2024-04-03T10:00:00Z",
+        "2024-05-12T00:00:00Z"
+      ]
+    },
+    {
+      "name": "only ambiguous: month first chosen",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n03/04/2024 10:00,Buy,BTC,0.01,60000,USD\n12/05/2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": "MONTH_FIRST",
+      "order": "MONTH_FIRST",
+      "ambiguous": true,
+      "times": [
+        "2024-03-04T10:00:00Z",
+        "2024-12-05T00:00:00Z"
+      ]
+    },
+    {
+      "name": "second part > 12: month first",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n03/25/2024,Buy,BTC,0.01,60000,USD\n03/04/2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": null,
+      "order": "MONTH_FIRST",
+      "ambiguous": false,
+      "times": [
+        "2024-03-25T00:00:00Z",
+        "2024-03-04T00:00:00Z"
+      ]
+    },
+    {
+      "name": "first part > 12: day first, choice ignored",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n25/03/2024,Buy,BTC,0.01,60000,USD\n03/04/2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": "MONTH_FIRST",
+      "order": "DAY_FIRST",
+      "ambiguous": false,
+      "times": [
+        "2024-03-25T00:00:00Z",
+        "2024-04-03T00:00:00Z"
+      ]
+    },
+    {
+      "name": "dots are always day first",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n03.04.2024,Buy,BTC,0.01,60000,USD\n05.06.2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": "MONTH_FIRST",
+      "order": "DAY_FIRST",
+      "ambiguous": false,
+      "times": [
+        "2024-04-03T00:00:00Z",
+        "2024-06-05T00:00:00Z"
+      ]
+    },
+    {
+      "name": "contradiction: day first wins, other row unreadable",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n25/03/2024,Buy,BTC,0.01,60000,USD\n03/25/2024,Buy,ETH,1,3000,USD\n",
+      "dateOrder": null,
+      "order": "DAY_FIRST",
+      "ambiguous": false,
+      "times": [
+        "2024-03-25T00:00:00Z"
+      ]
+    },
+    {
+      "name": "dashes ambiguous too",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n03-04-2024,Buy,BTC,0.01,60000,USD\n",
+      "dateOrder": null,
+      "order": "DAY_FIRST",
+      "ambiguous": true,
+      "times": [
+        "2024-04-03T00:00:00Z"
+      ]
+    },
+    {
+      "name": "same day and month: no question",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n04/04/2024,Buy,BTC,0.01,60000,USD\n2024-05-01T00:00:00Z,Buy,ETH,1,3000,USD\n",
+      "dateOrder": null,
+      "order": "DAY_FIRST",
+      "ambiguous": false,
+      "times": [
+        "2024-04-04T00:00:00Z",
+        "2024-05-01T00:00:00Z"
+      ]
+    }
+  ],
+  "_stableSwapsComment": "Vorschau: Hinweis «gegen Stablecoin als Tausch gebucht» (stableSwaps), sobald eine neue Zeile so umgebucht wurde; txs = zugeordnete Transaktionen (Tausch mit Wert in USDT wie die Stablecoin-Fälle FR/AT in tax_templates.json). fee/feeUnit/feeCoin/feeCoinAmount (fehlt = nicht geprüft) — Gebühr im erhaltenen Coin eines Tauschs (auch USDT) = feeCoin = toCoin (weniger erhalten); balances = Bestand je Coin nach allen Transaktionen der Vorschau (PortfolioCalculator.holdingsAt), z. B. Kraken-Saldo 1246.7 USDT.",
+  "stableSwaps": [
+    {
+      "file": "generic_stable",
+      "stableSwaps": true,
+      "txs": [
+        {
+          "line": 2,
+          "type": "SWAP",
+          "coin": "BTC",
+          "toCoin": "USDT",
+          "toAmount": "6000",
+          "swapValueUsdt": "6000",
+          "fee": null,
+          "feeUnit": null,
+          "feeCoin": "USDT",
+          "feeCoinAmount": "6"
+        },
+        {
+          "line": 3,
+          "type": "SWAP",
+          "coin": "USDT",
+          "toCoin": "ETH",
+          "toAmount": "2",
+          "swapValueUsdt": "6000"
+        },
+        {
+          "line": 5,
+          "type": "BUY",
+          "coin": "USDT",
+          "toCoin": null,
+          "toAmount": null,
+          "swapValueUsdt": null
+        }
+      ]
+    },
+    {
+      "file": "kraken_stable",
+      "stableSwaps": true,
+      "txs": [
+        {
+          "line": 2,
+          "type": "BUY",
+          "coin": "USDT",
+          "toCoin": null,
+          "toAmount": null,
+          "swapValueUsdt": null,
+          "fee": "2",
+          "feeUnit": "COIN",
+          "feeCoin": null,
+          "feeCoinAmount": null
+        },
+        {
+          "line": 4,
+          "type": "SWAP",
+          "coin": "BTC",
+          "toCoin": "USDT",
+          "toAmount": "600",
+          "swapValueUsdt": "600",
+          "fee": null,
+          "feeUnit": null,
+          "feeCoin": "USDT",
+          "feeCoinAmount": "1.2"
+        }
+      ],
+      "balances": {
+        "USDT": "1246.7"
+      }
+    },
+    {
+      "file": "kraken_ledger",
+      "stableSwaps": false,
+      "txs": []
+    },
+    {
+      "file": "generic_swap",
+      "stableSwaps": false,
+      "txs": []
+    },
+    {
+      "file": "generic_crypto_quote",
+      "stableSwaps": false,
+      "txs": [
+        {
+          "line": 2,
+          "type": "SWAP",
+          "coin": "BTC",
+          "toCoin": "ETH",
+          "toAmount": "2",
+          "swapValueUsdt": null,
+          "fee": "0.0001",
+          "feeUnit": "COIN",
+          "feeCoin": null,
+          "feeCoinAmount": null
+        },
+        {
+          "line": 3,
+          "type": "SWAP",
+          "coin": "ETH",
+          "toCoin": "BTC",
+          "toAmount": "0.052",
+          "swapValueUsdt": null,
+          "fee": null,
+          "feeUnit": null,
+          "feeCoin": "BTC",
+          "feeCoinAmount": "0.001"
+        },
+        {
+          "line": 4,
+          "type": "SWAP",
+          "coin": "ETH",
+          "toCoin": "SOL",
+          "toAmount": "10",
+          "swapValueUsdt": null
+        },
+        {
+          "line": 5,
+          "type": "BUY",
+          "coin": "BTC",
+          "toCoin": null,
+          "toAmount": null,
+          "swapValueUsdt": null
+        }
+      ],
+      "balances": {
+        "ETH": "0.2",
+        "SOL": "10",
+        "BTC": "0.061",
+        "DOT": "5"
+      }
+    },
+    {
+      "file": "kraken_staking_dupes",
+      "stableSwaps": false,
+      "txs": [],
+      "balances": {
+        "ETH": "0.9"
+      }
+    }
+  ],
+  "_decimalMarkComment": "Dezimalzeichen je Datei (CsvImportParser.decimalHint): «0.125»/«-0,500» (Ganzzahlteil 0) verraten das Zeichen. Verrät die Datei keines und hat eine mehrdeutige Zahl (ein Zeichen, genau 3 Ziffern, «42,000»): sample = diese, mark = gelesenes Zeichen (ohne Wahl das Zeichen der ersten mehrdeutigen Zahl, gilt für die ganze Datei), decimalMark = Wahl der Vorschau.",
+  "decimalMark": [
+    {
+      "name": "zero whole number gives dot",
+      "csv": "Date,Type,Coin,Amount,Price,Currency\n2024-03-01T10:00:00Z,Buy,BTC,0.125,\"42,000\",USD\n",
+      "decimalMark": null,
+      "sample": null,
+      "mark": null,
+      "amounts": [
+        "0.125"
+      ],
+      "prices": [
+        "42000"
+      ]
+    },
+    {
+      "name": "choice ignored when file is clear",
+      "csv": "Date,Type,Coin,Amount,Price,Currency\n2024-03-01T10:00:00Z,Buy,BTC,0.125,\"42,000\",USD\n",
+      "decimalMark": ",",
+      "sample": null,
+      "mark": null,
+      "amounts": [
+        "0.125"
+      ],
+      "prices": [
+        "42000"
+      ]
+    },
+    {
+      "name": "negative zero whole gives comma",
+      "csv": "Date;Type;Coin;Amount;Price;Currency\n2024-03-01T10:00:00Z;Sell;BTC;-0,500;1.250;CHF\n",
+      "decimalMark": null,
+      "sample": null,
+      "mark": null,
+      "amounts": [
+        "0.5"
+      ],
+      "prices": [
+        "1250"
+      ]
+    },
+    {
+      "name": "ambiguous: ask, default separator is decimal",
+      "csv": "Date,Type,Coin,Amount,Price,Currency\n2024-03-01T10:00:00Z,Buy,BTC,2,\"42,000\",USD\n",
+      "decimalMark": null,
+      "sample": "42,000",
+      "mark": ",",
+      "amounts": [
+        "2"
+      ],
+      "prices": [
+        "42"
+      ]
+    },
+    {
+      "name": "ambiguous: chosen dot",
+      "csv": "Date,Type,Coin,Amount,Price,Currency\n2024-03-01T10:00:00Z,Buy,BTC,2,\"42,000\",USD\n",
+      "decimalMark": ".",
+      "sample": "42,000",
+      "mark": ".",
+      "amounts": [
+        "2"
+      ],
+      "prices": [
+        "42000"
+      ]
+    },
+    {
+      "name": "ambiguous: first sample decides for the file",
+      "csv": "Date,Type,Coin,Amount,Price,Currency\n2024-03-01T10:00:00Z,Buy,BTC,\"1,500\",42.000,USD\n",
+      "decimalMark": null,
+      "sample": "1,500",
+      "mark": ",",
+      "amounts": [
+        "1.5"
+      ],
+      "prices": [
+        "42000"
+      ]
+    }
+  ],
+  "_decodeComment": "Bytes der Datei (hex) → Text (CsvImportParser.decode): gültiges UTF-8 (BOM weg), sonst Windows-1252 (nicht belegte Bytes 0x81/0x8D/0x8F/0x90/0x9D = gleicher Codepunkt). columns = erkannte Spalten.",
+  "decode": [
+    {
+      "name": "cp1252 header from Excel",
+      "hex": "446174756d3b5479703b436f696e3b4d656e67653b50726569733b57e46872756e673b476562fc68720d0a323032342d30332d30312031303a30303b4b6175663b4254433b302c353b36303030303b4348463b312c35300d0a",
+      "text": "Datum;Typ;Coin;Menge;Preis;Währung;Gebühr\r\n2024-03-01 10:00;Kauf;BTC;0,5;60000;CHF;1,50\r\n",
+      "columns": [
+        "Datum",
+        "Typ",
+        "Coin",
+        "Menge",
+        "Preis",
+        "Währung",
+        "Gebühr"
+      ],
+      "rows": [
+        {
+          "amount": "0.5",
+          "price": "60000",
+          "quote": "CHF",
+          "fee": "1.5",
+          "feeUnit": "CHF"
+        }
+      ]
+    },
+    {
+      "name": "utf8 with bom",
+      "hex": "efbbbf446174652c547970652c436f696e2c416d6f756e740a",
+      "text": "Date,Type,Coin,Amount\n"
+    },
+    {
+      "name": "utf8 umlaut stays utf8",
+      "hex": "476562c3bc68723be282ac",
+      "text": "Gebühr;€"
+    },
+    {
+      "name": "cp1252 special and undefined bytes",
+      "hex": "8081209f8de4",
+      "text": "€ Ÿä"
+    }
+  ],
+  "_fxDayComment": "Tageskurs-Tag des Imports ohne Steuer-Vorlage (Neutral) = Ortstag des Geräts wie im Steuer-Export (CsvImportResult.fxZone; mit Vorlage deren Zeitzone, siehe usdtRoundTrip), nicht die Zeitzone der Datei: Kauf 23:30 UTC = 01:30 Zürich am 2.5. → Kurs des 2.5. (60000 / 0.95).",
+  "fxDay": {
+    "file": "generic_utc_fiat",
+    "deviceZone": "Europe/Zurich",
+    "zone": "UTC",
+    "rates": {
+      "EUR": {
+        "2024-05-01": "0.9",
+        "2024-05-02": "0.95"
+      }
+    },
+    "line": 2,
+    "priceUsdt": "63157.89473684210526315789473684211"
+  },
+  "_usdtRoundTripComment": "USDT zum Marktkurs, Rundlauf Import → Steuer-Export: CsvImportMapping.preview mit usdtUsd (Datum → USDT/USD-Schluss) und fx (rates, Datum → Einheiten je USD), Zeitzone UTC; die Transaktionen (Id = Reihenfolge ab 1) gehen in TaxExport.gainRows (FIFO, Steuerjahr year, currency, dieselben rates und usdtUsd). Erwartet: priceUsdt je Zeile (exakter Text), Zeilen mit Näherung (usdtApproximate, kein Schluss DES Tags → × 1) und Beträge der Gewinnzeile auf 2 Stellen (CutoffExport.money): ein USD-Kauf über 10 000 ergibt 10 000 USD Einstand; CHF-Kauf/Verkauf zu gleichem CHF-Preis an Tagen mit verschiedenem USDT/USD ergibt keinen Scheingewinn. Optional je Fall: deviceZone (Zeitzone des Geräts, fehlt = UTC) und template (Steuer-Vorlage, fehlt = NEUTRAL): der Import rechnet den Kurstag in fxZone = CsvImportParser.fxZoneFor(Zeitzone der Vorlage, deviceZone) — dieselbe Zone, in der der Export rechnet (TaxTemplate.zone); erwartet fxZone. «coinbase_usd_la_device_us_template»: Gerät Los Angeles, Vorlage US, Kauf am 3.3. um 22:00 Ortszeit = 4.3. in New York → Schluss des 4.3. (0.995) beim Import UND im Export, Einstand wieder 10 000.00 USD (mit dem Gerätetag 3.3. wären es 9 969.94).",
+  "usdtRoundTrip": [
+    {
+      "name": "coinbase_usd",
+      "csv": "ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes\ncb-1,2025-03-03 10:00:00 UTC,Buy,BTC,0.5,USD,$20000.00,$10000.00,$10000.00,$0.00,Bought 0.5 BTC\ncb-2,2025-06-02 10:00:00 UTC,Sell,BTC,0.5,USD,$24000.00,$12000.00,$12000.00,$0.00,Sold 0.5 BTC\n",
+      "currency": "USD",
+      "year": 2025,
+      "rates": {},
+      "usdtUsd": {
+        "2025-03-03": "0.998",
+        "2025-06-02": "1.002"
+      },
+      "priceUsdt": [
+        "20040.08016032064128256513026052104",
+        "23952.09580838323353293413173652695"
+      ],
+      "usdtApproximate": [],
+      "gains": [
+        {
+          "coin": "BTC",
+          "costTarget": "10000.00",
+          "proceedsTarget": "12000.00",
+          "gainTarget": "2000.00",
+          "usdtApproximate": false
+        }
+      ]
+    },
+    {
+      "name": "generic_chf",
+      "csv": "Timestamp,Type,Asset,Amount,Price,Currency\n2025-03-03T10:00:00Z,Buy,BTC,1,50000,CHF\n2025-06-02T10:00:00Z,Sell,BTC,1,50000,CHF\n",
+      "currency": "CHF",
+      "year": 2025,
+      "rates": {
+        "CHF": {
+          "2025-03-03": "0.9",
+          "2025-06-02": "0.8"
+        }
+      },
+      "usdtUsd": {
+        "2025-03-03": "0.998",
+        "2025-06-02": "1.003"
+      },
+      "priceUsdt": [
+        "55666.88933422400356268091739033623",
+        "62313.06081754735792622133599202393"
+      ],
+      "usdtApproximate": [],
+      "gains": [
+        {
+          "coin": "BTC",
+          "costTarget": "50000.00",
+          "proceedsTarget": "50000.00",
+          "gainTarget": "0.00",
+          "usdtApproximate": false
+        }
+      ]
+    },
+    {
+      "name": "coinbase_usd_no_close",
+      "csv": "ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes\ncb-3,2025-03-04 10:00:00 UTC,Buy,BTC,0.5,USD,$20000.00,$10000.00,$10000.00,$0.00,Bought 0.5 BTC\ncb-4,2025-06-02 10:00:00 UTC,Sell,BTC,0.5,USD,$24000.00,$12000.00,$12000.00,$0.00,Sold 0.5 BTC\n",
+      "currency": "USD",
+      "year": 2025,
+      "rates": {},
+      "usdtUsd": {
+        "2025-03-03": "0.998",
+        "2025-06-02": "1.002"
+      },
+      "priceUsdt": [
+        "20000",
+        "23952.09580838323353293413173652695"
+      ],
+      "usdtApproximate": [
+        2
+      ],
+      "gains": [
+        {
+          "coin": "BTC",
+          "costTarget": "10000.00",
+          "proceedsTarget": "12000.00",
+          "gainTarget": "2000.00",
+          "usdtApproximate": true
+        }
+      ]
+    },
+    {
+      "name": "coinbase_usd_la_device_us_template",
+      "csv": "ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes\ncb-5,2025-03-04 06:00:00 UTC,Buy,BTC,0.5,USD,$20000.00,$10000.00,$10000.00,$0.00,Bought 0.5 BTC\ncb-6,2025-06-02 10:00:00 UTC,Sell,BTC,0.5,USD,$24000.00,$12000.00,$12000.00,$0.00,Sold 0.5 BTC\n",
+      "deviceZone": "America/Los_Angeles",
+      "template": "US",
+      "fxZone": "America/New_York",
+      "currency": "USD",
+      "year": 2025,
+      "rates": {},
+      "usdtUsd": {
+        "2025-03-03": "0.998",
+        "2025-03-04": "0.995",
+        "2025-06-02": "1.002"
+      },
+      "priceUsdt": [
+        "20100.50251256281407035175879396985",
+        "23952.09580838323353293413173652695"
+      ],
+      "usdtApproximate": [],
+      "gains": [
+        {
+          "coin": "BTC",
+          "costTarget": "10000.00",
+          "proceedsTarget": "12000.00",
+          "gainTarget": "2000.00",
+          "usdtApproximate": false
+        }
+      ]
+    }
+  ],
+  "_fiatFeeRewardComment": "Gebühr in einer anderen Fiat-Währung als der Preiswährung (Kauf in USD, Gebühr EUR) zum Tageskurs ihrer Währung, ohne Kurs (GBP) needsFx/missingFx statt still weg; Tausch aus zwei Seiten ohne Fiat-Wert mit EUR-Gebühr ebenso. Belohnung mit Fiat-Betrag (Fiat Amount, Währung Fiat/USDT): Preis = Betrag / Menge (wie Coinbase/Bitpanda); Währung ein Coin (DOT) → ohne Preis. key = Schlüssel der Belohnung in Zeile rewardLine (mit Preis). fxNeeds: Währungen der Tageskurse (Gebühr in jeder Fiat-Währung).",
+  "fiatFeeReward": {
+    "file": "generic_fiat_fee_reward",
+    "rates": {
+      "EUR": {
+        "2024-03-01": "0.92",
+        "2024-03-03": "0.9",
+        "2024-03-05": "0.9",
+        "2024-03-07": "0.92"
+      }
+    },
+    "priced": [
+      {
+        "line": 2,
+        "priceUsdt": "60000",
+        "feeUsdt": "5.43478260869565217391304347826087",
+        "needsFx": false
+      },
+      {
+        "line": 3,
+        "priceUsdt": "3000",
+        "feeUsdt": null,
+        "needsFx": true
+      },
+      {
+        "line": 4,
+        "priceUsdt": "3333.333333333333333333333333333333",
+        "feeUsdt": null,
+        "needsFx": false
+      },
+      {
+        "line": 5,
+        "priceUsdt": null,
+        "feeUsdt": null,
+        "needsFx": false
+      },
+      {
+        "line": 6,
+        "priceUsdt": null,
+        "feeUsdt": "1.666666666666666666666666666666667",
+        "needsFx": false
+      },
+      {
+        "line": 8,
+        "priceUsdt": null,
+        "feeUsdt": null,
+        "needsFx": false
+      },
+      {
+        "line": 9,
+        "priceUsdt": "3260.869565217391304347826086956522",
+        "feeUsdt": null,
+        "needsFx": false
+      }
+    ],
+    "txs": [
+      {
+        "line": 2,
+        "fee": "5.43478260869565217391304347826087",
+        "feeUnit": "QUOTE",
+        "feeCoin": null
+      },
+      {
+        "line": 3,
+        "fee": null,
+        "feeUnit": null,
+        "feeCoin": null
+      },
+      {
+        "line": 6,
+        "fee": "1.666666666666666666666666666666667",
+        "feeUnit": "QUOTE",
+        "feeCoin": null
+      }
+    ],
+    "missingFx": [
+      3
+    ],
+    "rewardLine": 9,
+    "key": "GENERIC|REWARD|ETH|1709805600000|0.02|3000",
+    "fxNeeds": [
+      "EUR",
+      "GBP"
+    ]
+  },
+  "_confirmGateComment": "«Import» only while the file is not being read again (rereading) and the shown preview was built with the current choice (zone, dateOrder DAY_FIRST/MONTH_FIRST, decimalMark; null = rule). Android CsvReadChoice.canConfirm / iOS CsvReadChoice.canConfirm. builtWith null = no preview.",
+  "confirmGate": [
+    {
+      "name": "same choice",
+      "rereading": false,
+      "builtWith": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "chosen": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "expected": true
+    },
+    {
+      "name": "same explicit choice",
+      "rereading": false,
+      "builtWith": {
+        "zone": "UTC",
+        "dateOrder": "MONTH_FIRST",
+        "decimalMark": ","
+      },
+      "chosen": {
+        "zone": "UTC",
+        "dateOrder": "MONTH_FIRST",
+        "decimalMark": ","
+      },
+      "expected": true
+    },
+    {
+      "name": "rereading",
+      "rereading": true,
+      "builtWith": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "chosen": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "expected": false
+    },
+    {
+      "name": "zone changed, old preview",
+      "rereading": false,
+      "builtWith": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "chosen": {
+        "zone": "UTC",
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "expected": false
+    },
+    {
+      "name": "date order changed",
+      "rereading": false,
+      "builtWith": {
+        "zone": null,
+        "dateOrder": "DAY_FIRST",
+        "decimalMark": null
+      },
+      "chosen": {
+        "zone": null,
+        "dateOrder": "MONTH_FIRST",
+        "decimalMark": null
+      },
+      "expected": false
+    },
+    {
+      "name": "decimal mark changed",
+      "rereading": false,
+      "builtWith": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": "."
+      },
+      "chosen": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": ","
+      },
+      "expected": false
+    },
+    {
+      "name": "no preview",
+      "rereading": false,
+      "builtWith": null,
+      "chosen": {
+        "zone": null,
+        "dateOrder": null,
+        "decimalMark": null
+      },
+      "expected": false
+    }
+  ],
+  "_rateGateComment": "No silent permanent loss (Android/iOS CsvImportRateGate). gate: «Import» with rows without a daily rate (missingFx = count) only after the explicit confirmation (accepted) — canImport. csv with rates (date → units per USD, exact day) through CsvImportMapping.preview without usdtUsd: expected missingFx lines, dayRates (a row was converted with a rate of its day) and per transaction missingRate (what is lost: PRICE, FEE, PRICE_AND_FEE; null = nothing) and its note after CsvImportRateGate.mark with priceNote/feeNote (the app passes them in its language). notes: CsvImportRateGate.note(note, missing, consent) — markers first, then the note from the file, joined with « · », cut to 120 characters.",
+  "rateGate": {
+    "gate": [
+      {
+        "missingFx": 0,
+        "accepted": false,
+        "expected": true
+      },
+      {
+        "missingFx": 0,
+        "accepted": true,
+        "expected": true
+      },
+      {
+        "missingFx": 1,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "missingFx": 3,
+        "accepted": false,
+        "expected": false
+      },
+      {
+        "missingFx": 3,
+        "accepted": true,
+        "expected": true
+      }
+    ],
+    "csv": "Timestamp,Type,Asset,Amount,Price,Currency,Fee,Fee Currency\n2024-03-01T10:00:00Z,Buy,BTC,0.1,60000,USD,5,EUR\n2024-03-02T10:00:00Z,Buy,ETH,1,3000,USD,4,GBP\n2024-03-03T10:00:00Z,Buy,ETH,1,3000,GBP,4,GBP\n2024-03-04T10:00:00Z,Sell,ETH,1,3000,GBP,,\n",
+    "rates": {
+      "EUR": {
+        "2024-03-01": "0.92"
+      }
+    },
+    "priceNote": "Preis ohne Tageskurs",
+    "feeNote": "Gebühr ohne Tageskurs",
+    "missingFx": [
+      3,
+      4,
+      5
+    ],
+    "dayRates": true,
+    "txs": [
+      {
+        "line": 2,
+        "missingRate": null,
+        "note": null
+      },
+      {
+        "line": 3,
+        "missingRate": "FEE",
+        "note": "Gebühr ohne Tageskurs"
+      },
+      {
+        "line": 4,
+        "missingRate": "PRICE_AND_FEE",
+        "note": "Preis ohne Tageskurs · Gebühr ohne Tageskurs"
+      },
+      {
+        "line": 5,
+        "missingRate": "PRICE",
+        "note": "Preis ohne Tageskurs"
+      }
+    ],
+    "notes": [
+      {
+        "note": null,
+        "missing": null,
+        "expected": null
+      },
+      {
+        "note": "Staking reward",
+        "missing": null,
+        "expected": "Staking reward"
+      },
+      {
+        "note": null,
+        "missing": "PRICE",
+        "expected": "Preis ohne Tageskurs"
+      },
+      {
+        "note": "Unstaking",
+        "missing": "FEE",
+        "expected": "Gebühr ohne Tageskurs · Unstaking"
+      },
+      {
+        "note": "  ",
+        "missing": "FEE",
+        "expected": "Gebühr ohne Tageskurs"
+      },
+      {
+        "note": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "missing": "PRICE_AND_FEE",
+        "expected": "Preis ohne Tageskurs · Gebühr ohne Tageskurs · xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    ]
+  },
+  "_rateRetryComment": "What «Retry» can do for rows without a daily rate (Android/iOS CsvImportRateGate.retry, CsvImportPreview.rateRetry): each case is a list of priced rows (kind, price currency «quote», fee currency «feeUnit», priceNeedsFx, feeNeedsFx). «missing» per row = CsvImportRateGate.missing (fee rows and staking transfers carry no price: only the fee counts; null = nothing missing, the row neither lands in missingFx nor blocks «Import»). Expected «currencies» = codes of the missing parts that have no daily rates at all (not a fiat of the rate source, e.g. a coin as price currency), uppercase, in order of appearance, each once — the preview names them in an own sentence instead of «Retry»; «retryHelps» = at least one missing part is a fiat (a new fetch can bring the rate). Unknown currency (null) counts for neither.",
+  "rateRetry": [
+    {
+      "rows": [
+        {
+          "kind": "BUY",
+          "quote": "BTC",
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": "PRICE"
+        }
+      ],
+      "currencies": [
+        "BTC"
+      ],
+      "retryHelps": false
+    },
+    {
+      "rows": [
+        {
+          "kind": "BUY",
+          "quote": "EUR",
+          "feeUnit": "EUR",
+          "priceNeedsFx": true,
+          "feeNeedsFx": true,
+          "missing": "PRICE_AND_FEE"
+        }
+      ],
+      "currencies": [],
+      "retryHelps": true
+    },
+    {
+      "rows": [
+        {
+          "kind": "FEE",
+          "quote": "btc",
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": null
+        },
+        {
+          "kind": "TRANSFER",
+          "quote": "ETH",
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": null
+        }
+      ],
+      "currencies": [],
+      "retryHelps": false
+    },
+    {
+      "rows": [
+        {
+          "kind": "FEE",
+          "quote": "ETH",
+          "feeUnit": "GBP",
+          "priceNeedsFx": true,
+          "feeNeedsFx": true,
+          "missing": "FEE"
+        }
+      ],
+      "currencies": [],
+      "retryHelps": true
+    },
+    {
+      "rows": [
+        {
+          "kind": "SELL",
+          "quote": "eth",
+          "feeUnit": "ETH",
+          "priceNeedsFx": true,
+          "feeNeedsFx": true,
+          "missing": "PRICE_AND_FEE"
+        },
+        {
+          "kind": "BUY",
+          "quote": "BTC",
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": "PRICE"
+        },
+        {
+          "kind": "BUY",
+          "quote": "CHF",
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": "PRICE"
+        }
+      ],
+      "currencies": [
+        "ETH",
+        "BTC"
+      ],
+      "retryHelps": true
+    },
+    {
+      "rows": [
+        {
+          "kind": "BUY",
+          "quote": null,
+          "feeUnit": null,
+          "priceNeedsFx": true,
+          "feeNeedsFx": false,
+          "missing": "PRICE"
+        }
+      ],
+      "currencies": [],
+      "retryHelps": false
+    },
+    {
+      "rows": [
+        {
+          "kind": "BUY",
+          "quote": "USD",
+          "feeUnit": "USD",
+          "priceNeedsFx": false,
+          "feeNeedsFx": false,
+          "missing": null
+        }
+      ],
+      "currencies": [],
+      "retryHelps": false
+    }
+  ],
+  "_unsavableComment": "Zeilen, die das Speichern ablehnen würde, zeigt die Vorschau als übersprungen (Android CsvImportMapping.unsavableReason / iOS gleichnamig; gleiche Regel beim Speichern: Android storable nach cleanForSave, iOS AppData.cleanedPortfolioTx). Reihenfolge: coin nach trim/gross leer → MISSING_FIELD; amount auf 18 Nachkommastellen gerundet (halbe auf gerade) ≤ 0 → AMOUNT_TOO_SMALL; eine Zahl gespeichert nicht mehr lesbar (amount, fee in Coin-Einheiten, beim Tausch toAmount: auf 18 Nachkommastellen gerundet ab 10^30) oder priceUsdt nach PortfolioDecimal.price ab 10^30 bzw. > 0, aber gerundet 0 → BAD_NUMBER; nur type SWAP: toCoin (trim/gross) fehlt, leer, länger als 15 Zeichen oder gleich coin, oder toAmount fehlt bzw. gerundet ≤ 0 → INVALID_SWAP; sonst null. toCoin/toAmount bei anderen Arten ohne Bedeutung. Fehlende Felder fee/priceUsdt = keine. Die Vorschau hängt diese Gründe an die übersprungenen Zeilen (stabil nach Zeile sortiert, Datei-Gründe zuerst) und lässt die Zeilen auch aus missingFx, missingPrice, usdtApproximate und stableSwaps weg.",
+  "unsavable": [
+    {
+      "name": "plain buy",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "0.5",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "lowercase coin",
+      "coin": "btc",
+      "type": "BUY",
+      "amount": "0.5",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "blank coin",
+      "coin": "  ",
+      "type": "BUY",
+      "amount": "1",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "MISSING_FIELD"
+    },
+    {
+      "name": "amount below 1e-18",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "0.0000000000000000001",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "AMOUNT_TOO_SMALL"
+    },
+    {
+      "name": "amount exactly half rounds to 0 (half even)",
+      "coin": "BTC",
+      "type": "SELL",
+      "amount": "0.0000000000000000005",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "AMOUNT_TOO_SMALL"
+    },
+    {
+      "name": "amount just over half rounds to 1e-18",
+      "coin": "BTC",
+      "type": "SELL",
+      "amount": "0.00000000000000000051",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "amount 1.5e-18 rounds to 2e-18",
+      "coin": "BTC",
+      "type": "REWARD",
+      "amount": "0.0000000000000000015",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "amount exactly 1e-18",
+      "coin": "BTC",
+      "type": "DEPOSIT",
+      "amount": "0.000000000000000001",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "zero amount",
+      "coin": "BTC",
+      "type": "WITHDRAWAL",
+      "amount": "0",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "AMOUNT_TOO_SMALL"
+    },
+    {
+      "name": "blank coin wins over tiny amount",
+      "coin": " ",
+      "type": "BUY",
+      "amount": "0.0000000000000000001",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "MISSING_FIELD"
+    },
+    {
+      "name": "valid swap",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "USDT",
+      "toAmount": "2500",
+      "expected": null
+    },
+    {
+      "name": "swap to same coin after trim/upper",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": " eth ",
+      "toAmount": "2",
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap without toCoin",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": null,
+      "toAmount": "2",
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap with blank toCoin",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "  ",
+      "toAmount": "2",
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap without toAmount",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "USDT",
+      "toAmount": null,
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap toAmount rounds to 0",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "USDT",
+      "toAmount": "0.0000000000000000004",
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap toCoin 15 characters",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "ABCDEFGHIJKLMNO",
+      "toAmount": "2",
+      "expected": null
+    },
+    {
+      "name": "swap toCoin 16 characters",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "ABCDEFGHIJKLMNOP",
+      "toAmount": "2",
+      "expected": "INVALID_SWAP"
+    },
+    {
+      "name": "swap tiny amount reports amount first",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "0.0000000000000000001",
+      "toCoin": "ETH",
+      "toAmount": null,
+      "expected": "AMOUNT_TOO_SMALL"
+    },
+    {
+      "name": "sell with toCoin equal to coin is fine",
+      "coin": "ETH",
+      "type": "SELL",
+      "amount": "1",
+      "toCoin": "ETH",
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "amount 1e30 would be unreadable after saving",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "1000000000000000000000000000000",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "BAD_NUMBER"
+    },
+    {
+      "name": "amount just below 1e30",
+      "coin": "SHIB",
+      "type": "BUY",
+      "amount": "999999999999999999999999999999",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "coin fee 1e30",
+      "coin": "BTC",
+      "type": "SELL",
+      "amount": "1",
+      "fee": "1000000000000000000000000000000",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "BAD_NUMBER"
+    },
+    {
+      "name": "price 4e-41 would become 0 (free buy)",
+      "coin": "BABYDOGE",
+      "type": "BUY",
+      "amount": "1000",
+      "priceUsdt": "0.00000000000000000000000000000000000000004",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "BAD_NUMBER"
+    },
+    {
+      "name": "price 4e-19 is kept",
+      "coin": "BABYDOGE",
+      "type": "BUY",
+      "amount": "1000",
+      "priceUsdt": "0.0000000000000000004",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "price 0 stays allowed",
+      "coin": "BTC",
+      "type": "SELL",
+      "amount": "1",
+      "priceUsdt": "0",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": null
+    },
+    {
+      "name": "price 1e30",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "1",
+      "priceUsdt": "1000000000000000000000000000000",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "BAD_NUMBER"
+    },
+    {
+      "name": "tiny amount wins over a huge fee",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "0.0000000000000000001",
+      "fee": "1000000000000000000000000000000",
+      "toCoin": null,
+      "toAmount": null,
+      "expected": "AMOUNT_TOO_SMALL"
+    },
+    {
+      "name": "swap receiving 1e30",
+      "coin": "ETH",
+      "type": "SWAP",
+      "amount": "1",
+      "toCoin": "PEPE",
+      "toAmount": "1000000000000000000000000000000",
+      "expected": "BAD_NUMBER"
+    },
+    {
+      "name": "toAmount 1e30 on a buy is ignored (not saved)",
+      "coin": "BTC",
+      "type": "BUY",
+      "amount": "1",
+      "toCoin": null,
+      "toAmount": "1000000000000000000000000000000",
+      "expected": null
+    }
+  ],
+  "_scientificComment": "numbers: auch wissenschaftliche Schreibweise (Excel) in allen Formaten (CsvImportParser.parseNumber; Coinbase behält ein E zwischen Ziffern, Binance-Handelsverlauf zählt den Exponenten zur Zahl vor der Einheit): Mantisse mit höchstens einem Dezimalzeichen «.» oder «,» (nie Tausender, höchstens 60 Zeichen), E/e, Exponent mit 1–3 Ziffern (ein «+» fällt wie überall weg); Wert unter 10^30, sonst null. Die Nachkommastellen prüft wie bei einer gewöhnlichen Zahl erst das Speichern (gerundet, unsavable); höchstens 128 (kleinster Exponent von Decimal, iOS). divide: abgeleiteter Preis a / b (Android CsvImport.derive, iOS PortfolioDecimal.divide) exakt, einmal auf 34 gültige Stellen gerundet (halbe auf gerade) — auch dort, wo 38 Stellen und dann 34 abwichen.",
+  "_priceTextComment": "Gespeicherter Preis (PortfolioDecimal.priceText; Kaufpreis und Preis der Gebühr im dritten Coin, Datenbank/Datei, Sicherung, Zustand für «Rückgängig»): 34 gültige Stellen, mindestens 18 und höchstens 40 Nachkommastellen (Lesegrenze), halbe auf gerade; ohne Exponent und Nullen am Ende. Mengen bleiben bei 18 Nachkommastellen (PortfolioDecimal.text).",
+  "priceText": [
+    {
+      "value": "2.5",
+      "expected": "2.5"
+    },
+    {
+      "value": "65000.12",
+      "expected": "65000.12"
+    },
+    {
+      "value": "0.000000001371733333333333333333333333",
+      "expected": "0.000000001371733333333333333333333333"
+    },
+    {
+      "value": "0.000000000000001234567",
+      "expected": "0.000000000000001234567"
+    },
+    {
+      "value": "0.0000000000000000004",
+      "expected": "0.0000000000000000004"
+    },
+    {
+      "value": "0.00000000000000000000000000000000000000004",
+      "expected": "0"
+    },
+    {
+      "value": "0.00000000000000000000000000000000000000006",
+      "expected": "0.0000000000000000000000000000000000000001"
+    },
+    {
+      "value": "0.3333333333333333333333333333333333333333",
+      "expected": "0.3333333333333333333333333333333333"
+    },
+    {
+      "value": "0.12345678901234567890123456789012345",
+      "expected": "0.1234567890123456789012345678901234"
+    },
+    {
+      "value": "0.12345678901234567890123456789012335",
+      "expected": "0.1234567890123456789012345678901234"
+    },
+    {
+      "value": "123456789012345678.1234567890123456789",
+      "expected": "123456789012345678.123456789012345679"
+    },
+    {
+      "value": "1.000000000000000000000000000000000049",
+      "expected": "1"
+    }
+  ],
+  "_importKeysComment": "Herkunftsschlüssel (CsvImport.withOccurrence): erst «#n» für wiederholte Schlüssel, dann jeder über 200 UTF-8-Bytes ersetzt durch «<Format>|h:<SHA-256 hex des ganzen Schlüssels samt #n>» (CsvImport.stableKey). cleanImportKeys: Speichern/Sicherung (PortfolioJson.cleanImportKey / PortfolioTx.cleanImportKey) trimmt und nimmt höchstens 200 UTF-8-Bytes an (auf beiden Plattformen in Bytes gezählt), sonst null.",
+  "importKeys": [
+    {
+      "name": "short keys stay",
+      "keys": [
+        "GENERIC|tx-1|REWARD|ETH|1706778000000|0.0012",
+        "RELAI|op-7"
+      ],
+      "expected": [
+        "GENERIC|tx-1|REWARD|ETH|1706778000000|0.0012",
+        "RELAI|op-7"
+      ]
+    },
+    {
+      "name": "exactly 200 UTF-8 bytes stays",
+      "keys": [
+        "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "expected": [
+        "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ]
+    },
+    {
+      "name": "201 bytes become a hash",
+      "keys": [
+        "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "expected": [
+        "GENERIC|h:6607ab019372c9ca72b2c54ff9ac61531b0962f51a46ef3ec58c9931b4b50aaa"
+      ]
+    },
+    {
+      "name": "ID cell over 190 characters (own CSV)",
+      "keys": [
+        "GENERIC|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ],
+      "expected": [
+        "GENERIC|h:c5d687fd2d96fe865effc69c41c974d5153b24a65beda5324c2a3bce56f2bd5d"
+      ]
+    },
+    {
+      "name": "108 characters but 208 UTF-8 bytes",
+      "keys": [
+        "GENERIC|ääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää"
+      ],
+      "expected": [
+        "GENERIC|h:8ac5710f188848153357709cfd589371fb3b243ea822b4822132105242e781da"
+      ]
+    },
+    {
+      "name": "emoji: 56 characters, 203 UTF-8 bytes",
+      "keys": [
+        "KRAKEN|😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+      ],
+      "expected": [
+        "KRAKEN|h:018308ddc382ce8343c1bc77e0de8f6375b1da704e679ff085c6472d83f46779"
+      ]
+    },
+    {
+      "name": "same long key twice: occurrence before the hash",
+      "keys": [
+        "GENERIC|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "GENERIC|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ],
+      "expected": [
+        "GENERIC|h:c5d687fd2d96fe865effc69c41c974d5153b24a65beda5324c2a3bce56f2bd5d",
+        "GENERIC|h:90a38d6f08f74f67614a80ffef1b96fffebe977c7b410583ed207f53c718c36e"
+      ]
+    },
+    {
+      "name": "199 bytes stays, its «#2» is hashed",
+      "keys": [
+        "GENERIC|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "GENERIC|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      ],
+      "expected": [
+        "GENERIC|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "GENERIC|h:fc411136dd7fa8dab9cf63ff314e5b448c388fa3c68c50b13efc588ef34c080a"
+      ]
+    }
+  ],
+  "cleanImportKeys": [
+    {
+      "key": "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "key": "GENERIC|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected": null
+    },
+    {
+      "key": "GENERIC|ääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää",
+      "expected": "GENERIC|ääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää"
+    },
+    {
+      "key": "GENERIC|äääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää",
+      "expected": null
+    },
+    {
+      "key": " a ",
+      "expected": "a"
+    },
+    {
+      "key": "  ",
+      "expected": null
+    }
+  ],
+  "_rateDaysComment": "Tage der geladenen Kurse (CsvImportRateDays.of: Tageskurse je Währung wie fxNeeds, unter «USDT» die USDT/USD-Schlüsse vom frühesten bis spätesten Tag, alles in fxZone = Gerätezone). rateDays: Datei mit Zeitzone «loaded» gelesen (Kurse geladen), dann mit «reread» neu gelesen; cover = CsvImportRateDays.cover(loadedDays, rereadDays) — false heisst neu laden (sonst gälte still der Kurs des Vortags). Tage als ISO-Datum [erster, letzter]. rateCover: reine Fälle von cover.",
+  "rateDays": [
+    {
+      "name": "Zurich device: 23:30 read in device zone, then as UTC moves the row to the next day → reload",
+      "file": "generic_utc_fiat",
+      "deviceZone": "Europe/Zurich",
+      "loaded": "Europe/Zurich",
+      "reread": "UTC",
+      "loadedDays": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-01"
+        ],
+        "USDT": [
+          "2024-05-01",
+          "2024-05-01"
+        ]
+      },
+      "rereadDays": {
+        "EUR": [
+          "2024-05-02",
+          "2024-05-02"
+        ],
+        "USDT": [
+          "2024-05-02",
+          "2024-05-02"
+        ]
+      },
+      "cover": false
+    },
+    {
+      "name": "UTC first, then Zurich: earlier day also reloads",
+      "file": "generic_utc_fiat",
+      "deviceZone": "Europe/Zurich",
+      "loaded": "UTC",
+      "reread": "Europe/Zurich",
+      "loadedDays": {
+        "EUR": [
+          "2024-05-02",
+          "2024-05-02"
+        ],
+        "USDT": [
+          "2024-05-02",
+          "2024-05-02"
+        ]
+      },
+      "rereadDays": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-01"
+        ],
+        "USDT": [
+          "2024-05-01",
+          "2024-05-01"
+        ]
+      },
+      "cover": false
+    },
+    {
+      "name": "another zone with the same day keeps the loaded rates",
+      "file": "generic_utc_fiat",
+      "deviceZone": "Europe/Zurich",
+      "loaded": "Europe/Zurich",
+      "reread": "Europe/Berlin",
+      "loadedDays": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-01"
+        ],
+        "USDT": [
+          "2024-05-01",
+          "2024-05-01"
+        ]
+      },
+      "rereadDays": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-01"
+        ],
+        "USDT": [
+          "2024-05-01",
+          "2024-05-01"
+        ]
+      },
+      "cover": true
+    }
+  ],
+  "rateCover": [
+    {
+      "name": "inside",
+      "loaded": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-09"
+        ]
+      },
+      "needed": {
+        "EUR": [
+          "2024-05-02",
+          "2024-05-09"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "name": "one day later",
+      "loaded": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-09"
+        ]
+      },
+      "needed": {
+        "EUR": [
+          "2024-05-02",
+          "2024-05-10"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "new currency",
+      "loaded": {
+        "EUR": [
+          "2024-05-01",
+          "2024-05-09"
+        ]
+      },
+      "needed": {
+        "EUR": [
+          "2024-05-02",
+          "2024-05-03"
+        ],
+        "CHF": [
+          "2024-05-02",
+          "2024-05-02"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "nothing needed",
+      "loaded": {},
+      "needed": {},
+      "expected": true
+    }
+  ],
+  "divide": [
+    {
+      "a": "376761.99",
+      "b": "41.47463084",
+      "expected": "9084.155358813556591019919009362303"
+    },
+    {
+      "a": "495724.93",
+      "b": "15.52985605",
+      "expected": "31920.76786828941662984699719737583"
+    },
+    {
+      "a": "41520.09",
+      "b": "4.70113174",
+      "expected": "8831.935009760011532882505436871675"
+    },
+    {
+      "a": "1234.56",
+      "b": "1000000000000",
+      "expected": "0.00000000123456"
+    },
+    {
+      "a": "1",
+      "b": "3",
+      "expected": "0.3333333333333333333333333333333333"
+    },
+    {
+      "a": "2",
+      "b": "3",
+      "expected": "0.6666666666666666666666666666666667"
+    },
+    {
+      "a": "-1",
+      "b": "3",
+      "expected": "-0.3333333333333333333333333333333333"
+    },
+    {
+      "a": "-5",
+      "b": "2",
+      "expected": "-2.5"
+    },
+    {
+      "a": "12345678901234567890123456789012345",
+      "b": "10",
+      "expected": "1234567890123456789012345678901234"
+    },
+    {
+      "a": "12345678901234567890123456789012355",
+      "b": "10",
+      "expected": "1234567890123456789012345678901236"
+    },
+    {
+      "a": "1851855",
+      "b": "123457000000",
+      "expected": "0.000015"
+    }
+  ],
+  "_genericIdDedupeComment": "Freie Vorlage mit ID-Spalte (CsvImport.key): Schlüssel aus ID, Art, Coin, Zeit und Menge — dieselbe TxID auf zwei Börsen oder laufende Nummern ab 1 sind keine Doppel. second wird gegen die Schlüssel von first abgeglichen (duplicateLines); keys = Herkunftsschlüssel der Vorschau mit «Trotzdem importieren» (CsvImport.keptAnyway: «+2»).",
+  "genericIdDedupe": [
+    {
+      "name": "same blockchain txid on two exchanges",
+      "first": "Timestamp,Type,Coin,Amount,TxID\n2024-03-01T10:00:00Z,Withdrawal,BTC,0.5,abc123\n",
+      "second": "Timestamp,Type,Coin,Amount,TxID\n2024-03-01T10:20:00Z,Deposit,BTC,0.4995,abc123\n",
+      "duplicateLines": [],
+      "keys": [
+        "GENERIC|abc123|DEPOSIT|BTC|1709288400000|0.4995"
+      ]
+    },
+    {
+      "name": "running numbers start at 1 in each table",
+      "first": "Timestamp,Type,Coin,Amount,TxID\n2024-01-05T09:00:00Z,Buy,ETH,1,1\n2024-01-06T09:00:00Z,Buy,ETH,2,2\n",
+      "second": "Timestamp,Type,Coin,Amount,TxID\n2025-01-05T09:00:00Z,Buy,SOL,10,1\n2025-01-06T09:00:00Z,Buy,ETH,2,2\n",
+      "duplicateLines": [],
+      "keys": [
+        "GENERIC|1|BUY|SOL|1736067600000|10",
+        "GENERIC|2|BUY|ETH|1736154000000|2"
+      ]
+    },
+    {
+      "name": "the same row again stays a duplicate; import anyway gives a free key",
+      "first": "Timestamp,Type,Coin,Amount,TxID\n2024-03-01T10:00:00Z,Withdrawal,BTC,0.5,abc123\n",
+      "second": "Timestamp,Type,Coin,Amount,TxID\n2024-03-01T10:00:00Z,Withdrawal,BTC,0.5,abc123\n",
+      "duplicateLines": [
+        2
+      ],
+      "keys": [
+        "GENERIC|abc123|WITHDRAWAL|BTC|1709287200000|0.5+2"
+      ]
+    }
+  ]
+}

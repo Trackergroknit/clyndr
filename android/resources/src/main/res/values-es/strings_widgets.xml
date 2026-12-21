@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Widgets: allgemein (Einrichten, Beschreibung, Hintergrund) -->
+    <string name="widget_background">Fondo</string>
+    <string name="widget_configure_hint">Elige el fondo y la opacidad. El color sigue a la app. El widget muestra tu lista o el grupo elegido abajo; toca una fila para abrir la app.</string>
+    <string name="widget_configure_title">Configurar widget</string>
+    <string name="widget_description">Muestra el precio de un par de tu lista de seguimiento.</string>
+    <string name="widget_empty">Aún no hay pares en la lista de seguimiento.</string>
+    <string name="widget_group_hint">Mostrar solo los pares de este grupo.</string>
+    <string name="widget_kind_single">Una moneda</string>
+    <string name="widget_loading_prices">Cargando precios</string>
+    <string name="widget_opacity">Opacidad del fondo: %1$s</string>
+    <string name="widget_pulse_description">Lo que destaca ahora en el mercado: titular, resumen breve y Bitcoin, Ethereum y Solana.</string>
+
+    <!-- Widgets: veraltete Kurse (Regel wie in der Merkliste) -->
+    <!-- Allein, wenn für «outdated · 06:42» der Platz fehlt (Kopfzeile Listen-Widget) -->
+    <string name="widget_outdated">desactualizado</string>
+    <!-- Statt der Uhrzeit: «outdated · 06:42» (heute) bzw. «outdated · 5 Oct, 06:42» -->
+    <string name="widget_outdated_time">desactualizado · %1$s</string>
+
+    <!-- Widgets: Chart und Zeitraum -->
+    <string name="widget_chart_candles">Velas</string>
+    <string name="widget_chart_line">Línea</string>
+    <string name="widget_chart_range">Rango del gráfico</string>
+    <string name="widget_chart_type">Tipo de gráfico</string>
+    <!-- «1 Jahr» im Chart des Aktionsblatts (365 Tageskerzen; Chip neben 24h · 7T · 30T) -->
+    <string name="widget_range_1y">1 año</string>
+    <string name="widget_range_24h">24h</string>
+    <string name="widget_range_30d">30 días</string>
+    <string name="widget_range_7d">7 días</string>
+    <string name="widget_range_short_1y">1A</string>
+    <string name="widget_range_short_24h">24h</string>
+    <string name="widget_range_short_30d">30D</string>
+    <string name="widget_range_short_7d">7D</string>
+
+    <!-- Portfolio-Widget -->
+    <!-- Fusszeile, %1$s Uhrzeit ohne Sekunden («Stand 15:19») -->
+    <string name="widget_portfolio_as_of">A las %1$s</string>
+    <!-- Statt des Wertverlaufs, solange es zu wenige Stundenwerte gibt -->
+    <string name="widget_portfolio_chart_pending">Historial próximamente</string>
+    <string name="widget_portfolio_description">Valor total de tu cartera y variación de hoy</string>
+    <string name="widget_portfolio_entries">Movimientos bajo las monedas</string>
+    <string name="widget_portfolio_entries_both">Ambos</string>
+    <string name="widget_portfolio_entries_buys">Compras</string>
+    <string name="widget_portfolio_entries_hint">Solo si hay espacio bajo las monedas. Las compras incluyen depósitos y las ventas retiros; con «Ambos», las líneas suman el saldo.</string>
+    <string name="widget_portfolio_entries_off">Desactivado</string>
+    <string name="widget_portfolio_entries_sells">Ventas</string>
+    <string name="widget_portfolio_display">Mostrar</string>
+    <string name="widget_portfolio_display_conversion">Solo conversión</string>
+    <string name="widget_portfolio_display_conversion_usdt">Conversión + USDT</string>
+    <string name="widget_portfolio_display_hint">La línea USDT no se muestra si la moneda de conversión es una stablecoin en USD (p. ej., USDC).</string>
+    <string name="widget_portfolio_display_usdt">Solo USDT</string>
+    <string name="widget_portfolio_empty">Añade compras en la pestaña Cartera</string>
+    <string name="widget_portfolio_list_hint">Abre la app para mostrar aquí tus posiciones.</string>
+    <string name="widget_portfolio_locked_hint">Bloqueada – desbloquéala en la app</string>
+    <!-- Offene Coins ohne Kurs zählen im Gesamtwert als 0 -->
+    <plurals name="widget_portfolio_missing_coins">
+        <item quantity="one">sin %1$d moneda</item>
+        <item quantity="many">sin %1$d monedas</item>
+        <item quantity="other">sin %1$d monedas</item>
+    </plurals>
+    <plurals name="widget_portfolio_more">
+        <item quantity="one">+ %1$d más</item>
+        <item quantity="many">+ %1$d más</item>
+        <item quantity="other">+ %1$d más</item>
+    </plurals>
+    <string name="widget_portfolio_name">Cartera</string>
+    <string name="widget_portfolio_off_hint">Actívala en %1$s.</string>
+    <string name="widget_portfolio_off_short">Cartera desactivada</string>
+    <string name="widget_portfolio_off_title">Cartera desactivada</string>
+    <string name="widget_portfolio_partly_stale">precio en parte antiguo</string>
+    <string name="widget_portfolio_period">Período</string>
+    <string name="widget_portfolio_period_without">%1$s sin %2$s</string>
+    <string name="widget_portfolio_range_48h">48h</string>
+    <!-- Gewählter Zeitraum ohne geladene Tageskurse (Widget zeigt 24 h); %1$s Kurzform des Zeitraums (widget_range_short_7d/30d/1y) -->
+    <string name="widget_portfolio_range_fallback">%1$s aún se está cargando</string>
+    <string name="widget_portfolio_range_short_48h">48h</string>
+    <string name="widget_portfolio_today_without">Hoy sin %1$s</string>
+    <string name="widget_portfolio_view">Vista</string>
+    <string name="widget_portfolio_view_chart">Gráfico</string>
+    <string name="widget_portfolio_view_list">Lista</string>
+    <string name="widget_portfolio_view_overview">Resumen</string>
+
+    <!-- Einzel-Widget -->
+    <string name="single_widget_choose">Elegir par</string>
+    <string name="single_widget_description">Muestra una moneda en grande con precio, cambio y gráfico de 24 horas.</string>
+    <string name="single_widget_label">Crypto Checker – una moneda</string>
+    <string name="single_widget_title">Configurar widget individual</string>
+
+    <!-- Widgets aus der App hinzufügen -->
+    <string name="widgets_add">Añadir</string>
+    <!-- Screenreader: Knopf «Add» mit dem Namen des Widgets -->
+    <string name="widgets_add_named">Añadir widget %1$s</string>
+    <string name="widgets_manual_text">Tu pantalla de inicio no puede añadir widgets desde la app. Mantén pulsado un espacio vacío de la pantalla de inicio, elige «Widgets» y busca «Crypto Checker».</string>
+    <!-- Startbildschirm (Launcher) kann keine Widgets aus der App annehmen -->
+    <string name="widgets_manual_title">Añade el widget tú mismo</string>
+    <string name="widgets_sheet_title">Añadir un widget</string>
+
+    <!-- Nur iOS: Widget selbst hinzufügen (drei Schritte) -->
+    <string name="widgets_ios_intro" tools:ignore="UnusedResources">iOS no permite que las apps añadan widgets por sí mismas. Solo lleva un momento:</string>
+    <string name="widgets_ios_kinds" tools:ignore="UnusedResources">Widgets disponibles</string>
+    <string name="widgets_ios_step1" tools:ignore="UnusedResources">Mantén pulsado un espacio vacío de la pantalla de inicio hasta que las apps se muevan.</string>
+    <string name="widgets_ios_step2" tools:ignore="UnusedResources">Toca «Editar» › «Añadir widget» arriba (o «+» en versiones anteriores de iOS).</string>
+    <string name="widgets_ios_step3" tools:ignore="UnusedResources">Busca «Crypto Checker», elige un widget y toca «Añadir widget».</string>
+
+    <!-- Merkliste-Widget: Screenreader-Text des Countdowns während der 15-s-Sperre (WidgetRefreshState) -->
+    <string name="widget_refresh_blocked_a11y">Actualizar – disponible de nuevo en %1$d s</string>
+    <string name="settings_watch">Reloj</string>
+    <string name="settings_watch_hint">Monedas para la app del reloj en Wear OS (hasta %1$d). Los favoritos ★ conservan su par exacto, incluidos futuros y otras monedas de cotización; la lista propia tiene precio frente a USDT.</string>
+    <string name="settings_watch_mode_phone">Como el teléfono (favoritos ★)</string>
+    <string name="settings_watch_mode_own">Lista propia</string>
+    <string name="settings_watch_own_title">Lista propia: %1$d de %2$d</string>
+    <string name="settings_watch_none">Aún no hay favoritos</string>
+    <string name="settings_watch_prices">Precios en el reloj</string>
+    <string name="settings_watch_prices_phone">Precios del teléfono; si no, los obtiene el reloj</string>
+    <string name="settings_watch_prices_self">El reloj los obtiene siempre</string>
+    <string name="settings_watch_portfolio">Valor de la cartera en el reloj</string>
+    <string name="settings_watch_portfolio_hint">El valor es visible en la muñeca.</string>
+
+    <!-- Nur iOS: Untertitel von «Umrechnung + USDT» in der Einrichtung des Portfolio-Widgets – die Ansicht «Liste» hat keine USDT-Zeile und zeigt dort «Umrechnung» (App Intents können die Möglichkeit nicht je Ansicht ausblenden; Android bietet sie bei «Liste» nicht an) -->
+    <string name="widget_portfolio_display_not_list" tools:ignore="UnusedResources">Sin línea USDT en «Lista»</string>
+    <!-- Nur iOS: Untertitel von 24 h und 7 Tage beim Zeitraum des Portfolio-Widgets – die Ansicht «Übersicht» zeigt «Heute» und «7 T» schon fest und nimmt dafür 30 Tage (Android bietet dort nur 30 T und 1 J an) -->
+    <string name="widget_portfolio_range_overview" tools:ignore="UnusedResources">En «Resumen», como 30 días</string>
+    <string name="pulse_widget_view_impulse">Impulso</string>
+    <string name="pulse_widget_view_movers">Ganadores y perdedores</string>
+    <string name="pulse_widget_lead_up">Mayor subida: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_down">Mayor caída: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_mixed">Arriba %1$s (%2$s), abajo %3$s (%4$s).</string>
+    <string name="pulse_widget_halving_left">quedan unos %1$s</string>
+    <string name="pulse_widget_halving_note">Estimado según el calendario</string>
+</resources>

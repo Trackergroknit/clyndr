@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">Skapa en säkerhetskopia innan du byter enhet – krypterade data kan bara öppnas på den här enheten.</string>
+    <string name="backup_encryption_pending">Krypteringen är inte aktiv än – appen försöker igen vid nästa start.</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">Säkerhetskopiera</string>
+    <string name="backup_exported">Säkerhetskopia sparad.</string>
+    <string name="backup_failed">Det gick inte. Är det en säkerhetskopia från Crypto Checker?</string>
+    <string name="backup_hint">Sparar lista med anteckningar och grupper, larm, favoriter, portfölj och inställningar i en fil du själv sparar – t.ex. för en ny telefon.</string>
+    <string name="backup_import">Återställ</string>
+    <string name="auto_backup_title">Säkerhetskopiera automatiskt</string>
+    <string name="auto_backup_hint">Ungefär en gång i veckan, krypterat, i en mapp du väljer (t.ex. i molnet). De 4 nyaste filerna sparas. Lösenordet stannar på den här enheten så att säkerhetskopieringen sker av sig själv – filerna är därför, även i molnet, bara så säkra som skärmlåset på den här enheten.</string>
+    <string name="auto_backup_now">Säkerhetskopiera nu</string>
+    <string name="auto_backup_change_folder">Byt mapp</string>
+    <string name="auto_backup_last">Senaste säkerhetskopia: %1$s</string>
+    <string name="auto_backup_never">Inte säkerhetskopierat än</string>
+    <string name="auto_backup_failed">Den senaste automatiska säkerhetskopian misslyckades – kontrollera mappen eller säkerhetskopiera nu.</string>
+    <string name="auto_backup_password_hint">Lösenordet sparas bara på den här enheten så att säkerhetskopian kan köras av sig själv. Du behöver det för att återställa.</string>
+    <string name="backup_title">Säkerhetskopiering</string>
+    <string name="backup_too_large">Filen är för stor eller inte en giltig säkerhetskopia (högst 64 MB).</string>
+    <string name="backup_export_too_large">Säkerhetskopian skulle bli större än 64 MB och kunde inte återställas, så den sparades inte.</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">Lösenord</string>
+    <string name="backup_password_continue">Fortsätt</string>
+    <string name="backup_password_hide">Dölj lösenord</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">Minst %1$d tecken</string>
+    <string name="backup_password_mismatch">Lösenorden stämmer inte överens</string>
+    <string name="backup_password_prompt">Ange lösenordet för den här säkerhetskopian.</string>
+    <string name="backup_password_repeat">Upprepa lösenord</string>
+    <string name="backup_password_show">Visa lösenord</string>
+    <string name="backup_password_title">Lösenordsskyddad säkerhetskopia</string>
+    <string name="backup_password_too_weak">För lätt att gissa – inte bara siffror, inte ett upprepat tecken, ingen vanlig följd som ”12345678” eller ”lösenord”.</string>
+    <string name="backup_password_warning">Utan lösenordet kan säkerhetskopian inte återställas.</string>
+    <string name="backup_password_wrong">Fel lösenord, eller så är filen skadad. Försök igen.</string>
+    <string name="backup_protect">Skydda med lösenord</string>
+    <string name="backup_protect_hint">Krypterar filen (AES-256). Rekommenderas om den innehåller portföljdata.</string>
+    <string name="backup_protect_required">Alltid på: filen innehåller portföljdata.</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">Spara utan lösenord</string>
+    <string name="backup_plain_confirm_text">Filen är inte krypterad. Den som får den kan läsa:</string>
+    <string name="backup_plain_confirm_title">Spara utan lösenord?</string>
+    <string name="backup_plain_contents_base">Bevakningslista med anteckningar och grupper, larm, favoriter och inställningar</string>
+    <string name="backup_restore_app_lock_kept">Portföljlåset förblir på – en okrypterad säkerhetskopia kan inte stänga av det.</string>
+    <string name="backup_restore_confirm">Återställning ersätter din lista (med anteckningar och grupper), larm, favoriter, portfölj och inställningar med säkerhetskopian.</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="one">%d post i säkerhetskopian (portfölj eller larm) är ogiltig och återställs inte.</item>
+        <item quantity="other">%d poster i säkerhetskopian (portfölj eller larm) är ogiltiga och återställs inte.</item>
+    </plurals>
+    <string name="backup_restore_newer_version">Den här säkerhetskopian är från en nyare appversion – uppdatera appen först. Inget återställdes.</string>
+    <string name="backup_restore_unencrypted_warning">Den här säkerhetskopian är inte krypterad – kontrollera att den kommer från dig. Inställningar tas över – utom ändringar som sänker skyddet (Portföljlås, Egen server för adresser, Dölj belopp, Portfölj i systemsäkerhetskopia).</string>
+    <string name="backup_restore_unencrypted_replaces">Utan lösenord går det inte att kontrollera om någon har ändrat filen – den ersätter också dina affärer, portföljlarm och bevakade adresser.</string>
+    <string name="backup_restored">Återställt: %1$s, %2$s.</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="one">%1$d larm</item>
+        <item quantity="other">%1$d larm</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="one">%1$d par</item>
+        <item quantity="other">%1$d par</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">Över gränserna (%3$s par, %4$s larm per par), återställs inte: %1$s, %2$s.</string>
+    <string name="backup_restored_over_limits">Över gränserna (%3$s par, %4$s larm per par), inte återställt: %1$s, %2$s.</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">Den här enheten saknar nyckeln till appens krypterade data, så appen startade tom. Inget har raderats. Få tillbaka din lista och portfölj genom att återställa en säkerhetskopia under ”%1$s” i inställningarna.</string>
+    <string name="storage_recovery_title">Sparade data kunde inte låsas upp</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">Inte tillräckligt med ledigt minne för att skydda eller öppna säkerhetskopian med lösenord. Stäng andra appar och försök igen.</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">Återställ säkerhetskopia</string>
+    <string name="storage_recovery_acknowledge">Uppfattat</string>
+    <string name="storage_recovery_restored_title">Sparade data är upplåsta igen</string>
+    <string name="storage_recovery_restored_message">En tidigare nyckel på den här enheten öppnade de undanlagda uppgifterna igen, så de är tillbaka. Det som sparats under tiden ligger kvar oförändrat bredvid.</string>
+    <string name="settings_reset_notice_title">Inställningar återställda</string>
+    <string name="settings_reset_notice">Inställningarna kunde inte läsas och har återställts till standardvärdena. Kontrollera portföljlåset, larmintervallet och valutan.</string>
+    <string name="backup_restore_interrupted_title">Återställningen avbröts</string>
+    <string name="backup_restore_interrupted_rolled_back">Appen stängdes medan en säkerhetskopia återställdes. Dina tidigare uppgifter har lagts tillbaka; inget från säkerhetskopian behölls.</string>
+    <string name="backup_restore_interrupted_incomplete">Appen stängdes medan en säkerhetskopia återställdes, och de tidigare uppgifterna kunde inte läggas tillbaka helt. Kontrollera bevakningslistan och portföljen, eller återställ säkerhetskopian igen under ”%1$s” i Inställningar.</string>
+    <string name="backup_not_verified">Säkerhetskopiefilen kunde inte bekräftas efter sparandet – den läses tillbaka annorlunda. Spara säkerhetskopian i en ny fil.</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">Portföljen återställdes inte från systemsäkerhetskopian</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">Portföljkopian från Androids systemsäkerhetskopia kunde inte läsas, inte ens vid andra försöket, och har raderats. Har du en säkerhetskopiefil återställer du den under ”%1$s” i Inställningar.</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">Sparade data kan inte läsas just nu, så portföljen visas inte och kan inte ändras. Starta om appen.</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">Sparade data kan inte läsas just nu, så bevakningslistan visas inte och kan inte ändras. Starta om appen.</string>
+    <string name="watchlist_storage_locked">Bevakningslistan kan inte ändras: Sparade data kan inte läsas just nu. Starta om appen.</string>
+    <string name="alarm_save_storage_locked">Larm kan inte sparas: Sparade data kan inte läsas just nu. Starta om appen.</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">Säkerhetskopiering och återställning går inte just nu: Sparade data kan inte läsas. Starta om appen och försök igen.</string>
+    <string name="backup_restore_storage_in_memory">Återställning går inte just nu: appen sparar inga data för tillfället (krypteringen är inte aktiv ännu), så återställda data skulle försvinna vid omstart. Starta om appen och försök igen.</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">Återställning går inte just nu: säkerhetskopian av dina nuvarande data kunde inte sparas (nyckeln är inte tillgänglig för tillfället). Inget har ändrats. Försök igen senare eller starta om appen.</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">Krypteringen är inte aktiv än – portföljen sparas inte, och ändringar försvinner när appen stängs. Appen försöker igen vid nästa start.</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">Sparade data kan inte läsas just nu, så ändringar går inte att göra. Starta om appen.</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">Enheten tillhandahåller ingen nyckel just nu – bevakningslistan sparas inte, och ändringar försvinner när appen stängs. Larm i bakgrunden är pausade. Appen försöker igen vid nästa start.</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">”Egen server för adresser” överfördes inte – en okrypterad säkerhetskopia kan inte ändra den.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">”Egen server för adresser” togs bort som i säkerhetskopian – Bitcoin-adresser frågas åter hos offentliga noder.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">”Egen server för adresser” ersattes med den från säkerhetskopian: %1$s – Bitcoin-adresser efterfrågas nu där.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">”Egen server för adresser” ställdes in av säkerhetskopian: %1$s – Bitcoin-adresser efterfrågas nu där.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">”Portfölj i systemsäkerhetskopia” slogs på av säkerhetskopian.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">”Dölj belopp” stängdes av av säkerhetskopian.</string>
+    <string name="backup_restore_storage_unavailable">Återställning går inte just nu: appens lagring är inte tillgänglig. Starta om appen och försök igen. Dina nuvarande data är oförändrade.</string>
+    <string name="backup_restore_app_lock_off">Portföljlåset stängdes av av säkerhetskopian.</string>
+    <string name="backup_save_failed">Säkerhetskopian kunde inte sparas.</string>
+</resources>

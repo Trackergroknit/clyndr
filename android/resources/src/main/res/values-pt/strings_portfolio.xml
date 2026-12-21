@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: Tab, leere Ansicht, Einschalten, Sperre -->
+    <string name="app_lock_unavailable">Não há bloqueio de ecrã configurado neste dispositivo. Configura primeiro um nas definições do sistema.</string>
+    <string name="app_lock_unlock">Desbloquear</string>
+    <!-- ⋯ › «Portfolio leeren» (rot, mit Rückfrage) und Banner nach dem Wischen auf einer Transaktion -->
+    <string name="portfolio_clear">Esvaziar portfólio</string>
+    <plurals name="portfolio_clear_confirm_count">
+        <item quantity="one">Eliminar %d transação? Os endereços observados mantêm-se. Podes anular logo a seguir.</item>
+        <item quantity="many">Eliminar todas as %d transações? Os endereços observados mantêm-se. Podes anular logo a seguir.</item>
+        <item quantity="other">Eliminar todas as %d transações? Os endereços observados mantêm-se. Podes anular logo a seguir.</item>
+    </plurals>
+    <string name="portfolio_empty_action">Adicionar a primeira compra</string>
+    <string name="portfolio_empty_address">Só acompanhar um endereço de carteira</string>
+    <string name="portfolio_empty_csv">Compraste numa corretora? Importar o ficheiro</string>
+    <string name="portfolio_empty_example_plain">Exemplo: %1$s BTC comprado a 1 de março. A app mostra quanto vale hoje e se estás a ganhar ou a perder – guardado só neste dispositivo.</string>
+    <string name="portfolio_empty_title">Ainda sem transações</string>
+    <string name="portfolio_enable_ask_text">A tua transação foi guardada. O separador Portfólio mostra as tuas posições e o respetivo valor.</string>
+    <string name="portfolio_enable_ask_title">Ativar o separador Portfólio?</string>
+    <string name="portfolio_enable_later_hint">Transação guardada. Podes ativar o separador Portfólio em Definições › Portfólio.</string>
+    <string name="portfolio_enabled_banner">Portfólio ativado – encontra-lo no separador Portfólio.</string>
+    <string name="portfolio_lock_reason">Desbloquear portfólio</string>
+    <string name="portfolio_locked_text">Desbloqueia para ver as posições e os valores.</string>
+    <string name="portfolio_locked_title">O portfólio está bloqueado</string>
+    <string name="portfolio_setting_hint">Opcional: regista compras e vendas e vê o valor e o ganho/perda num separador próprio.</string>
+    <!-- Status-Pille wie in der Merkliste: Kurse älter als die Frische-Schwelle, Gerät online. Offline: offline_status_since, alles aktuell: watchlist_all_fresh -->
+    <string name="portfolio_status_stale">Desatualizado · às %1$s</string>
+    <plurals name="portfolio_system_restore_invalid">
+        <item quantity="one">%d entrada da cópia do sistema era inválida e não foi reposta.</item>
+        <item quantity="many">%d entradas da cópia do sistema eram inválidas e não foram repostas.</item>
+        <item quantity="other">%d entradas da cópia do sistema eram inválidas e não foram repostas.</item>
+    </plurals>
+    <string name="portfolio_title">Portfólio</string>
+    <string name="portfolio_unassigned_fee">Comissão não atribuída – custo desconhecido: %1$s</string>
+    <string name="portfolio_updated">Preços das %1$s</string>
+
+    <!-- Portfolio: Gesamtwert-Kopf (Heute · 7 T · Gesamt) und Aufteilung -->
+    <string name="portfolio_allocation_other">Outros</string>
+    <string name="portfolio_allocation_title">Distribuição</string>
+    <string name="portfolio_card_details">Detalhes</string>
+    <!-- Screenreader, Kennzahl ohne Wert; %1$s Beschriftung (z. B. «7 Tage») -->
+    <string name="portfolio_card_figure_none_a11y">%1$s: ainda não disponível</string>
+    <string name="portfolio_card_hints_count">Notas (%1$d)</string>
+    <string name="portfolio_card_today">Hoje</string>
+    <!-- Gesamt = Gewinn/Verlust seit Kauf (unrealisiert) -->
+    <string name="portfolio_card_total">Total</string>
+    <string name="portfolio_hide_amounts">Ocultar montantes</string>
+    <string name="portfolio_hide_amounts_hint">Mostra os montantes e valores no portfólio, no widget do portfólio, no relógio e nos alertas do portfólio como ••• – as percentagens continuam visíveis.</string>
+    <string name="portfolio_invested">Custo de aquisição</string>
+    <string name="portfolio_total_no_fx">Sem taxa de câmbio para %1$s – valores em USDT</string>
+    <string name="portfolio_total_value">Valor total</string>
+    <string name="portfolio_value">Valor</string>
+
+    <!-- Portfolio: Bestand, offene Positionen, Durchschnittspreis -->
+    <string name="portfolio_avg_and_now">Média %1$s · agora %2$s</string>
+    <string name="portfolio_avg_only">Média %1$s</string>
+    <string name="portfolio_avg_open_lots">Custo médio das moedas detidas</string>
+    <string name="portfolio_avg_partial">Média de %1$s com preço de compra</string>
+    <string name="portfolio_avg_price">Preço médio de compra</string>
+    <string name="portfolio_avg_price_hint">Preço médio de compra: a média de todas as compras, ponderada pela quantidade. As vendas são avaliadas por essa média.</string>
+    <plurals name="portfolio_closed">
+        <item quantity="one">Posição fechada (%1$d)</item>
+        <item quantity="many">Posições fechadas (%1$d)</item>
+        <item quantity="other">Posições fechadas (%1$d)</item>
+    </plurals>
+    <string name="portfolio_fifo_hint">FIFO: as vendas usam primeiro as moedas mais antigas. Média = custo de aquisição restante ÷ quantidade com preço de compra.</string>
+    <string name="portfolio_holdings">Posse</string>
+    <string name="portfolio_lost_fee_cost">Custo da comissão de rede sem lote pago: %1$s</string>
+    <string name="portfolio_open_lots">Lotes de compra em aberto (%1$d)</string>
+    <string name="portfolio_open_lots_avg">Com preço de compra (Ø)</string>
+    <string name="portfolio_open_lots_no_cost">Sem preço de compra</string>
+    <string name="portfolio_open_lots_without_price">sem preço de compra</string>
+    <string name="portfolio_realized">Ganho/perda realizado</string>
+    <string name="portfolio_unrealized">Ganho/perda não realizado</string>
+    <string name="portfolio_unrealized_without_unpriced">sem %1$s sem preço de compra</string>
+    <string name="portfolio_withdrawn_gain">Levantado: %1$s (variação de valor até ao levantamento)</string>
+
+    <!-- Portfolio: Kurse und Umrechnung -->
+    <string name="portfolio_convert_to">Converter para</string>
+    <string name="portfolio_convert_to_value">Converter para: %1$s</string>
+    <string name="portfolio_current_missing">Sem preço atual para %1$s</string>
+    <string name="portfolio_current_price">Preço atual</string>
+    <string name="portfolio_price_missing">Preço em falta</string>
+    <string name="portfolio_price_missing_hint">Algumas compras não têm preço. Adiciona o preço de compra para ver ganho/perda.</string>
+    <string name="portfolio_price_source">Cotações: Binance · USDT ao preço de mercado</string>
+    <string name="portfolio_price_source_routes">Cotações: %1$s; caso contrário, Binance · USDT ao preço de mercado</string>
+    <string name="portfolio_price_unavailable">Preço indisponível de momento</string>
+    <string name="portfolio_price_unchecked">Preço não verificado</string>
+    <string name="portfolio_price_no_market">Sem mercado</string>
+    <string name="portfolio_price_via_base">≈ preço de %1$s (bridged/wrapped)</string>
+    <string name="portfolio_usdt_as_usd">USDT convertido ao seu preço de mercado em USD</string>
+    <string name="portfolio_usdt_assumed">Falta a cotação em dólares do USDT – contado como 1 dólar americano</string>
+
+    <!-- Portfolio: Transaktionen erfassen und bearbeiten -->
+    <string name="portfolio_add_from_watch">Adicionar ao portfólio</string>
+    <string name="portfolio_add_tx">Registar transação</string>
+    <string name="portfolio_buy">Compra</string>
+    <string name="portfolio_coin">Moeda</string>
+    <string name="portfolio_coin_invalid">Indica um símbolo</string>
+    <string name="portfolio_coin_search">Pesquisar símbolo, ex. BTC</string>
+    <string name="portfolio_discard_confirm">Descartar</string>
+    <string name="portfolio_discard_keep">Continuar a editar</string>
+    <string name="portfolio_discard_title">Descartar as alterações?</string>
+    <string name="portfolio_edit_tx">Editar transação</string>
+    <string name="portfolio_invalid">Introduz um número válido superior a 0.</string>
+    <string name="number_ambiguous">Pouco claro: %1$s ou %2$s? Escreve uma das duas formas.</string>
+    <string name="portfolio_oversold">As vendas excedem a posição – verifica as transações.</string>
+    <string name="portfolio_sell">Venda</string>
+    <string name="portfolio_sell_exceeds">Mais do que a tua posição (%1$s)</string>
+    <string name="portfolio_sell_exceeds_fee">Quantidade mais comissão é superior às tuas posições (%1$s)</string>
+    <string name="portfolio_sell_exceeds_wallet">Mais do que a tua posição em %2$s (%1$s)</string>
+    <string name="portfolio_transactions">Transações</string>
+    <string name="portfolio_tx_acquired_date">Data de compra original (opcional)</string>
+    <string name="portfolio_tx_acquired_date_hint">Para o período de detenção na exportação fiscal</string>
+    <string name="portfolio_tx_amount">Quantidade</string>
+    <string name="portfolio_tx_coin_fee">Comissão na moeda (opcional)</string>
+    <string name="portfolio_tx_date">Data</string>
+    <string name="portfolio_tx_delete_confirm">Esta transação será removida do portfólio.</string>
+    <string name="portfolio_tx_delete_title">Eliminar transação?</string>
+    <string name="portfolio_tx_deposit">Depósito</string>
+    <string name="portfolio_tx_entry_currency">Introduzir em</string>
+    <string name="portfolio_tx_explain_deposit">Posição sem negociação, p. ex. moedas de antes</string>
+    <string name="portfolio_tx_explain_gift">As moedas saem da posse como um levantamento – alienação ao valor de mercado só onde o país tributa assim as doações (UK, CA, AU)</string>
+    <string name="portfolio_tx_explain_payment">Pagaste bens ou serviços – alienação ao valor de mercado como uma venda, sem receber dinheiro</string>
+    <string name="portfolio_tx_explain_reward">Custo de aquisição = valor de mercado na receção</string>
+    <string name="portfolio_tx_explain_swap">Uma moeda por outra: venda da entregue, compra da recebida</string>
+    <string name="portfolio_tx_explain_transfer">Sem ganho – o custo de aquisição acompanha as moedas</string>
+    <string name="portfolio_tx_explain_withdrawal">A posição sai do portfólio – sem venda, sem ganho</string>
+    <string name="portfolio_tx_fee_consumes_amount">A comissão é tão grande como a quantidade recebida – não sobraria nada.</string>
+    <string name="portfolio_tx_fees_toggle">Comissões</string>
+    <string name="portfolio_tx_fiat_converted">≈ %1$s ao câmbio de %2$s</string>
+    <string name="portfolio_tx_fiat_loading">A carregar a taxa de câmbio…</string>
+    <string name="portfolio_tx_fiat_no_fx">Sem taxa de câmbio para este dia – introduz o valor em USDT.</string>
+    <string name="portfolio_tx_gift">Oferta</string>
+    <string name="portfolio_tx_gift_price_hint">Em USDT. Vazio = fecho do dia (estimado).</string>
+    <string name="portfolio_tx_gift_spouse">Ao cônjuge / parceiro</string>
+    <string name="portfolio_tx_gift_spouse_hint">Reino Unido e Canadá: sem ganho nem perda – o parceiro assume o teu custo. Os outros países ignoram isto.</string>
+    <string name="portfolio_tx_market_value">Valor de mercado por moeda</string>
+    <string name="portfolio_tx_more_buy">Comissão, corretora, nota</string>
+    <string name="portfolio_tx_network_fee">Comissão de rede na moeda (opcional)</string>
+    <string name="portfolio_tx_note">Nota (opcional)</string>
+    <string name="portfolio_tx_payment">Pago com isto</string>
+    <string name="portfolio_tx_price">Preço por moeda</string>
+    <string name="portfolio_tx_price_hint">Em USDT. Deixa vazio se desconhecido.</string>
+    <string name="portfolio_tx_price_historic">Fecho diário verificado de %1$s – ajusta se necessário</string>
+    <string name="portfolio_tx_price_invalid">Introduz um número válido (0 ou superior) ou deixa o campo vazio.</string>
+    <string name="portfolio_tx_price_past_hint">Indica o preço do dia da operação – deixa vazio se não souberes</string>
+    <string name="portfolio_tx_price_receipt_hint">Em USDT. Vazio = posição sem custo de aquisição.</string>
+    <string name="portfolio_tx_price_zero">Preço 0 não é possível em transações importadas – deixa vazio para a cotação de mercado</string>
+    <string name="portfolio_tx_removed">Transação eliminada</string>
+    <string name="portfolio_tx_reward">Recompensa</string>
+    <string name="portfolio_tx_save_failed">Não foi possível guardar a transação. Os teus dados continuam aqui – tenta novamente.</string>
+    <string name="portfolio_tx_swap">Troca</string>
+    <string name="portfolio_tx_swap_fee_received">Comissão em %1$s: reduz a quantidade recebida, sem preço necessário.</string>
+    <string name="portfolio_tx_swap_from">Troca de %1$s</string>
+    <string name="portfolio_tx_swap_given_amount">Quantidade entregue</string>
+    <string name="portfolio_tx_swap_given_coin">Moeda entregue</string>
+    <string name="portfolio_tx_swap_received_amount">Quantidade recebida</string>
+    <string name="portfolio_tx_swap_received_coin">Moeda recebida</string>
+    <string name="portfolio_tx_swap_same_coin">Escolhe uma moeda diferente da entregue</string>
+    <string name="portfolio_tx_swap_to">Troca para %1$s</string>
+    <string name="portfolio_tx_swap_value">Valor da troca (opcional)</string>
+    <string name="portfolio_tx_swap_value_hint">Valor total. Vazio = desconhecido – o ganho fica incompleto (automático com USDT na troca).</string>
+    <string name="portfolio_tx_third_fee_amount">Quantidade da comissão</string>
+    <string name="portfolio_tx_third_fee_coin">Moeda da comissão</string>
+    <string name="portfolio_tx_third_fee_incomplete">Sem preço, a comissão fica fora do custo de aquisição e da receita; a exportação fiscal assinala essas vendas.</string>
+    <string name="portfolio_tx_third_fee_price">Preço por moeda da comissão (opcional)</string>
+    <string name="portfolio_tx_third_fee_toggle">Comissão noutra moeda</string>
+    <string name="portfolio_tx_total">Total: %1$s</string>
+    <string name="portfolio_tx_transfer">Transferência</string>
+    <string name="portfolio_tx_transfer_from">Origem (opcional)</string>
+    <string name="portfolio_tx_transfer_to">Destino (opcional)</string>
+    <string name="portfolio_tx_transfer_to_hint">Corretora ou carteira – passa a ser avaliado aí.</string>
+    <string name="portfolio_tx_type_select">Tipo: %1$s</string>
+    <string name="portfolio_tx_value_received">Valor por moeda na receção (opcional)</string>
+    <string name="portfolio_tx_withdrawal">Levantamento</string>
+    <string name="portfolio_tx_withdrawal_gift_hint">Ofereceste ou pagaste com isto? Regista como ‹Oferta› ou ‹Pago com isto› – conforme o país, fiscalmente é uma venda.</string>
+    <string name="portfolio_tx_withdrawal_price_hint">Opcional: valor de mercado em USDT, usado só para o histórico (vazio = preço do dia). As moedas saem sempre ao seu custo de aquisição.</string>
+    <string name="portfolio_wallet_did_you_mean">Querias dizer %1$s? Uma grafia diferente conta como uma carteira separada.</string>
+    <string name="portfolio_wallet_shortfall">A posição em %1$s não chega – falta uma transferência?</string>
+
+    <!-- Portfolio: Wertverlauf (Zeitraum, Vergleich Währung | USDT, Währungseffekt) -->
+    <!-- Höchster Tageswert des Zeitraums am Punkt («Hoch 12’345») -->
+    <string name="portfolio_chart_high">Máximo %1$s</string>
+    <string name="portfolio_compare">Comparar</string>
+    <!-- Umschalter «Vergleich», Screenreader: %1$s Währung -->
+    <string name="portfolio_compare_a11y">Comparar %1$s e USDT em percentagem</string>
+    <!-- %1$s Zeitraum, %2$s Währung, %3$s und %4$s Satz aus a11y_change_up/down/flat -->
+    <string name="portfolio_compare_chart_a11y">Comparação em percentagem, %1$s: %2$s %3$s, USDT %4$s</string>
+    <!-- %1$s Prozentpunkte mit Vorzeichen («−5.10%»): Veränderung in der Währung minus in USDT -->
+    <string name="portfolio_currency_effect">Efeito cambial: %1$s</string>
+    <!-- «Seit 1. Kauf» beginnt frühestens beim ersten Tag mit Kursdaten -->
+    <string name="portfolio_history_capped_data_start">Os dados de preço só recuam até agosto de 2017 — o histórico começa aí.</string>
+    <string name="portfolio_history_chip_since_first">Desde a compra</string>
+    <string name="portfolio_history_collapse">Ocultar evolução do valor</string>
+    <string name="portfolio_history_converted">Convertido à cotação de hoje</string>
+    <string name="portfolio_history_expand">Mostrar evolução do valor</string>
+    <string name="portfolio_history_gain_a11y">Valor %1$s. Ganho/perda, %2$s: %3$s</string>
+    <string name="portfolio_history_gain_label">Ganho/perda</string>
+    <!-- Umschalter, Screenreader: %1$s Währung («CHF») oder «USDT» -->
+    <string name="portfolio_history_in_a11y">Valor em %1$s</string>
+    <string name="portfolio_history_incl_fx">Incl. taxa de câmbio</string>
+    <string name="portfolio_history_incl_withdrawn">Inclui a variação de valor das moedas levantadas</string>
+    <string name="portfolio_history_includes_trades">Inclui compras e vendas neste período</string>
+    <string name="portfolio_history_loading">A carregar a evolução do valor</string>
+    <string name="portfolio_history_period_1y">1 ano</string>
+    <string name="portfolio_history_period_30d">30 dias</string>
+    <string name="portfolio_history_period_7d">7 dias</string>
+    <string name="portfolio_history_period_7d_currency">7 dias (%1$s)</string>
+    <string name="portfolio_history_period_since_first">desde a primeira compra</string>
+    <string name="portfolio_history_pnl_needs_prices">Faltam preços de compra para o ganho/perda – adiciona-os nas transações.</string>
+    <string name="portfolio_history_pnl_without">Ganho/perda sem %1$s (preço em falta)</string>
+    <string name="portfolio_history_range_1y">1 A</string>
+    <string name="portfolio_history_range_30d">30 D</string>
+    <string name="portfolio_history_range_7d">7 D</string>
+    <string name="portfolio_history_range_a11y">Mostrar evolução de %1$s</string>
+    <string name="portfolio_history_range_since_first">Desde 1.ª compra</string>
+    <string name="portfolio_history_scaled">Histórico de %1$s: histórico da Binance ajustado ao preço da corretora</string>
+    <string name="portfolio_history_title">Evolução do valor</string>
+    <string name="portfolio_history_today">Hoje</string>
+    <string name="portfolio_history_too_short">A evolução começa após o seu primeiro dia completo.</string>
+    <string name="portfolio_history_unavailable">De momento não há evolução disponível.</string>
+    <string name="portfolio_history_utc_days">Dias em UTC (velas diárias)</string>
+    <string name="portfolio_history_without_matching">Sem %1$s (sem preços diários correspondentes)</string>
+    <string name="portfolio_history_entry">Entrada no primeiro preço diário: %1$s (sem preços diários antes)</string>
+    <string name="portfolio_period_rewards">Recompensas +%1$s (fora do ganho)</string>
+    <string name="portfolio_period_scaled">7 D/1 A para %1$s: histórico da Binance ajustado ao preço da corretora</string>
+
+    <!-- Portfolio-Alarm («Portfolio-Wert») -->
+    <string name="portfolio_alarm_action">Alarme</string>
+    <!-- %1$s = Währung, z. B. CHF -->
+    <string name="portfolio_alarm_amount">Montante (%1$s)</string>
+    <string name="portfolio_alarm_hint">Verificado após cada atualização. Como os alarmes: avisa ao cruzar o limite e só volta a avisar depois de o valor ter regressado.</string>
+    <string name="portfolio_alarm_kind_above">Portfólio acima de um montante</string>
+    <string name="portfolio_alarm_kind_below">Portfólio abaixo de um montante</string>
+    <string name="portfolio_alarm_kind_down">Portfólio desce</string>
+    <string name="portfolio_alarm_kind_up">Portfólio sobe</string>
+    <!-- %1$s = Betrag mit Währung (oder •••) -->
+    <string name="portfolio_alarm_sentence_above">Portfólio acima de %1$s</string>
+    <string name="portfolio_alarm_sentence_below">Portfólio abaixo de %1$s</string>
+    <string name="portfolio_alarm_sentence_down">Portfólio desce %1$s (%2$s)</string>
+    <!-- %1$s = Prozent, %2$s = Basis der %-Änderung kurz (24h, heute …) -->
+    <string name="portfolio_alarm_sentence_up">Portfólio sobe %1$s (%2$s)</string>
+    <string name="portfolio_alarm_title">Alarme «valor do portfólio»</string>
+
+    <!-- Gebühr, Börse und Gewinn/Verlust einer Position -->
+    <string name="ledger_exchange">Corretora (opcional)</string>
+    <string name="ledger_exchange_failed">%1$s: sem cotação de %2$s de momento – avaliado com a Binance.</string>
+    <string name="ledger_exchange_hint">A moeda é avaliada ao preço desta corretora (caso contrário, Binance). Histórico, 7 D e 1 A: cotações diárias da Binance, ajustadas.</string>
+    <string name="ledger_exchange_retired">%1$s: a %2$s já não fornece preços – avaliado com a Binance.</string>
+    <string name="ledger_exchange_retired_hint">A %1$s já não fornece preços – a moeda é avaliada ao preço da Binance.</string>
+    <string name="ledger_exchange_mixed">%1$s: várias corretoras indicadas – avaliado com a Binance. Moveste moedas? Regista a movimentação como «Transferência».</string>
+    <string name="ledger_exchange_none">Nenhuma (Binance)</string>
+    <string name="ledger_fee">Comissão (opcional)</string>
+    <string name="ledger_fee_coin">Moeda</string>
+    <string name="ledger_fee_hint">Em USDT aumenta o custo de aquisição (venda: reduz a receita); na moeda reduz a quantidade.</string>
+    <string name="ledger_fee_line">Comissão %1$s</string>
+    <string name="ledger_fifo_cost_note">Desde a compra: custo FIFO com comissões (moedas mais antigas vendidas primeiro).</string>
+    <string name="ledger_gain_info">Hoje, 7 D, 1 A: variação do valor no período – compras e vendas não contam como ganho. Desde a compra: valor atual menos custo de aquisição (custo médio com comissões) das moedas ainda detidas.</string>
+    <string name="ledger_gain_info_a11y">Como são calculados ganho e perda</string>
+    <string name="ledger_gain_info_fifo">Hoje, 7 D, 1 A: variação do valor no período – compras e vendas não contam como ganho. Desde a compra: valor atual menos custo de aquisição (FIFO com comissões) das moedas ainda detidas.</string>
+    <string name="ledger_gain_title">Ganho/perda</string>
+    <string name="ledger_more_toggle">Comissão e corretora</string>
+    <string name="ledger_partial_cost">«Desde a compra» conta apenas a parte com preço de compra – sem %1$s sem preço de compra.</string>
+    <string name="ledger_period_without">Hoje / 7 D / 1 A sem %1$s – sem cotação inicial adequada.</string>
+    <string name="ledger_since_purchase_currency">Desde a compra (%1$s)</string>
+    <string name="ledger_since_purchase_spoken">Ganho/perda desde a compra, ainda não vendido</string>
+    <plurals name="ledger_without_cost">
+        <item quantity="one">Sem %1$d moeda sem preço de compra (%2$s) – adiciona o preço para que conte.</item>
+        <item quantity="many">Sem %1$d moedas sem preço de compra (%2$s) – adiciona os preços para que contem.</item>
+        <item quantity="other">Sem %1$d moedas sem preço de compra (%2$s) – adiciona os preços para que contem.</item>
+    </plurals>
+
+    <!-- USDT-Einbruch, DEX-Liquidität, Kraken-CSV, gebrückte Stablecoins -->
+    <string name="portfolio_usdt_break">Colapso do USDT – mercado a %1$s USD</string>
+    <string name="portfolio_usdt_via_usdc">Cotação em dólares do USDT via USDC/USDT – se o USDC cair, este valor está errado</string>
+    <string name="portfolio_amount_bridged_stable">≈ incl. %1$s (em ponte)</string>
+
+    <string name="portfolio_tx_interest">Juros (empréstimo)</string>
+    <string name="portfolio_tx_interest_hint">Conta como rendimento ao ser recebido (Áustria). Deixa desligado para recompensas de staking e airdrops.</string>
+    <string name="app_lock_no_screen_lock">Configura um bloqueio de ecrã para abrir o portfólio.</string>
+    <string name="app_lock_turn_off_action">Desligar bloqueio do portfólio</string>
+    <string name="app_lock_turn_off_confirm_title">Desligar o bloqueio do portfólio?</string>
+    <string name="app_lock_turn_off_confirm_message">Sem bloqueio de ecrã não é possível desbloquear o portfólio. Desligado, a app volta a mostrar o portfólio sem perguntar. Depois de configurares um bloqueio de ecrã, podes voltar a ligar o bloqueio nas Definições.</string>
+
+    <!-- Hinweis der Gesamtkarte: «Seit Kauf» und Einstand in der Anzeigewährung zum Devisenkurs des Kauftags (PortfolioCostFx); %1$s = Währung -->
+    <string name="ledger_cost_fx_note">«Desde a compra» e custo de aquisição em %1$s: custo à taxa de câmbio do dia da compra, valor à taxa de hoje.</string>
+    <!-- Hinweis: Coins ohne Devisenkurs am Kauftag fehlen in «Seit Kauf» und Einstand; %1$s = Coins -->
+    <string name="ledger_cost_fx_missing">Sem taxa de câmbio para o dia da compra (falta em «Desde a compra» e no custo): %1$s</string>
+    <!-- Hinweis: Kauftage ohne USDT/USD-Tagesschluss mit USDT = 1 umgerechnet -->
+    <string name="ledger_cost_fx_usdt_assumed">Custo em dias de compra sem cotação em dólares do USDT contado como 1 dólar americano por USDT.</string>
+
+    <!-- Wertverlauf: eigene Börse nicht erreichbar, Chart aus einem älteren Stand; %1$s = Zeit dieses Stands -->
+    <string name="portfolio_history_as_of">Dados de %1$s – corretora inacessível</string>
+
+    <!-- Wertverlauf, Hinweis unter dem Chart: Coins, die Binance nicht führt (oder Binance nicht erreichbar), mit Tageskursen einer anderen Börse der App, geprüft auf denselben Token; %1$s = «Kraken (PEPE); Bybit (XYZ)» -->
+    <string name="portfolio_history_chain_sources">Preços diários: %1$s (em vez da Binance)</string>
+
+    <string name="portfolio_footer_short">Ferramenta de trabalho, não é aconselhamento fiscal nem de investimento. Privacidade: Definições › Sobre a app › Política de privacidade.</string>
+
+    <!-- Portfolio: ganzen Coin löschen (Wischen bzw. Screenreader «Löschen»). Titel der Rückfrage, %1$s = Coin-Kürzel -->
+    <string name="portfolio_coin_delete_title">Eliminar todas as transações de %1$s?</string>
+    <!-- Text der Rückfrage, %d = Zahl der Transaktionen, die mit dem Coin gelöscht werden (Tausch zählt bei beiden Coins) -->
+    <plurals name="portfolio_coin_delete_confirm">
+        <item quantity="one">Será removida %d transação. Podes anular logo a seguir.</item>
+        <item quantity="many">Serão removidas %d transações. Podes anular logo a seguir.</item>
+        <item quantity="other">Serão removidas %d transações. Podes anular logo a seguir.</item>
+    </plurals>
+    <!-- Zusatz der Rückfrage: Transaktionen anderer Coins mit Gebühr in diesem Coin verlieren diese Gebühr, %1$s = Coin-Kürzel, %2$d = Zahl -->
+    <string name="portfolio_coin_delete_fee_refs">As comissões pagas em %1$s também serão removidas de outras transações: %2$d.</string>
+    <!-- Banner nach dem Löschen (mit «Rückgängig»), %1$s = Coin-Kürzel, %2$d = Zahl der gelöschten Transaktionen -->
+    <plurals name="portfolio_coin_removed">
+        <item quantity="one">%1$s removido do portfólio (%2$d transação)</item>
+        <item quantity="many">%1$s removido do portfólio (%2$d transações)</item>
+        <item quantity="other">%1$s removido do portfólio (%2$d transações)</item>
+    </plurals>
+    <plurals name="portfolio_cleared">
+        <item quantity="one">%d transação removida</item>
+        <item quantity="many">%d transações removidas</item>
+        <item quantity="other">%d transações removidas</item>
+    </plurals>
+    <plurals name="portfolio_address_remove_lots">
+        <item quantity="one">Também será removido %d lote.</item>
+        <item quantity="many">Também serão removidos %d lotes.</item>
+        <item quantity="other">Também serão removidos %d lotes.</item>
+    </plurals>
+    <plurals name="portfolio_address_remove_lots_history">
+        <item quantity="one">Também serão removidos %d lote e o histórico de saldo.</item>
+        <item quantity="many">Também serão removidos %d lotes e o histórico de saldo.</item>
+        <item quantity="other">Também serão removidos %d lotes e o histórico de saldo.</item>
+    </plurals>
+    <string name="portfolio_address_remove_history">Também será removido o histórico de saldo.</string>
+
+    <!-- Portfolio: Änderung nicht geschrieben (Fehler, nicht gesperrt) – Banner/Hinweis statt «entfernt» -->
+    <string name="portfolio_write_failed">Não foi possível guardar – tenta novamente</string>
+
+    <!-- Portfolio-Alarm mit ungültiger Schwelle («fällt um ≥ 100 %», aus einer Sicherung): Hinweis in der Alarm-Übersicht – Portfolio-Alarme haben keinen Bearbeiten-Dialog, darum löschen und neu anlegen (statt alarm_threshold_invalid_fix) -->
+    <string name="portfolio_alarm_threshold_invalid_recreate">Limite inválido – elimina-o e cria-o de novo</string>
+</resources>

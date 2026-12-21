@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: CSV-Import -->
+    <string name="portfolio_csv_import_action">Impor CSV</string>
+    <string name="portfolio_csv_import_all_transfer">Semua ke dompet sendiri</string>
+    <string name="portfolio_csv_import_all_withdrawal">Semua keluar dari portofolio</string>
+    <string name="portfolio_csv_import_choice_proposed">Saran: cocok dengan %1$s</string>
+    <string name="portfolio_csv_import_choice_transfer">Ke dompet sendiri (transfer)</string>
+    <string name="portfolio_csv_import_choice_withdrawal">Keluar dari portofolio (penarikan)</string>
+    <string name="portfolio_csv_import_choose_each">Pilih untuk setiap penarikan ke mana perginya.</string>
+    <string name="portfolio_csv_import_columns">Kolom yang dikenali: %1$s</string>
+    <string name="portfolio_csv_import_duplicate_lines">Sudah diimpor: baris %1$s</string>
+    <string name="portfolio_csv_import_confirm">Impor (%1$d)</string>
+    <string name="portfolio_csv_import_date_day_first">Hari/Bulan</string>
+    <string name="portfolio_csv_import_date_month_first">Bulan/Hari</string>
+    <string name="portfolio_csv_import_date_order">Tanggal ambigu (mis. 03/04/2024) dibaca sebagai:</string>
+    <string name="portfolio_csv_import_decimal">Angka ambigu (mis. %1$s) dibaca sebagai:</string>
+    <plurals name="portfolio_csv_import_done">
+        <item quantity="other">%d transaksi diimpor</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_duplicates">
+        <item quantity="other">%d sudah diimpor (dilewati)</item>
+    </plurals>
+    <string name="portfolio_csv_import_format">Format: %1$s</string>
+    <string name="portfolio_csv_import_line">Baris %1$d: %2$s</string>
+    <string name="portfolio_csv_import_loading">Membaca file dan kurs harian…</string>
+    <string name="portfolio_csv_import_progress">Baris %1$s dari %2$s</string>
+    <string name="portfolio_csv_import_saving">Menyimpan transaksi…</string>
+    <string name="portfolio_csv_import_missing_fx">Tidak ada kurs harian untuk baris %1$s – harga/biaya tidak ada.</string>
+    <string name="portfolio_csv_import_missing_price">Tidak ada harga di file untuk baris %1$s – diimpor tanpa harga.</string>
+    <string name="portfolio_csv_import_fee_in_price">Dua biaya di baris %1$s: biaya fiat sudah termasuk dalam harga, biaya dalam koin mengurangi jumlah yang diterima atau menambah jumlah yang diberikan.</string>
+    <string name="portfolio_csv_import_pending_differs">Baris %1$s: entri tertunda dan entri tercatat dari setoran atau penarikan yang sama memiliki jumlah berbeda – keduanya diimpor, periksa saldo.</string>
+    <string name="portfolio_csv_import_more">+ %1$d lainnya</string>
+    <plurals name="portfolio_csv_import_new">
+        <item quantity="other">%d transaksi baru</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_skipped">
+        <item quantity="other">%d baris dilewati</item>
+    </plurals>
+    <string name="portfolio_csv_import_stable_swaps">Pembelian dan penjualan dengan stablecoin (USDT, USDC …) dicatat sebagai tukar – stablecoin muncul di kepemilikanmu.</string>
+    <string name="portfolio_csv_import_transfer_ambiguous">Ada beberapa kecocokan – pilih yang benar atau tidak sama sekali.</string>
+    <string name="portfolio_csv_import_transfer_loose">Biaya tinggi atau tiba terlambat – periksa apakah ini transfer yang sama.</string>
+    <string name="portfolio_csv_import_transfer_fee">Biaya jaringan: %1$s</string>
+    <string name="portfolio_csv_import_transfer_link">Catat sebagai satu transfer</string>
+    <string name="portfolio_csv_import_transfer_stored">Pasangan dari impor sebelumnya</string>
+    <string name="portfolio_csv_import_transfers_hint">Penarikan dan setoran yang cocok dari koin yang sama menjadi satu transfer: harga beli dan lama kepemilikan tetap, selisihnya dihitung sebagai biaya jaringan.</string>
+    <string name="portfolio_csv_import_transfers_title">Transfer antar akunmu</string>
+    <string name="portfolio_csv_import_unreadable">Tidak ada transaksi yang didukung. Didukung: ekspor CSV dari Relai, Swissquote, Kraken, Binance, Coinbase dan Bitpanda.</string>
+    <!-- Datei über 16 MB bzw. über den Zeilen-/Spaltengrenzen; %1$s = Zeilengrenze (200 000) -->
+    <string name="portfolio_csv_import_too_large">File terlalu besar untuk diimpor (maks. 16 MB dan %1$s baris). Ekspor periode yang lebih pendek lalu impor satu per satu.</string>
+    <string name="portfolio_csv_import_failed">Impor gagal – tidak ada yang disimpan. Silakan coba lagi.</string>
+    <string name="portfolio_csv_import_locked">Impor tidak dapat dilakukan: data tersimpan tidak dapat dibaca saat ini. Mulai ulang aplikasi.</string>
+    <string name="portfolio_csv_import_withdrawals_title">Penarikan – ke mana koinnya pergi?</string>
+    <string name="portfolio_csv_import_zone">Waktu tanpa zona waktu dibaca sebagai: %1$s</string>
+    <string name="portfolio_csv_import_zone_device">Perangkat (%1$s)</string>
+    <string name="portfolio_csv_skip_bad_date">tanggal tidak terbaca</string>
+    <string name="portfolio_csv_skip_bad_number">angka tidak terbaca</string>
+    <string name="portfolio_csv_skip_fee_exceeds">biaya ≥ jumlah diterima</string>
+    <string name="portfolio_csv_skip_internal_move">perpindahan antar akunmu sendiri – tidak ada yang dicatat</string>
+    <string name="portfolio_csv_skip_missing">kolom hilang</string>
+    <string name="portfolio_csv_skip_ambiguous">beberapa transaksi di detik yang sama yang tak bisa dipisahkan – catat secara manual</string>
+    <string name="portfolio_csv_skip_not_crypto">bukan kripto</string>
+    <string name="portfolio_csv_skip_possible_duplicate">mungkin sudah diimpor (transaksi hampir sama) – periksa secara manual</string>
+    <string name="portfolio_csv_skip_two_fees">dua biaya dalam satuan berbeda – catat penukaran secara manual</string>
+    <string name="portfolio_csv_skip_unsupported">jenis tidak didukung</string>
+
+    <!-- Portfolio: Importe ansehen und rückgängig machen -->
+    <string name="portfolio_import_undo">Urungkan</string>
+    <plurals name="portfolio_import_undo_confirm">
+        <item quantity="other">Hapus %d transaksi dari impor ini? Entri manual dan impor lain tetap ada.</item>
+    </plurals>
+    <string name="portfolio_import_undo_title">Urungkan impor?</string>
+    <plurals name="portfolio_import_undone">
+        <item quantity="other">%d transaksi impor dihapus</item>
+    </plurals>
+    <plurals name="portfolio_imports_count">
+        <item quantity="other">%d transaksi</item>
+    </plurals>
+    <string name="portfolio_imports_empty">Tidak ada impor</string>
+    <string name="portfolio_imports_title">Impor</string>
+
+    <string name="portfolio_csv_skip_duplicate_txid_different">ID transaksi sama dengan jumlah berbeda – periksa manual</string>
+    <string name="portfolio_csv_skip_staking_unpaired">entri staking tanpa entri lawan – periksa saldo</string>
+    <string name="portfolio_csv_skip_amount_too_small">jumlah terlalu kecil – menjadi 0 saat disimpan</string>
+    <string name="portfolio_csv_skip_invalid_swap">tukar tanpa koin atau jumlah diterima yang valid</string>
+
+    <!-- CSV-Import: Lesart (Zeitzone, Tag/Monat, Dezimalzeichen) geändert, Datei wird neu gelesen -->
+    <string name="portfolio_csv_import_rereading">Membaca ulang file …</string>
+    <!-- CSV-Import-Vorschau: Anzahl Zeilen eines Hinweises (darunter der Satz mit den ersten Zeilennummern) -->
+    <plurals name="portfolio_csv_import_line_count">
+        <item quantity="other">%d baris</item>
+    </plurals>
+    <!-- CSV-Import: Zeitzone des Kurstags, Tageskurse nicht geladen, «Trotzdem importieren» bei Zeilen ohne Tageskurs und die Vermerke in der Notiz -->
+    <string name="portfolio_csv_import_fx_zone">Kurs harian menurut hari kalender di: %1$s</string>
+    <string name="portfolio_csv_import_rates_failed">Kurs harian tidak dapat dimuat.</string>
+    <string name="portfolio_csv_import_anyway">Tetap impor</string>
+    <string name="portfolio_csv_import_anyway_hint">Tanpa kurs harian, harga atau biaya kosong sampai kamu menambahkannya. Coba lagi atau tetap impor – transaksi tersebut lalu mendapat catatan.</string>
+    <string name="portfolio_csv_note_price_no_rate">Harga tanpa kurs harian</string>
+    <string name="portfolio_csv_note_fee_no_rate">Biaya tanpa kurs harian</string>
+    <string name="portfolio_csv_import_no_rates_for">Tidak ada kurs harian untuk %1$s, jadi mencoba lagi tidak akan membantu. Jika tetap mengimpor, transaksi tersebut akan diberi catatan.</string>
+    <string name="portfolio_csv_import_blocked_rates">Putuskan dulu di atas soal baris tanpa kurs harian.</string>
+</resources>

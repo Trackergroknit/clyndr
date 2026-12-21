@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Монети не вибрано</string>
+    <string name="watch_loading">Завантаження…</string>
+    <string name="watch_error">Біржі недоступні</string>
+    <string name="watch_updated">Станом на %1$s</string>
+    <string name="watch_refresh">Оновити</string>
+    <string name="watch_choose">Вибрати монети</string>
+    <string name="watch_notify_channel">З телефона</string>
+    <string name="watch_alarm_channel">Сповіщення з телефона</string>
+    <string name="watch_choose_hint">Монети: не більше %1$d</string>
+    <string name="watch_complication_label">Курс</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s за 24 години</string>
+    <string name="watch_list_from_phone">Список із телефона</string>
+    <string name="watch_phone_empty">На телефоні немає обраного</string>
+    <string name="watch_portfolio">Портфель</string>
+    <string name="watch_portfolio_today">%1$s сьогодні</string>
+    <string name="a11y_watch_portfolio_hidden">суму приховано</string>
+    <string name="watch_portfolio_off">вимк.</string>
+    <string name="watch_portfolio_turn_on">увімкніть на телефоні</string>
+    <string name="a11y_watch_outdated">Курс застарів</string>
+    <string name="a11y_watch_no_price_unreachable">немає курсу, %1$s недоступна</string>
+    <string name="a11y_watch_no_price_phone_only">немає курсу, годинник не може завантажити цю пару</string>
+    <string name="a11y_watch_no_price_via_phone">немає курсу, курси %1$s годинник отримує лише з телефона</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">немає курсу, біржі зараз недоступні</string>
+    <string name="watch_no_price_phone">лише з телефона</string>
+    <string name="watch_no_price_unreachable">недоступно</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">востаннє оновлено %1$d хвилину тому</item>
+        <item quantity="few">востаннє оновлено %1$d хвилини тому</item>
+        <item quantity="many">востаннє оновлено %1$d хвилин тому</item>
+        <item quantity="other">востаннє оновлено %1$d хвилини тому</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">востаннє оновлено %1$d годину тому</item>
+        <item quantity="few">востаннє оновлено %1$d години тому</item>
+        <item quantity="many">востаннє оновлено %1$d годин тому</item>
+        <item quantity="other">востаннє оновлено %1$d години тому</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">востаннє оновлено %1$d день тому</item>
+        <item quantity="few">востаннє оновлено %1$d дні тому</item>
+        <item quantity="many">востаннє оновлено %1$d днів тому</item>
+        <item quantity="other">востаннє оновлено %1$d дня тому</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s більше не надає ціни</string>
+</resources>

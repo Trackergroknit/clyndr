@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Widgets: allgemein (Einrichten, Beschreibung, Hintergrund) -->
+    <string name="widget_background">پس‌زمینه</string>
+    <string name="widget_configure_hint">پس‌زمینه و میزان کدری را انتخاب کنید. رنگ از برنامه پیروی می‌کند. ابزارک فهرست یا گروهی را که پایین‌تر انتخاب می‌کنید نشان می‌دهد؛ برای باز کردن برنامه روی یک ردیف بزنید.</string>
+    <string name="widget_configure_title">تنظیم ابزارک</string>
+    <string name="widget_description">قیمت یک جفت از واچ‌لیستت را نشان می‌دهد.</string>
+    <string name="widget_empty">هنوز جفتی در واچ‌لیست نیست.</string>
+    <string name="widget_group_hint">فقط جفت‌های این گروه نمایش داده شوند.</string>
+    <string name="widget_kind_single">یک ارز</string>
+    <string name="widget_loading_prices">در حال بارگیری قیمت‌ها</string>
+    <string name="widget_opacity">شفافیت پس‌زمینه: %1$s</string>
+    <string name="widget_pulse_description">آنچه اکنون در بازار به چشم می‌آید: تیتر، خلاصه کوتاه و همچنین Bitcoin، Ethereum و Solana.</string>
+
+    <!-- Widgets: veraltete Kurse (Regel wie in der Merkliste) -->
+    <!-- Allein, wenn für «outdated · 06:42» der Platz fehlt (Kopfzeile Listen-Widget) -->
+    <string name="widget_outdated">قدیمی</string>
+    <!-- Statt der Uhrzeit: «outdated · 06:42» (heute) bzw. «outdated · 5 Oct, 06:42» -->
+    <string name="widget_outdated_time">قدیمی · %1$s</string>
+
+    <!-- Widgets: Chart und Zeitraum -->
+    <string name="widget_chart_candles">شمعی</string>
+    <string name="widget_chart_line">خطی</string>
+    <string name="widget_chart_range">بازه نمودار</string>
+    <string name="widget_chart_type">نوع نمودار</string>
+    <!-- «1 Jahr» im Chart des Aktionsblatts (365 Tageskerzen; Chip neben 24h · 7T · 30T) -->
+    <string name="widget_range_1y">۱ سال</string>
+    <string name="widget_range_24h">24h</string>
+    <string name="widget_range_30d">۳۰ روز</string>
+    <string name="widget_range_7d">۷ روز</string>
+    <string name="widget_range_short_1y">۱س</string>
+    <string name="widget_range_short_24h">24h</string>
+    <string name="widget_range_short_30d">۳۰ر</string>
+    <string name="widget_range_short_7d">۷ر</string>
+
+    <!-- Portfolio-Widget -->
+    <!-- Fusszeile, %1$s Uhrzeit ohne Sekunden («Stand 15:19») -->
+    <string name="widget_portfolio_as_of">تا %1$s</string>
+    <!-- Statt des Wertverlaufs, solange es zu wenige Stundenwerte gibt -->
+    <string name="widget_portfolio_chart_pending">روند به‌زودی</string>
+    <string name="widget_portfolio_description">ارزش کل پرتفوی تو و تغییر امروز</string>
+    <string name="widget_portfolio_entries">تراکنش‌ها زیر کوین‌ها</string>
+    <string name="widget_portfolio_entries_both">هر دو</string>
+    <string name="widget_portfolio_entries_buys">خریدها</string>
+    <string name="widget_portfolio_entries_hint">فقط اگر زیر کوین‌ها جا باشد نمایش داده می‌شود. خریدها شامل واریزها و فروش‌ها شامل برداشت‌ها هستند؛ با «هر دو» جمع خطوط برابر موجودی است.</string>
+    <string name="widget_portfolio_entries_off">خاموش</string>
+    <string name="widget_portfolio_entries_sells">فروش‌ها</string>
+    <string name="widget_portfolio_display">نمایش</string>
+    <string name="widget_portfolio_display_conversion">فقط تبدیل</string>
+    <string name="widget_portfolio_display_conversion_usdt">تبدیل + USDT</string>
+    <string name="widget_portfolio_display_hint">وقتی ارز تبدیل یک استیبل‌کوین دلاری باشد (مثلاً USDC)، خط USDT نمایش داده نمی‌شود.</string>
+    <string name="widget_portfolio_display_usdt">فقط USDT</string>
+    <string name="widget_portfolio_empty">خریدها را در زبانه پرتفوی ثبت کن</string>
+    <string name="widget_portfolio_list_hint">برنامه را باز کن تا دارایی‌هایت اینجا نمایش داده شود.</string>
+    <string name="widget_portfolio_locked_hint">قفل است – در برنامه باز کن</string>
+    <!-- Offene Coins ohne Kurs zählen im Gesamtwert als 0 -->
+    <plurals name="widget_portfolio_missing_coins">
+        <item quantity="one">بدون %1$d کوین</item>
+        <item quantity="other">بدون %1$d کوین</item>
+    </plurals>
+    <plurals name="widget_portfolio_more">
+        <item quantity="one">+ %1$d مورد دیگر</item>
+        <item quantity="other">+ %1$d مورد دیگر</item>
+    </plurals>
+    <string name="widget_portfolio_name">پرتفوی</string>
+    <string name="widget_portfolio_off_hint">روشن کردن: %1$s.</string>
+    <string name="widget_portfolio_off_short">سبد خاموش</string>
+    <string name="widget_portfolio_off_title">سبد خاموش است</string>
+    <string name="widget_portfolio_partly_stale">قیمت تا حدی قدیمی</string>
+    <string name="widget_portfolio_period">بازه</string>
+    <string name="widget_portfolio_period_without">%1$s بدون %2$s</string>
+    <string name="widget_portfolio_range_48h">48h</string>
+    <!-- Gewählter Zeitraum ohne geladene Tageskurse (Widget zeigt 24 h); %1$s Kurzform des Zeitraums (widget_range_short_7d/30d/1y) -->
+    <string name="widget_portfolio_range_fallback">%1$s هنوز در حال بارگیری است</string>
+    <string name="widget_portfolio_range_short_48h">48h</string>
+    <string name="widget_portfolio_today_without">امروز بدون %1$s</string>
+    <string name="widget_portfolio_view">نما</string>
+    <string name="widget_portfolio_view_chart">نمودار</string>
+    <string name="widget_portfolio_view_list">فهرست</string>
+    <string name="widget_portfolio_view_overview">نمای کلی</string>
+
+    <!-- Einzel-Widget -->
+    <string name="single_widget_choose">انتخاب جفت</string>
+    <string name="single_widget_description">یک ارز را بزرگ با قیمت، تغییر و نمودار ۲۴ ساعته نشان می‌دهد.</string>
+    <string name="single_widget_label">Crypto Checker – یک ارز</string>
+    <string name="single_widget_title">تنظیم ابزارک تک‌ارز</string>
+
+    <!-- Widgets aus der App hinzufügen -->
+    <string name="widgets_add">افزودن</string>
+    <!-- Screenreader: Knopf «Add» mit dem Namen des Widgets -->
+    <string name="widgets_add_named">افزودن ابزارک %1$s</string>
+    <string name="widgets_manual_text">صفحه اصلی تو نمی‌تواند ابزارک‌ها را از داخل برنامه اضافه کند. انگشت خود را روی یک جای خالی صفحه اصلی نگه دار، «ابزارک‌ها» را انتخاب کن و «Crypto Checker» را پیدا کن.</string>
+    <!-- Startbildschirm (Launcher) kann keine Widgets aus der App annehmen -->
+    <string name="widgets_manual_title">ابزارک را خودت اضافه کن</string>
+    <string name="widgets_sheet_title">افزودن ابزارک</string>
+
+    <!-- Nur iOS: Widget selbst hinzufügen (drei Schritte) -->
+    <string name="widgets_ios_intro" tools:ignore="UnusedResources">iOS اجازه نمی‌دهد برنامه‌ها خودشان ابزارک اضافه کنند. فقط یک لحظه طول می‌کشد:</string>
+    <string name="widgets_ios_kinds" tools:ignore="UnusedResources">ابزارک‌های موجود</string>
+    <string name="widgets_ios_step1" tools:ignore="UnusedResources">انگشت خود را روی یک جای خالی صفحه اصلی نگه دار تا برنامه‌ها شروع به لرزیدن کنند.</string>
+    <string name="widgets_ios_step2" tools:ignore="UnusedResources">در بالا روی «ویرایش» › «افزودن ابزارک» بزن (یا در نسخه‌های قدیمی‌تر iOS روی «+»).</string>
+    <string name="widgets_ios_step3" tools:ignore="UnusedResources">«Crypto Checker» را جستجو کن، یک ابزارک انتخاب کن و روی «افزودن ابزارک» بزن.</string>
+
+    <!-- Merkliste-Widget: Screenreader-Text des Countdowns während der 15-s-Sperre (WidgetRefreshState) -->
+    <string name="widget_refresh_blocked_a11y">تازه‌سازی – دوباره ممکن در %1$d ثانیه</string>
+    <string name="settings_watch">ساعت</string>
+    <string name="settings_watch_hint">کوین‌ها برای برنامه ساعت روی Wear OS (حداکثر %1$d). علاقه‌مندی‌ها ★ جفت دقیق خود را نگه می‌دارند، از جمله قراردادهای آتی و ارزهای قیمت‌گذاری دیگر؛ فهرست خودم در برابر USDT قیمت‌گذاری می‌شود.</string>
+    <string name="settings_watch_mode_phone">مثل تلفن (علاقه‌مندی‌ها ★)</string>
+    <string name="settings_watch_mode_own">فهرست خودم</string>
+    <string name="settings_watch_own_title">فهرست خودم: %1$d از %2$d</string>
+    <string name="settings_watch_none">هنوز علاقه‌مندی‌ای نیست</string>
+    <string name="settings_watch_prices">قیمت‌ها روی ساعت</string>
+    <string name="settings_watch_prices_phone">قیمت‌ها از گوشی، وگرنه ساعت خودش می‌گیرد</string>
+    <string name="settings_watch_prices_self">ساعت همیشه خودش می‌گیرد</string>
+    <string name="settings_watch_portfolio">ارزش پرتفوی روی ساعت</string>
+    <string name="settings_watch_portfolio_hint">این مقدار روی مچ دیده می‌شود.</string>
+
+    <!-- Nur iOS: Untertitel von «Umrechnung + USDT» in der Einrichtung des Portfolio-Widgets – die Ansicht «Liste» hat keine USDT-Zeile und zeigt dort «Umrechnung» (App Intents können die Möglichkeit nicht je Ansicht ausblenden; Android bietet sie bei «Liste» nicht an) -->
+    <string name="widget_portfolio_display_not_list" tools:ignore="UnusedResources">در «فهرست» بدون خط USDT</string>
+    <!-- Nur iOS: Untertitel von 24 h und 7 Tage beim Zeitraum des Portfolio-Widgets – die Ansicht «Übersicht» zeigt «Heute» und «7 T» schon fest und nimmt dafür 30 Tage (Android bietet dort nur 30 T und 1 J an) -->
+    <string name="widget_portfolio_range_overview" tools:ignore="UnusedResources">در «نمای کلی» مانند ۳۰ روز</string>
+    <string name="pulse_widget_view_impulse">تکانه</string>
+    <string name="pulse_widget_view_movers">برندگان و بازندگان</string>
+    <string name="pulse_widget_lead_up">بیشترین افزایش: %1$s، %2$s.</string>
+    <string name="pulse_widget_lead_down">بیشترین کاهش: %1$s، %2$s.</string>
+    <string name="pulse_widget_lead_mixed">در صدر %1$s (%2$s)، در انتها %3$s (%4$s).</string>
+    <string name="pulse_widget_halving_left">حدود %1$s مانده</string>
+    <string name="pulse_widget_halving_note">برآورد بر اساس تقویم</string>
+</resources>

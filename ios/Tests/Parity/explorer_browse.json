@@ -1,0 +1,274 @@
+{
+  "_comment": "Übersicht von «Paar hinzufügen» ohne Suchbegriff: Markt-Chips (MarketFilter: welche Börsen-Art ein Chip zeigt), «Zuletzt genutzte Börsen» (neueste zuerst, jede einmal, höchstens recentMax), Zeichen der Börsen (Anfangsbuchstaben, Farbe aus dem ersten Wort) und Börsen zum Suchtext (ein Wort ab 3 Zeichen nennt den Namen, höchstens exchangeSearchLimit) und die Gruppe «Live (Börse)» unter «Devisen» (forexLive: Börsen in Reihenfolge, Fiat-Paar = beide Seiten aus der EZB-Liste und verschieden). Android: ExplorerBrowseParityTest.kt (MarketFilter, RecentExchanges, ExchangeMark, ExchangeSearch), iOS: ExplorerBrowseParityTests (ExplorerMarketFilter, ExplorerRecentExchanges, ExplorerExchangeMark, ExplorerExchangeSearch).",
+  "markets": [
+    {
+      "filter": "ALL",
+      "shows": [
+        "SPOT",
+        "FUTURES",
+        "DEX",
+        "FOREX"
+      ]
+    },
+    {
+      "filter": "SPOT",
+      "shows": [
+        "SPOT"
+      ]
+    },
+    {
+      "filter": "FUTURES",
+      "shows": [
+        "FUTURES"
+      ]
+    },
+    {
+      "filter": "DEX",
+      "shows": [
+        "DEX"
+      ]
+    },
+    {
+      "filter": "FOREX",
+      "shows": [
+        "FOREX"
+      ]
+    }
+  ],
+  "recentMax": 4,
+  "recent": [
+    {
+      "list": [],
+      "add": "Kraken",
+      "expected": [
+        "Kraken"
+      ]
+    },
+    {
+      "list": [
+        "Binance",
+        "Kraken"
+      ],
+      "add": "Kraken",
+      "expected": [
+        "Kraken",
+        "Binance"
+      ]
+    },
+    {
+      "list": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "add": "E",
+      "expected": [
+        "E",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "list": [
+        "Binance"
+      ],
+      "add": "   ",
+      "expected": [
+        "Binance"
+      ]
+    },
+    {
+      "list": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "add": "",
+      "expected": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "recentDecode": [
+    {
+      "text": "Kraken\n\nBinance\nKraken\n  Bybit  ",
+      "expected": [
+        "Kraken",
+        "Binance",
+        "Bybit"
+      ]
+    },
+    {
+      "text": "",
+      "expected": []
+    }
+  ],
+  "marks": [
+    {
+      "name": "Binance",
+      "initials": "B",
+      "colorKey": "BINANCE"
+    },
+    {
+      "name": "Bybit Futures",
+      "initials": "BF",
+      "colorKey": "BYBIT"
+    },
+    {
+      "name": "Crypto.com",
+      "initials": "C",
+      "colorKey": "CRYPTO.COM"
+    },
+    {
+      "name": "Binance.US",
+      "initials": "B",
+      "colorKey": "BINANCE.US"
+    },
+    {
+      "name": "  kraken  pro  x",
+      "initials": "KP",
+      "colorKey": "KRAKEN"
+    },
+    {
+      "name": "",
+      "initials": "?",
+      "colorKey": "?"
+    }
+  ],
+  "exchangeSearchLimit": 5,
+  "exchangeSearch": [
+    {
+      "query": "kraken",
+      "names": [
+        "Binance",
+        "Kraken",
+        "Kraken Futures",
+        "Bybit"
+      ],
+      "expected": [
+        "Kraken",
+        "Kraken Futures"
+      ]
+    },
+    {
+      "query": "btc kraken",
+      "names": [
+        "Binance",
+        "Kraken"
+      ],
+      "expected": [
+        "Kraken"
+      ]
+    },
+    {
+      "query": "cryptocom",
+      "names": [
+        "Crypto.com",
+        "Coinbase"
+      ],
+      "expected": [
+        "Crypto.com"
+      ]
+    },
+    {
+      "query": "by",
+      "names": [
+        "Bybit"
+      ],
+      "expected": []
+    },
+    {
+      "query": "futures",
+      "names": [
+        "A Futures",
+        "B Futures",
+        "C Futures",
+        "D Futures",
+        "E Futures",
+        "F Futures"
+      ],
+      "expected": [
+        "A Futures",
+        "B Futures",
+        "C Futures",
+        "D Futures",
+        "E Futures"
+      ]
+    },
+    {
+      "query": "   ",
+      "names": [
+        "Binance"
+      ],
+      "expected": []
+    }
+  ],
+  "forexLive": {
+    "exchanges": [
+      "Kraken",
+      "Bitstamp"
+    ],
+    "pairs": [
+      {
+        "base": "EUR",
+        "quote": "USD",
+        "fiat": true
+      },
+      {
+        "base": "usd",
+        "quote": "jpy",
+        "fiat": true
+      },
+      {
+        "base": "AUD",
+        "quote": "JPY",
+        "fiat": true
+      },
+      {
+        "base": "BTC",
+        "quote": "USD",
+        "fiat": false
+      },
+      {
+        "base": "USDT",
+        "quote": "USD",
+        "fiat": false
+      },
+      {
+        "base": "EUR",
+        "quote": "EUR",
+        "fiat": false
+      },
+      {
+        "base": "PAXG",
+        "quote": "EUR",
+        "fiat": false
+      }
+    ],
+    "live": [
+      {
+        "key": "Kraken",
+        "live": true
+      },
+      {
+        "key": "Bitstamp",
+        "live": true
+      },
+      {
+        "key": "Binance",
+        "live": false
+      },
+      {
+        "key": "EcbReference",
+        "live": false
+      }
+    ]
+  }
+}

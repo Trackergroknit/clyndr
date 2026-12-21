@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">Wszystkie wyniki</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d giełda</item>
+        <item quantity="few">%1$d giełdy</item>
+        <item quantity="many">%1$d giełd</item>
+        <item quantity="other">%1$d giełdy</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">W wczytanych listach nie ma pary dla tej monety.</string>
+    <string name="explorer_coin_not_loaded">Listy par jeszcze niewczytane</string>
+    <string name="explorer_coin_other_pairs">Inne pary</string>
+    <string name="explorer_coin_show_pairs">Pokaż pary</string>
+    <string name="explorer_coin_suggested">Propozycja</string>
+    <string name="explorer_coins_title">Monety</string>
+    <string name="explorer_lists_failed_many">%1$s nie odpowiadają w tej chwili – listy par nie zostały wczytane. Spróbuj później.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d więcej</item>
+        <item quantity="few">+%1$d więcej</item>
+        <item quantity="many">+%1$d więcej</item>
+        <item quantity="other">+%1$d więcej</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s nie odpowiada w tej chwili – lista par nie została wczytana. Spróbuj później.</string>
+    <string name="explorer_lists_load">Wczytaj listy</string>
+    <string name="explorer_lists_loading">Wczytywanie list par… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">Lista par %1$d giełdy nie jest jeszcze na urządzeniu.</item>
+        <item quantity="few">Listy par %1$d giełd nie są jeszcze na urządzeniu.</item>
+        <item quantity="many">Listy par %1$d giełd nie są jeszcze na urządzeniu.</item>
+        <item quantity="other">Listy par %1$d giełdy nie są jeszcze na urządzeniu.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">Wczytuje pełną publiczną listę każdej giełdy – taką samą dla wszystkich. Twoje wyszukiwanie zostaje na urządzeniu.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">Ostatnio wyszukiwane: %1$s</string>
+    <string name="explorer_recent_clear">Wyczyść</string>
+    <string name="explorer_recent_clear_a11y">Wyczyść ostatnie wyszukiwania</string>
+    <string name="explorer_recent_title">Ostatnie wyszukiwania</string>
+    <string name="explorer_search_choose_manually">Wybierz giełdę i parę samodzielnie</string>
+    <string name="explorer_search_empty">Brak wyników.</string>
+    <string name="explorer_search_hint">Szukaj monety, pary lub giełdy</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">Wpisz nazwę lub symbol monety, np. Bitcoin albo BTC – a potem wybierz parę.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">Dodaj do obserwowanych</string>
+    <string name="explorer_added_to_watchlist">Dodano do obserwowanych.</string>
+    <string name="explorer_already_in_watchlist">Ta para jest już na liście obserwowanych.</string>
+    <string name="explorer_exchange_missing">Brakuje giełdy?</string>
+    <string name="explorer_loading_pairs">Wczytywanie par…</string>
+    <string name="explorer_no_pair_selected">Najpierw wybierz parę.</string>
+    <string name="explorer_no_pairs_yet">Dla tej giełdy nie wczytano jeszcze par.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d para · aktualizacja %2$s</item>
+        <item quantity="few">%1$d pary · aktualizacja %2$s</item>
+        <item quantity="many">%1$d par · aktualizacja %2$s</item>
+        <item quantity="other">%1$d par · aktualizacja %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">Pary</string>
+    <string name="explorer_price_loading">Wczytywanie kursu…</string>
+    <string name="explorer_select_exchange_hint">Wybierz giełdę – jej pary wczytają się automatycznie.</string>
+    <string name="explorer_select_placeholder">Wybierz</string>
+    <string name="explorer_step_pair">Wybierz parę</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">Wzrosty</string>
+    <string name="explorer_filter_losers">Spadki</string>
+    <string name="explorer_filter_volume">Wolumen</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">Wszystkie pary %1$s tej giełdy</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">Znaleziono %1$d parę %2$s</item>
+        <item quantity="few">Znaleziono %1$d pary %2$s</item>
+        <item quantity="many">Znaleziono %1$d par %2$s</item>
+        <item quantity="other">Znaleziono %1$d par %2$s</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">Brak par %1$s na tej giełdzie dla wybranego typu kontraktu. Najpierw zsynchronizuj giełdę lub wybierz inny typ kontraktu.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">Dodaj %1$d parę do obserwowanych</item>
+        <item quantity="few">Dodaj wszystkie %1$d pary do obserwowanych</item>
+        <item quantity="many">Dodaj wszystkie %1$d par do obserwowanych</item>
+        <item quantity="other">Dodaj wszystkie %1$d par do obserwowanych</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">Dodano: %1$d, już na liście: %2$d.</item>
+        <item quantity="few">Dodano: %1$d, już na liście: %2$d.</item>
+        <item quantity="many">Dodano: %1$d, już na liście: %2$d.</item>
+        <item quantity="other">Dodano: %1$d, już na liście: %2$d.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">%1$d para %2$s z %3$s trafi na listę, jeśli jeszcze jej tam nie ma.</item>
+        <item quantity="few">Wszystkie %1$d pary %2$s z %3$s trafią na listę. Pary już obecne zostaną pominięte.</item>
+        <item quantity="many">Wszystkie %1$d par %2$s z %3$s trafi na listę. Pary już obecne zostaną pominięte.</item>
+        <item quantity="other">Wszystkie %1$d par %2$s z %3$s trafi na listę. Pary już obecne zostaną pominięte.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">Dodać %1$d parę?</item>
+        <item quantity="few">Dodać %1$d pary?</item>
+        <item quantity="many">Dodać %1$d par?</item>
+        <item quantity="other">Dodać %1$d par?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">Ukryj listę</string>
+    <string name="explorer_bulk_show_list">Pokaż listę</string>
+    <string name="explorer_bulk_tap_hint">Dotknij pary, aby wybrać ją powyżej.</string>
+    <string name="explorer_bulk_title">Wiele par naraz</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">Wczytuje aktualne pary wybranej giełdy.</string>
+    <string name="explorer_no_pair_list">Brak par walutowych</string>
+    <string name="explorer_sync_sheet_last">Ostatnia synchronizacja: %1$s</string>
+    <string name="explorer_sync_never">nigdy</string>
+    <string name="explorer_sync_sheet_action">Synchronizuj teraz</string>
+    <string name="explorer_sync_sheet_title">Aktualizuj pary walutowe</string>
+    <string name="explorer_field_coin">Bazowa</string>
+    <string name="explorer_field_contract">Typ kontraktu</string>
+    <string name="explorer_field_exchange">Rynek</string>
+    <string name="explorer_field_quote">Kwotowana</string>
+    <string name="explorer_contract_spot">Spot</string>
+    <string name="explorer_reload_pairs">Synchronizuj</string>
+    <string name="sync_pairs_count">Pary handlowe: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">Dodaj</string>
+    <string name="dex_added">Dodano %1$s do obserwowanych.</string>
+    <string name="dex_already">%1$s jest już na liście obserwowanych.</string>
+    <string name="dex_intro">Tokeny spoza dużych giełd, z giełd zdecentralizowanych (Uniswap, PancakeSwap, Raydium …) przez DexScreener. Wyszukaj token i dodaj jedną z jego pul handlowych – ceny w dolarach amerykańskich.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">Pule %1$s przez DexScreener</string>
+    <string name="dex_search_hit_generic">Pule z giełd zdecentralizowanych przez DexScreener</string>
+    <string name="dex_liquidity">Płynność %1$s</string>
+    <string name="dex_no_results">Nie znaleziono pul.</string>
+    <string name="dex_search">Szukaj</string>
+    <string name="dex_search_hint">Nazwa, symbol lub adres tokena</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">Token Alpha</string>
+    <string name="asset_kind_token">Token</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">Niska płynność – brak alarmu</string>
+    <string name="dex_low_liquidity_alarm_hint">Ta pula ma mniej niż 10 000 USD płynności (lub brak danych). Już niewielkie kwoty poruszają jej kursem, dlatego nie można tu ustawić alarmów. Istniejące alarmy pozostają, ale zadziałają dopiero, gdy płynność znów wzrośnie.</string>
+
+    <string name="explorer_bulk_show_all">Pokaż wszystkie (%1$d)</string>
+    <string name="dex_token_address_copy">Kopiuj adres tokena</string>
+    <string name="dex_token_address_copied">Skopiowano adres tokena</string>
+    <string name="dex_token_address_label">Adres tokena kończący się na %1$s</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">Nie dodano: %1$d. Twoja lista obserwowanych może zawierać maksymalnie %2$s par.</item>
+        <item quantity="few">Nie dodano: %1$d. Twoja lista obserwowanych może zawierać maksymalnie %2$s par.</item>
+        <item quantity="many">Nie dodano: %1$d. Twoja lista obserwowanych może zawierać maksymalnie %2$s par.</item>
+        <item quantity="other">Nie dodano: %1$d. Twoja lista obserwowanych może zawierać maksymalnie %2$s par.</item>
+    </plurals>
+    <string name="bulk_add_progress">Dodawanie par … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">Dodaj %1$d nową parę do obserwowanych</item>
+        <item quantity="few">Dodaj %1$d nowe pary do obserwowanych</item>
+        <item quantity="many">Dodaj %1$d nowych par do obserwowanych</item>
+        <item quantity="other">Dodaj %1$d nowych par do obserwowanych</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">%1$d nowa, %2$d już w obserwowanych</item>
+        <item quantity="few">%1$d nowe, %2$d już w obserwowanych</item>
+        <item quantity="many">%1$d nowych, %2$d już w obserwowanych</item>
+        <item quantity="other">%1$d nowych, %2$d już w obserwowanych</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">Wszystkie są już w obserwowanych</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">Usunąć ponownie %1$d parę?</item>
+        <item quantity="few">Usunąć ponownie %1$d pary?</item>
+        <item quantity="many">Usunąć ponownie %1$d par?</item>
+        <item quantity="other">Usunąć ponownie %1$d par?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">Pary, które w międzyczasie dostały alarm, zostaną.</string>
+    <string name="bulk_undo_expired">Cofnięcie nie jest już możliwe – pary zostają na liście obserwowanych.</string>
+    <string name="explorer_section_spot">Spot</string>
+    <string name="explorer_section_futures">Kontrakty terminowe</string>
+    <string name="explorer_section_forex">Forex (kurs referencyjny)</string>
+    <string name="explorer_market_forex">Waluty</string>
+    <string name="explorer_recent_exchanges_title">Ostatnio używane giełdy</string>
+    <string name="explorer_all_exchanges_title">Wszystkie giełdy</string>
+    <string name="explorer_exchanges_title">Giełdy</string>
+    <string name="explorer_forex_hint">Dzienny kurs Europejskiego Banku Centralnego, nie na żywo – bez alarmów.</string>
+    <string name="explorer_forex_live">Na żywo (giełda)</string>
+    <string name="explorer_forex_reference">Kurs referencyjny</string>
+    <string name="explorer_forex_hint_bank">Kurs referencyjny banku centralnego, nie na żywo – bez alarmów.</string>
+    <string name="explorer_source_ecb">Źródło: EBC</string>
+    <string name="explorer_source_nbu">Źródło: Narodowy Bank Ukrainy</string>
+    <string name="explorer_source_nbp">Źródło: Narodowy Bank Polski</string>
+    <string name="explorer_source_converted">przeliczony</string>
+</resources>

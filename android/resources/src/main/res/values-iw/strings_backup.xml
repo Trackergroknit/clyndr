@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">לפני החלפת מכשיר צרו קובץ גיבוי – את הנתונים המוצפנים אפשר לפתוח רק במכשיר הזה.</string>
+    <string name="backup_encryption_pending">ההצפנה עדיין לא פעילה – האפליקציה תנסה שוב בהפעלה הבאה.</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">גיבוי</string>
+    <string name="backup_exported">הגיבוי נשמר.</string>
+    <string name="backup_failed">זה לא הצליח. האם זה גיבוי של Crypto Checker?</string>
+    <string name="backup_hint">שומר את הרשימה עם ההערות והקבוצות, ההתראות, המועדפים, תיק ההשקעות וההגדרות בקובץ שנשאר אצלך – למשל לטלפון חדש.</string>
+    <string name="backup_import">שחזור</string>
+    <string name="auto_backup_title">גיבוי אוטומטי</string>
+    <string name="auto_backup_hint">בערך פעם בשבוע, מוצפן, לתיקייה לבחירתך (למשל בענן). 4 הקבצים החדשים ביותר נשמרים. הסיסמה נשארת במכשיר הזה כדי שהגיבוי ירוץ מעצמו – לכן הקבצים, גם בענן, בטוחים רק כמו נעילת המסך של המכשיר הזה.</string>
+    <string name="auto_backup_now">גיבוי עכשיו</string>
+    <string name="auto_backup_change_folder">שינוי תיקייה</string>
+    <string name="auto_backup_last">גיבוי אחרון: %1$s</string>
+    <string name="auto_backup_never">עדיין אין גיבוי</string>
+    <string name="auto_backup_failed">הגיבוי האוטומטי האחרון נכשל – כדאי לבדוק את התיקייה או לגבות עכשיו.</string>
+    <string name="auto_backup_password_hint">הסיסמה נשמרת רק במכשיר הזה כדי שהגיבוי יוכל לרוץ מעצמו. היא נדרשת לשחזור.</string>
+    <string name="backup_title">גיבוי ושחזור</string>
+    <string name="backup_too_large">הקובץ גדול מדי או שאינו גיבוי תקין (עד 64 MB).</string>
+    <string name="backup_export_too_large">הגיבוי היה גדול מ־64 MB ולא ניתן היה לשחזר אותו, ולכן הוא לא נשמר.</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">סיסמה</string>
+    <string name="backup_password_continue">המשך</string>
+    <string name="backup_password_hide">הסתרת הסיסמה</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">לפחות %1$d תווים</string>
+    <string name="backup_password_mismatch">הסיסמאות לא תואמות</string>
+    <string name="backup_password_prompt">יש להזין את הסיסמה של הגיבוי הזה.</string>
+    <string name="backup_password_repeat">חזרה על הסיסמה</string>
+    <string name="backup_password_show">הצגת הסיסמה</string>
+    <string name="backup_password_title">גיבוי מוגן בסיסמה</string>
+    <string name="backup_password_too_weak">קל מדי לניחוש – לא רק ספרות, לא תו אחד חוזר, בלי רצף נפוץ כמו «12345678» או «password».</string>
+    <string name="backup_password_warning">בלי הסיסמה אי אפשר לשחזר את הגיבוי.</string>
+    <string name="backup_password_wrong">סיסמה שגויה או שהקובץ פגום. אפשר לנסות שוב.</string>
+    <string name="backup_protect">הגנה בסיסמה</string>
+    <string name="backup_protect_hint">מצפין את הקובץ (AES-256). מומלץ כשהוא כולל נתוני תיק השקעות.</string>
+    <string name="backup_protect_required">תמיד פעיל: הקובץ כולל נתוני תיק השקעות.</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">שמירה בלי סיסמה</string>
+    <string name="backup_plain_confirm_text">הקובץ לא מוצפן. כל מי שמקבל אותו יכול לקרוא:</string>
+    <string name="backup_plain_confirm_title">לשמור בלי סיסמה?</string>
+    <string name="backup_plain_contents_base">רשימת מעקב עם הערות וקבוצות, התראות, מועדפים והגדרות</string>
+    <string name="backup_restore_app_lock_kept">נעילת תיק השקעות נשארת פעילה – גיבוי לא מוצפן לא יכול לכבות אותה.</string>
+    <string name="backup_restore_confirm">השחזור מחליף את הרשימה (עם ההערות והקבוצות), ההתראות, המועדפים, תיק ההשקעות וההגדרות בגיבוי.</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="one">רשומה %d בגיבוי (תיק או התראה) אינה תקינה ולא תשוחזר.</item>
+        <item quantity="two">%d רשומות בגיבוי (תיק או התראות) אינן תקינות ולא ישוחזרו.</item>
+        <item quantity="other">%d רשומות בגיבוי (תיק או התראות) אינן תקינות ולא ישוחזרו.</item>
+    </plurals>
+    <string name="backup_restore_newer_version">הגיבוי הזה הוא מגרסה חדשה יותר של האפליקציה – עדכנו קודם את האפליקציה. לא שוחזר דבר.</string>
+    <string name="backup_restore_unencrypted_warning">הגיבוי הזה לא מוצפן – ודאו שהוא שלכם. ההגדרות יוחלו – למעט שינויים שמפחיתים את ההגנה (נעילת תיק השקעות, שרת משלכם לכתובות, הסתרת סכומים, תיק השקעות בגיבוי המערכת).</string>
+    <string name="backup_restore_unencrypted_replaces">ללא סיסמה אי אפשר לבדוק אם מישהו שינה את הקובץ – הוא מחליף גם את העסקאות, התראות התיק והכתובות שבמעקב.</string>
+    <string name="backup_restored">שוחזרו: %1$s, %2$s.</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="one">%1$d התראה</item>
+        <item quantity="two">%1$d התראות</item>
+        <item quantity="other">%1$d התראות</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="one">%1$d צמד</item>
+        <item quantity="two">%1$d צמדים</item>
+        <item quantity="other">%1$d צמדים</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">מעבר למגבלות (%3$s צמדים, %4$s התראות לצמד), לא ישוחזרו: %1$s, %2$s.</string>
+    <string name="backup_restored_over_limits">מעבר למגבלות (%3$s צמדים, %4$s התראות לצמד), לא שוחזרו: %1$s, %2$s.</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">במכשיר הזה כבר אין את המפתח לנתונים המוצפנים של האפליקציה, ולכן היא נפתחה ריקה. שום דבר לא נמחק. כדי לשחזר את הרשימה ואת תיק ההשקעות, שחזרו קובץ גיבוי בהגדרות, תחת «%1$s».</string>
+    <string name="storage_recovery_title">לא ניתן לפתוח את הנתונים השמורים</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">אין מספיק זיכרון פנוי כדי להגן על הגיבוי או לפתוח אותו עם סיסמה. סגרו אפליקציות אחרות ונסו שוב.</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">שחזור גיבוי</string>
+    <string name="storage_recovery_acknowledge">הבנתי</string>
+    <string name="storage_recovery_restored_title">הנתונים השמורים נפתחו שוב</string>
+    <string name="storage_recovery_restored_message">מפתח קודם במכשיר הזה פתח שוב את הנתונים שהוצאו הצידה, והם חזרו. מה שנשמר בינתיים נשמר ללא שינוי לצידם.</string>
+    <string name="settings_reset_notice_title">ההגדרות אופסו</string>
+    <string name="settings_reset_notice">לא ניתן היה לקרוא את ההגדרות והן אופסו לברירות המחדל. בדקו את נעילת תיק ההשקעות, מרווח ההתראות והמטבע.</string>
+    <string name="backup_restore_interrupted_title">השחזור נקטע</string>
+    <string name="backup_restore_interrupted_rolled_back">האפליקציה נסגרה במהלך שחזור גיבוי. הנתונים הקודמים שלך הוחזרו; דבר מהגיבוי לא נשמר.</string>
+    <string name="backup_restore_interrupted_incomplete">האפליקציה נסגרה במהלך שחזור גיבוי, ולא ניתן היה להחזיר את הנתונים הקודמים במלואם. נא לבדוק את רשימת המעקב והתיק, או לשחזר שוב את הגיבוי תחת «%1$s» בהגדרות.</string>
+    <string name="backup_not_verified">לא ניתן היה לאמת את קובץ הגיבוי לאחר השמירה – בקריאה חוזרת הוא שונה. נא לשמור את הגיבוי בקובץ חדש.</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">התיק לא שוחזר מגיבוי המערכת</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">לא ניתן היה לקרוא את עותק התיק מגיבוי המערכת של Android, גם בניסיון השני, והוא נמחק. אם יש לך קובץ גיבוי, שחזרו אותו בהגדרות תחת «%1$s».</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">לא ניתן לקרוא כרגע את הנתונים השמורים, ולכן התיק לא מוצג ואי אפשר לשנות אותו. הפעילו מחדש את האפליקציה.</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">לא ניתן לקרוא כרגע את הנתונים השמורים, ולכן רשימת המעקב לא מוצגת ואי אפשר לשנות אותה. הפעילו מחדש את האפליקציה.</string>
+    <string name="watchlist_storage_locked">אי אפשר לשנות את רשימת המעקב: לא ניתן לקרוא כרגע את הנתונים השמורים. הפעילו מחדש את האפליקציה.</string>
+    <string name="alarm_save_storage_locked">לא ניתן לשמור התראות: לא ניתן לקרוא כרגע את הנתונים השמורים. הפעילו מחדש את האפליקציה.</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">גיבוי ושחזור אינם אפשריים כרגע: לא ניתן לקרוא את הנתונים השמורים. הפעילו מחדש את האפליקציה ונסו שוב.</string>
+    <string name="backup_restore_storage_in_memory">שחזור אינו אפשרי כרגע: האפליקציה אינה שומרת נתונים כעת (ההצפנה עדיין לא פעילה), כך שהנתונים המשוחזרים יאבדו בהפעלה מחדש. הפעילו מחדש את האפליקציה ונסו שוב.</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">השחזור לא אפשרי כרגע: לא ניתן היה לשמור את עותק הביטחון של הנתונים הנוכחיים שלך (המפתח אינו זמין כרגע). שום דבר לא שונה. נסו שוב מאוחר יותר או הפעילו מחדש את האפליקציה.</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">ההצפנה עדיין לא פעילה – התיק לא נשמר, ושינויים יאבדו כשהאפליקציה תיסגר. האפליקציה תנסה שוב בהפעלה הבאה.</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">לא ניתן לקרוא כרגע את הנתונים השמורים, ולכן אי אפשר לבצע שינויים. הפעילו מחדש את האפליקציה.</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">המכשיר לא מספק מפתח כרגע – רשימת המעקב לא נשמרת, ושינויים יאבדו כשהאפליקציה תיסגר. ההתראות ברקע מושהות. האפליקציה תנסה שוב בהפעלה הבאה.</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">«שרת משלכם לכתובות» לא שוחזר – גיבוי לא מוצפן לא יכול לשנות אותו.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">«שרת משלכם לכתובות» הוסר כמו בגיבוי – כתובות ביטקוין נבדקות שוב בצמתים ציבוריים.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">«שרת משלכם לכתובות» הוחלף בשרת מהגיבוי: %1$s – כתובות ביטקוין נבדקות כעת שם.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">«שרת משלכם לכתובות» הוגדר מהגיבוי: %1$s – כתובות ביטקוין נבדקות כעת שם.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">«תיק השקעות בגיבוי המערכת» הופעל על ידי הגיבוי.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">«הסתרת סכומים» כובה על ידי הגיבוי.</string>
+    <string name="backup_restore_storage_unavailable">שחזור אינו אפשרי כרגע: האחסון של האפליקציה אינו זמין. הפעילו מחדש את האפליקציה ונסו שוב. הנתונים הקיימים שלכם לא השתנו.</string>
+    <string name="backup_restore_app_lock_off">נעילת תיק השקעות כובתה על ידי הגיבוי.</string>
+    <string name="backup_save_failed">לא ניתן היה לשמור את הגיבוי.</string>
+</resources>

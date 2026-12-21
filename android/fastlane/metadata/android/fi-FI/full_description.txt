@@ -1,0 +1,41 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+Crypto Checker tarkistaa pörssisi hinnat ja ilmoittaa, kun tarkistuksessa rajasi on saavutettu. Kun sovellus on suljettu, Android päättää, milloin hälytykset tarkistetaan – korkeintaan kerran 15 minuutissa, usein vasta tuntien päästä. Lyhyet piikit välissä voivat jäädä huomaamatta; sovellus kertoo sen. Ilmainen, ei tiliä.
+
+MIKÄ TEKEE SIITÄ ERILAISEN
+• Oma pörssisi, ei keskiarvo: jokainen rivi näyttää parin viimeisimmän hinnan valitsemassasi pörssissä – Binance, Coinbase, Kraken, OKX, Bybit ja monta muuta.
+• Hälytys, joka ilmoittaa kerran: ”Ilmoita, kun BTC nousee yli 100 000 USDT:n.” Se hälyttää, kun tarkistus huomaa rajan ylittyneen, ei jokaisella päivityksellä – ”Kerran” kytkee sen sitten pois, ”Joka kerta” virittää sen uudelleen, kun hinta palaa.
+• ”Mikä liikkuu mukana?”: kolikon tekijälista – koko markkina, volyymi, volatiliteetti, funding ja open interest, etäisyys huipusta tai pohjasta, Fear & Greed. Se näyttää, mikä liikkuu samaan aikaan – ei syytä, ei uutista, ei sijoitusneuvontaa.
+• Ei tiliä, ei mainoksia, ei seurantaa. Kehittäjä ei saa mitään tietojasi.
+
+REHELLISESTI DATASTA
+• ”Säästävä” on oletus: hinnat päivittyvät, kun avaat sovelluksen, ja välein taustalla. ”Live, kun auki” tuo live-hinnat Binancelle, Bybitille, OKX:lle, Coinbaselle ja Krakenille, kun seurantalista on auki.
+• %-muutos ja kaaviot tulevat ensin parin omasta pörssistä; jos siltä puuttuvat kynttilät, sovellus käyttää Binancea tai Coinbasea ja kertoo sen.
+• Fear & Greed, dominanssi ja on-chain-arvot alternative.me:ltä, CoinGeckolta ja Coin Metricsiltä.
+• Vain vienti tai Androidin varmuuskopio vie summat laitteelta. Hintoja varten vain parin tunnus lähtee kyseisen parin pörssiin; lisäksi valuuttakurssit (ECB), markkinatiedot ja logot (CoinGecko, Binance) sekä datapeilit (GitHub). Jos seuraat osoitteita tai xpubia, julkiset lohkoketjusolmut näkevät osoitteet (xpubissa johdetut) ja IP-osoitteesi.
+
+SEURANTALISTA
+• 82 markkinaa 69 pörssissä ja keskuspankeissa: spot ja futuurit, DEX-tokenit, halutessasi osakkeet, kulta ja valuutat (TradFi)
+• Toinen rivi ”≈ arvo” yhdessä 31 valuutasta (EUR, CHF, USD …), muunnettuna valuuttakurssilla
+• Minikaavio ja %-muutos 24 tunnin ajalta tai klo 00:00 lähtien omassa aikavyöhykkeessäsi
+• Ryhmät, suosikit, järjestys vetämällä ja muistiinpano kolikkoa kohden
+
+HÄLYTYKSET
+• Hinta rajan ylä- tai alapuolella, tai nousu tai lasku prosentilla – myös omassa valuutassasi, esim. 60 000 EUR USDT-parilla
+• Liike x % aikaikkunassa, volyymipiikki
+• Ääni (myös oma äänitiedosto), värinä ja valinnainen puheilmoitus
+• Hiljaiset tunnit, ”Testaa hälytys” ja hälytysloki: milloin tarkistettiin, mikä hinta, miksi hälytys ei lauennut
+
+MARKKINA
+• Huomionarvoista: epätavalliset hinta- ja volyymiliikkeet listallasi, halutessasi ilmoituksena
+• Crypto Pulse, Fear & Greed, Bitcoinin tunnusluvut, funding ja open interest – pelkkinä mittauksina
+• Verkkomaksut Ethereumille, Bitcoinille ja muille, kaasuhälytyksellä
+
+LISÄKSI
+• Widgetit: seurantalista, salkun kokonaisarvo, yksi kolikko kaaviolla, Kryptopulssi; Wear OS
+• Salkku valinnaisena (kytketään päälle asetuksista): ostot, myynnit, vaihdot, siirrot, palkkiot, talletukset ja nostot; FIFO (oletus) tai keskiarvo (Ø); osoitteet vain luku -tilassa, ilman seediä: BTC (myös xpub), ETH ja EVM-ketjut, SOL, TRX, XRP, LTC, ADA ja TON; CSV-tuonti Relaista, Swissquotesta, Bitpandasta, Krakenista, Binancesta ja Coinbasesta; vuosikooste CSV-tiedostona; oma lukitus. Swissquote: ei omaa hintaa, vain CSV:llä.
+• Luettava kaikille: vihreä/punainen tai sininen/oranssi, etumerkki ja nuoli pelkän värin sijaan; TalkBack lukee jokaisen rivin yhtenä lauseena
+• Varmuuskopiointi ja palautus tiedostoon – myös Androidin ja iPhonen välillä
+• Vaalea ja tumma tila, seitsemän korostusväriä, 75 kieltä
+• Avoin lähdekoodi (MIT) – koodi on julkisesti GitHubissa
+
+Huom: Crypto Checker näyttää hintoja ja salkun, jonka syötät itse. Se ei ole pörssi eikä lompakko, ei käy kauppaa eikä anna sijoitusneuvontaa.

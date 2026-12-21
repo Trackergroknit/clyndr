@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">Alle resultater</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d børs</item>
+        <item quantity="other">%1$d børser</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">Ingen par for denne mønt i de hentede lister.</string>
+    <string name="explorer_coin_not_loaded">Parlister er ikke hentet endnu</string>
+    <string name="explorer_coin_other_pairs">Andre par</string>
+    <string name="explorer_coin_show_pairs">Vis par</string>
+    <string name="explorer_coin_suggested">Forslag</string>
+    <string name="explorer_coins_title">Mønter</string>
+    <string name="explorer_lists_failed_many">%1$s svarer ikke lige nu – parlisterne er ikke hentet. Prøv igen senere.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d til</item>
+        <item quantity="other">+%1$d til</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s svarer ikke lige nu – parlisten er ikke hentet. Prøv igen senere.</string>
+    <string name="explorer_lists_load">Hent lister</string>
+    <string name="explorer_lists_loading">Henter parlister… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">Parlisten fra %1$d børs er ikke på enheden endnu.</item>
+        <item quantity="other">Parlisterne fra %1$d børser er ikke på enheden endnu.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">Henter hele den offentlige liste fra hver børs – den samme for alle. Din søgning bliver på enheden.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">Seneste søgning: %1$s</string>
+    <string name="explorer_recent_clear">Ryd</string>
+    <string name="explorer_recent_clear_a11y">Ryd seneste søgninger</string>
+    <string name="explorer_recent_title">Seneste søgninger</string>
+    <string name="explorer_search_choose_manually">Vælg selv børs og par</string>
+    <string name="explorer_search_empty">Ingen resultater.</string>
+    <string name="explorer_search_hint">Søg efter mønt, par eller børs</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">Skriv navnet eller symbolet på en mønt, f.eks. Bitcoin eller BTC – og vælg så parret.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">Føj til overvågningslisten</string>
+    <string name="explorer_added_to_watchlist">Føjet til overvågningslisten.</string>
+    <string name="explorer_already_in_watchlist">Dette par er allerede på overvågningslisten.</string>
+    <string name="explorer_exchange_missing">Mangler en børs?</string>
+    <string name="explorer_loading_pairs">Henter handelspar…</string>
+    <string name="explorer_no_pair_selected">Vælg et par først.</string>
+    <string name="explorer_no_pairs_yet">Der er endnu ikke hentet par for denne børs.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d par · opdateret %2$s</item>
+        <item quantity="other">%1$d par · opdateret %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">Par</string>
+    <string name="explorer_price_loading">Henter kurs…</string>
+    <string name="explorer_select_exchange_hint">Vælg en børs – dens handelspar hentes automatisk.</string>
+    <string name="explorer_select_placeholder">Vælg venligst</string>
+    <string name="explorer_step_pair">Vælg par</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">Vindere</string>
+    <string name="explorer_filter_losers">Tabere</string>
+    <string name="explorer_filter_volume">Volumen</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">Alle %1$s-par på denne børs</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">%1$d %2$s-par fundet</item>
+        <item quantity="other">%1$d %2$s-par fundet</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">Ingen %1$s-par på denne børs for den valgte kontrakttype. Synkroniser børsen først, eller prøv en anden kontrakttype.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">Føj %1$d par til overvågningslisten</item>
+        <item quantity="other">Føj alle %1$d par til overvågningslisten</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">%1$d tilføjet, %2$d var allerede på overvågningslisten.</item>
+        <item quantity="other">%1$d tilføjet, %2$d var allerede på overvågningslisten.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">%1$d %2$s-par fra %3$s føjes til listen, medmindre det allerede er der.</item>
+        <item quantity="other">Alle %1$d %2$s-par fra %3$s føjes til listen. Par, der allerede er der, springes over.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">Tilføj %1$d par?</item>
+        <item quantity="other">Tilføj %1$d par?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">Skjul liste</string>
+    <string name="explorer_bulk_show_list">Vis liste</string>
+    <string name="explorer_bulk_tap_hint">Tryk på et par for at vælge det ovenfor.</string>
+    <string name="explorer_bulk_title">Flere par på én gang</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">Henter de aktuelle par fra den valgte børs.</string>
+    <string name="explorer_no_pair_list">Ingen valutapar</string>
+    <string name="explorer_sync_sheet_last">Sidst synkroniseret: %1$s</string>
+    <string name="explorer_sync_never">aldrig</string>
+    <string name="explorer_sync_sheet_action">Synkroniser nu</string>
+    <string name="explorer_sync_sheet_title">Opdater valutapar</string>
+    <string name="explorer_field_coin">Basis</string>
+    <string name="explorer_field_contract">Kontrakttype</string>
+    <string name="explorer_field_exchange">Børs</string>
+    <string name="explorer_field_quote">Modvaluta</string>
+    <string name="explorer_contract_spot">Spot</string>
+    <string name="explorer_reload_pairs">Synkroniser</string>
+    <string name="sync_pairs_count">Handelspar: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">Tilføj</string>
+    <string name="dex_added">%1$s er føjet til overvågningslisten.</string>
+    <string name="dex_already">%1$s er allerede på overvågningslisten.</string>
+    <string name="dex_intro">Tokens uden for de store børser, fra decentraliserede børser (Uniswap, PancakeSwap, Raydium …) via DexScreener. Søg efter en token, og tilføj en af dens handelspools – kurser i amerikanske dollar.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">Pools fra %1$s via DexScreener</string>
+    <string name="dex_search_hit_generic">Pools fra decentraliserede børser via DexScreener</string>
+    <string name="dex_liquidity">Likviditet %1$s</string>
+    <string name="dex_no_results">Ingen pools fundet.</string>
+    <string name="dex_search">Søg</string>
+    <string name="dex_search_hint">Tokennavn, symbol eller adresse</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">Alpha-token</string>
+    <string name="asset_kind_token">Token</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">Lav likviditet – ingen alarm</string>
+    <string name="dex_low_liquidity_alarm_hint">Denne pool har under 10.000 USD i likviditet (eller ingen angivelse). Små beløb kan flytte kursen, så her kan der ikke oprettes alarmer. Eksisterende alarmer bevares, men udløses først, når likviditeten stiger igen.</string>
+
+    <string name="explorer_bulk_show_all">Vis alle (%1$d)</string>
+    <string name="dex_token_address_copy">Kopiér tokenadresse</string>
+    <string name="dex_token_address_copied">Tokenadresse kopieret</string>
+    <string name="dex_token_address_label">Tokenadresse, der slutter på %1$s</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">%1$d par blev ikke tilføjet – din overvågningsliste kan højst indeholde %2$s par.</item>
+        <item quantity="other">%1$d par blev ikke tilføjet – din overvågningsliste kan højst indeholde %2$s par.</item>
+    </plurals>
+    <string name="bulk_add_progress">Tilføjer par … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">Føj %1$d nyt par til overvågningslisten</item>
+        <item quantity="other">Føj %1$d nye par til overvågningslisten</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">%1$d nyt, %2$d allerede på overvågningslisten</item>
+        <item quantity="other">%1$d nye, %2$d allerede på overvågningslisten</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">Alle er allerede på overvågningslisten</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">Fjern %1$d par igen?</item>
+        <item quantity="other">Fjern %1$d par igen?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">Par, som du har sat en alarm for i mellemtiden, bliver.</string>
+    <string name="bulk_undo_expired">Fortryd er ikke længere muligt – parrene bliver på overvågningslisten.</string>
+    <string name="explorer_section_spot">Spot</string>
+    <string name="explorer_section_futures">Futures</string>
+    <string name="explorer_section_forex">Forex (referencekurs)</string>
+    <string name="explorer_market_forex">Valuta</string>
+    <string name="explorer_recent_exchanges_title">Senest brugte børser</string>
+    <string name="explorer_all_exchanges_title">Alle børser</string>
+    <string name="explorer_exchanges_title">Børser</string>
+    <string name="explorer_forex_hint">Dagskurs fra Den Europæiske Centralbank, ikke live – ingen alarmer.</string>
+    <string name="explorer_forex_live">Live (børs)</string>
+    <string name="explorer_forex_reference">Referencekurs</string>
+    <string name="explorer_forex_hint_bank">Referencekurs fra en centralbank, ikke live – ingen alarmer.</string>
+    <string name="explorer_source_ecb">Kilde: ECB</string>
+    <string name="explorer_source_nbu">Kilde: Ukraines Nationalbank</string>
+    <string name="explorer_source_nbp">Kilde: Polens Nationalbank</string>
+    <string name="explorer_source_converted">omregnet</string>
+</resources>

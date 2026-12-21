@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Asnjë monedhë e zgjedhur</string>
+    <string name="watch_loading">Po ngarkohet…</string>
+    <string name="watch_error">Bursat nuk arrihen</string>
+    <string name="watch_updated">Në %1$s</string>
+    <string name="watch_refresh">Rifresko</string>
+    <string name="watch_choose">Zgjidh monedhat</string>
+    <string name="watch_notify_channel">Nga telefoni</string>
+    <string name="watch_alarm_channel">Sinjalizime nga telefoni</string>
+    <string name="watch_choose_hint">Monedha: deri në %1$d</string>
+    <string name="watch_complication_label">Çmimi</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s në 24 orë</string>
+    <string name="watch_list_from_phone">Lista nga telefoni</string>
+    <string name="watch_phone_empty">Nuk ka të preferuara në telefon</string>
+    <string name="watch_portfolio">Portofoli</string>
+    <string name="watch_portfolio_today">%1$s sot</string>
+    <string name="a11y_watch_portfolio_hidden">shuma e fshehur</string>
+    <string name="watch_portfolio_off">joaktiv</string>
+    <string name="watch_portfolio_turn_on">aktivizoje në telefon</string>
+    <string name="a11y_watch_outdated">Kursi është i vjetëruar</string>
+    <string name="a11y_watch_no_price_unreachable">pa çmim, %1$s nuk arrihet</string>
+    <string name="a11y_watch_no_price_phone_only">pa çmim, ora nuk mund ta ngarkojë këtë çift</string>
+    <string name="a11y_watch_no_price_via_phone">pa çmim, ora i merr çmimet e %1$s vetëm nga telefoni</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">pa çmim, bursat nuk arrihen tani</string>
+    <string name="watch_no_price_phone">vetëm nga telefoni</string>
+    <string name="watch_no_price_unreachable">nuk arrihet</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">përditësuar së fundi para %1$d minute</item>
+        <item quantity="other">përditësuar së fundi para %1$d minutash</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">përditësuar së fundi para %1$d ore</item>
+        <item quantity="other">përditësuar së fundi para %1$d orësh</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">përditësuar së fundi para %1$d dite</item>
+        <item quantity="other">përditësuar së fundi para %1$d ditësh</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s nuk jep më çmime</string>
+</resources>

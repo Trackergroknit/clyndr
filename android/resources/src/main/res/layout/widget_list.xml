@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Runde Ecken auf allen Android-Versionen: Wurzel mit @android:id/background und Umriss (ab 12 clipToOutline), darunter die eingefärbte Fläche -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_outline"
+    android:clipToOutline="true"
+    tools:targetApi="31">
+
+    <!-- Fläche mit runden Ecken; Farbe und Deckkraft setzt WidgetUpdater.background. Bis dahin (erster Auftritt,
+         z. B. nach dem Neustart) Farbe des Themas «System» hell/dunkel: widget_background_initial -->
+    <ImageView
+        android:id="@+id/widget_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_background_initial"
+        android:importantForAccessibility="no"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:id="@+id/widget_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:baselineAligned="false"
+            android:paddingStart="4dp"
+            android:paddingEnd="0dp"
+            android:paddingBottom="0dp">
+            <!-- Kopfzeile 48 dp (Tippflächen) statt 44 dp + 4 dp Abstand: gleich hoch, Knopf-Symbol gleich gross -->
+
+            <!-- Logo · Titel «Merkliste» links, «Uhrzeit · Dauer» rechtsbündig vor dem Knopf.
+                 Titel und Uhrzeit nie abgeschnitten (ListWidgetHeader wählt, was passt).
+                 Die ganze Fläche öffnet die App. -->
+            <LinearLayout
+                android:id="@+id/widget_header"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:baselineAligned="false">
+
+                <ImageView
+                    android:id="@+id/widget_logo"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/ic_app_logo_orange_dark"
+                    android:contentDescription="@null" />
+
+                <TextView
+                    android:id="@+id/widget_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/tab_watchlist"
+                    android:textColor="@color/widget_initial_text"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- NestedWeights: Widget-Layout (RemoteViews, ohne ConstraintLayout); die Aufteilung geht nur mit verschachtelten Gewichten -->
+                <TextView
+                    tools:ignore="NestedWeights"
+                    android:id="@+id/widget_duration"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="end"
+                    android:maxLines="1"
+                    android:textSize="12sp"
+                    android:fontFeatureSettings="tnum" />
+
+                <!-- Statt «Uhrzeit · Dauer», solange die Aktualisierung aus dem Widget auf den nächsten Versuch wartet:
+                     feste Uhrzeit «Neuer Versuch um 14:32» (ListWidgetRetry) -->
+                <TextView
+                    tools:ignore="NestedWeights"
+                    android:id="@+id/widget_retry_at"
+                    android:visibility="gone"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="end"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:textSize="12sp"
+                    android:fontFeatureSettings="tnum" />
+            </LinearLayout>
+
+            <!-- Im ersten Auftritt (initialLayout) unsichtbar: neben dem Kreisel unten wirkte das stehende Symbol wie eine
+                 zweite Ladeanzeige. INVISIBLE hält die Kopfzeile gleich hoch; jedes Zeichnen setzt es wieder sichtbar
+                 (ListWidgetRenderer.refreshButton) -->
+            <ImageView
+                android:id="@+id/widget_refresh"
+                android:visibility="invisible"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="12dp"
+                android:src="@drawable/ic_widget_refresh"
+                android:tint="@color/widget_initial_text"
+                tools:ignore="UseAppTint"
+                android:contentDescription="@string/action_refresh" />
+
+            <!-- Während des Ladens nach einem Tipp: dasselbe Symbol, dreht sich (WidgetTapSpin) -->
+            <ProgressBar
+                android:id="@+id/widget_refresh_spin"
+                android:visibility="gone"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="12dp"
+                android:indeterminate="true"
+                android:indeterminateDrawable="@drawable/ic_widget_refresh_spin"
+                android:indeterminateDuration="900"
+                android:contentDescription="@string/loading_hint" />
+
+            <!-- Statt des Knopfs während der 15-s-Sperre: zählt selbst herunter (ListWidgetRenderer) -->
+            <Chronometer
+                android:id="@+id/widget_refresh_countdown"
+                android:visibility="gone"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textSize="12sp"
+                android:fontFeatureSettings="tnum" />
+        </LinearLayout>
+
+        <!-- Skelett bis zum ersten Zeichnen: graue Platzhalter-Zeilen und darunter die Ladeanzeige (Kreisel und
+             «Kurse werden geladen…») statt einer leeren Fläche. Die Zeilen teilen sich den Platz, die Ladeanzeige
+             steht immer unten (bei kleiner Höhe werden Zeilen abgeschnitten, nicht sie). Jedes Zeichnen blendet die
+             ganze Gruppe aus (WidgetToolkit.background) und setzt Liste bzw. «Noch keine Paare» sichtbar. Der
+             Screenreader hört nur den Behälter, Zeilen und Ladeanzeige sind ausgenommen -->
+        <LinearLayout
+            android:id="@+id/widget_skeleton"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:importantForAccessibility="yes"
+            android:contentDescription="@string/widget_loading_prices">
+
+            <!-- NestedWeights: nur im ersten Auftritt; die Ladeanzeige bleibt so unten sichtbar -->
+            <LinearLayout
+                tools:ignore="NestedWeights"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:importantForAccessibility="no">
+
+                <include layout="@layout/widget_skeleton_row" />
+
+                <include layout="@layout/widget_skeleton_row" />
+
+                <include layout="@layout/widget_skeleton_row" />
+
+                <include layout="@layout/widget_skeleton_row" />
+            </LinearLayout>
+
+            <include layout="@layout/widget_skeleton_loading" />
+        </LinearLayout>
+
+        <ListView
+            android:id="@+id/widget_list"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:divider="@null"
+            android:dividerHeight="0dp" />
+
+        <TextView
+            android:id="@+id/widget_empty"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textSize="12sp" />
+    </LinearLayout>
+</FrameLayout>

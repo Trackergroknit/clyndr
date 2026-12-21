@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: CSV-Import -->
+    <string name="portfolio_csv_import_action">Импорт CSV</string>
+    <string name="portfolio_csv_import_all_transfer">Все в свой кошелёк</string>
+    <string name="portfolio_csv_import_all_withdrawal">Все уходят из портфеля</string>
+    <string name="portfolio_csv_import_choice_proposed">Предложение: совпадает с %1$s</string>
+    <string name="portfolio_csv_import_choice_transfer">В свой кошелёк (перевод)</string>
+    <string name="portfolio_csv_import_choice_withdrawal">Уходит из портфеля (вывод)</string>
+    <string name="portfolio_csv_import_choose_each">Выбери для каждого вывода, куда он ушёл.</string>
+    <string name="portfolio_csv_import_columns">Распознанные столбцы: %1$s</string>
+    <string name="portfolio_csv_import_duplicate_lines">Уже импортировано: строки %1$s</string>
+    <string name="portfolio_csv_import_confirm">Импортировать (%1$d)</string>
+    <string name="portfolio_csv_import_date_day_first">День/Месяц</string>
+    <string name="portfolio_csv_import_date_month_first">Месяц/День</string>
+    <string name="portfolio_csv_import_date_order">Неоднозначные даты (напр. 03/04/2024) читать как:</string>
+    <string name="portfolio_csv_import_decimal">Неоднозначные числа (напр. %1$s) читать как:</string>
+    <plurals name="portfolio_csv_import_done">
+        <item quantity="one">%d транзакция импортирована</item>
+        <item quantity="few">%d транзакции импортированы</item>
+        <item quantity="many">%d транзакций импортировано</item>
+        <item quantity="other">%d транзакций импортировано</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_duplicates">
+        <item quantity="one">Уже импортировано (пропущено): %d</item>
+        <item quantity="few">Уже импортировано (пропущено): %d</item>
+        <item quantity="many">Уже импортировано (пропущено): %d</item>
+        <item quantity="other">Уже импортировано (пропущено): %d</item>
+    </plurals>
+    <string name="portfolio_csv_import_format">Формат: %1$s</string>
+    <string name="portfolio_csv_import_line">Строка %1$d: %2$s</string>
+    <string name="portfolio_csv_import_loading">Чтение файла и дневных курсов…</string>
+    <string name="portfolio_csv_import_progress">Строка %1$s из %2$s</string>
+    <string name="portfolio_csv_import_saving">Сохранение транзакций…</string>
+    <string name="portfolio_csv_import_missing_fx">Нет дневного курса для строк %1$s – нет цены и комиссии.</string>
+    <string name="portfolio_csv_import_missing_price">В файле нет цены для строк %1$s – импортировано без цены.</string>
+    <string name="portfolio_csv_import_fee_in_price">Две комиссии в строках %1$s: комиссия в фиате включена в цену, комиссия в монете уменьшает полученное или увеличивает отданное количество.</string>
+    <string name="portfolio_csv_import_pending_differs">Строки %1$s: ожидающая и проведённая запись одного пополнения или вывода различаются по количеству – обе импортированы, проверь остаток.</string>
+    <string name="portfolio_csv_import_more">+ ещё %1$d</string>
+    <plurals name="portfolio_csv_import_new">
+        <item quantity="one">%d новая транзакция</item>
+        <item quantity="few">%d новые транзакции</item>
+        <item quantity="many">%d новых транзакций</item>
+        <item quantity="other">%d новых транзакций</item>
+    </plurals>
+    <plurals name="portfolio_csv_import_skipped">
+        <item quantity="one">%d строка пропущена</item>
+        <item quantity="few">%d строки пропущены</item>
+        <item quantity="many">%d строк пропущено</item>
+        <item quantity="other">%d строк пропущено</item>
+    </plurals>
+    <string name="portfolio_csv_import_stable_swaps">Покупки и продажи за стейблкоины (USDT, USDC …) записываются как обмен – стейблкоин появляется в твоих активах.</string>
+    <string name="portfolio_csv_import_transfer_ambiguous">Возможно несколько совпадений – выбери верное или ни одного.</string>
+    <string name="portfolio_csv_import_transfer_loose">Высокая комиссия или позднее поступление – проверь, тот ли это перевод.</string>
+    <string name="portfolio_csv_import_transfer_fee">Комиссия сети: %1$s</string>
+    <string name="portfolio_csv_import_transfer_link">Записать как один перевод</string>
+    <string name="portfolio_csv_import_transfer_stored">Пара из предыдущего импорта</string>
+    <string name="portfolio_csv_import_transfers_hint">Вывод и соответствующий ему депозит той же монеты становятся одним переводом: цена покупки и срок владения сохраняются, разница считается комиссией сети.</string>
+    <string name="portfolio_csv_import_transfers_title">Переводы между твоими счетами</string>
+    <string name="portfolio_csv_import_unreadable">Поддерживаемые транзакции не найдены. Поддерживаются: CSV-выгрузки Relai, Swissquote, Kraken, Binance, Coinbase и Bitpanda.</string>
+    <!-- Datei über 16 MB bzw. über den Zeilen-/Spaltengrenzen; %1$s = Zeilengrenze (200 000) -->
+    <string name="portfolio_csv_import_too_large">Файл слишком большой для импорта (не более 16 МБ и %1$s строк). Экспортируй периоды покороче и импортируй их по очереди.</string>
+    <string name="portfolio_csv_import_failed">Не удалось импортировать – ничего не сохранено. Попробуй ещё раз.</string>
+    <string name="portfolio_csv_import_locked">Импорт невозможен: сохранённые данные сейчас не удаётся прочитать. Перезапусти приложение.</string>
+    <string name="portfolio_csv_import_withdrawals_title">Выводы – куда ушли монеты?</string>
+    <string name="portfolio_csv_import_zone">Время без часового пояса читается как: %1$s</string>
+    <string name="portfolio_csv_import_zone_device">Устройство (%1$s)</string>
+    <string name="portfolio_csv_skip_bad_date">нечитаемая дата</string>
+    <string name="portfolio_csv_skip_bad_number">нечитаемое число</string>
+    <string name="portfolio_csv_skip_fee_exceeds">комиссия ≥ полученного количества</string>
+    <string name="portfolio_csv_skip_internal_move">перемещение между твоими счетами – записывать нечего</string>
+    <string name="portfolio_csv_skip_missing">нет поля</string>
+    <string name="portfolio_csv_skip_ambiguous">несколько сделок в одну секунду, их нельзя разделить – введи вручную</string>
+    <string name="portfolio_csv_skip_not_crypto">не криптовалюта</string>
+    <string name="portfolio_csv_skip_possible_duplicate">возможно, уже импортировано (почти та же сделка) – проверь вручную</string>
+    <string name="portfolio_csv_skip_two_fees">две комиссии в разных единицах – введи обмен вручную</string>
+    <string name="portfolio_csv_skip_unsupported">неподдерживаемый тип</string>
+
+    <!-- Portfolio: Importe ansehen und rückgängig machen -->
+    <string name="portfolio_import_undo">Отменить</string>
+    <plurals name="portfolio_import_undo_confirm">
+        <item quantity="one">Удалить %d транзакцию этого импорта? Ручные записи и другие импорты останутся.</item>
+        <item quantity="few">Удалить %d транзакции этого импорта? Ручные записи и другие импорты останутся.</item>
+        <item quantity="many">Удалить %d транзакций этого импорта? Ручные записи и другие импорты останутся.</item>
+        <item quantity="other">Удалить %d транзакций этого импорта? Ручные записи и другие импорты останутся.</item>
+    </plurals>
+    <string name="portfolio_import_undo_title">Отменить импорт?</string>
+    <plurals name="portfolio_import_undone">
+        <item quantity="one">Удалена %d импортированная транзакция</item>
+        <item quantity="few">Удалены %d импортированные транзакции</item>
+        <item quantity="many">Удалено %d импортированных транзакций</item>
+        <item quantity="other">Удалено %d импортированных транзакций</item>
+    </plurals>
+    <plurals name="portfolio_imports_count">
+        <item quantity="one">%d транзакция</item>
+        <item quantity="few">%d транзакции</item>
+        <item quantity="many">%d транзакций</item>
+        <item quantity="other">%d транзакций</item>
+    </plurals>
+    <string name="portfolio_imports_empty">Нет импортов</string>
+    <string name="portfolio_imports_title">Импорты</string>
+
+    <string name="portfolio_csv_skip_duplicate_txid_different">тот же ID транзакции с другой суммой – проверь вручную</string>
+    <string name="portfolio_csv_skip_staking_unpaired">запись стейкинга без встречной записи – проверь остаток</string>
+    <string name="portfolio_csv_skip_amount_too_small">слишком малое количество – при сохранении станет 0</string>
+    <string name="portfolio_csv_skip_invalid_swap">обмен без корректной полученной монеты или количества</string>
+
+    <!-- CSV-Import: Lesart (Zeitzone, Tag/Monat, Dezimalzeichen) geändert, Datei wird neu gelesen -->
+    <string name="portfolio_csv_import_rereading">Файл читается заново …</string>
+    <!-- CSV-Import-Vorschau: Anzahl Zeilen eines Hinweises (darunter der Satz mit den ersten Zeilennummern) -->
+    <plurals name="portfolio_csv_import_line_count">
+        <item quantity="one">%d строка</item>
+        <item quantity="few">%d строки</item>
+        <item quantity="many">%d строк</item>
+        <item quantity="other">%d строки</item>
+    </plurals>
+    <!-- CSV-Import: Zeitzone des Kurstags, Tageskurse nicht geladen, «Trotzdem importieren» bei Zeilen ohne Tageskurs und die Vermerke in der Notiz -->
+    <string name="portfolio_csv_import_fx_zone">Дневные курсы по календарному дню в: %1$s</string>
+    <string name="portfolio_csv_import_rates_failed">Не удалось загрузить дневные курсы.</string>
+    <string name="portfolio_csv_import_anyway">Всё равно импортировать</string>
+    <string name="portfolio_csv_import_anyway_hint">Без дневного курса цена или комиссия отсутствуют, пока ты их не добавишь. Повтори попытку или всё равно импортируй – эти транзакции получат пометку.</string>
+    <string name="portfolio_csv_note_price_no_rate">Цена без дневного курса</string>
+    <string name="portfolio_csv_note_fee_no_rate">Комиссия без дневного курса</string>
+    <string name="portfolio_csv_import_no_rates_for">Для %1$s нет дневных курсов, поэтому повторная попытка не поможет. Если всё равно импортируешь, у этих транзакций появится заметка.</string>
+    <string name="portfolio_csv_import_blocked_rates">Сначала реши выше, что делать со строками без дневного курса.</string>
+</resources>

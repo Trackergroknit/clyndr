@@ -1,0 +1,618 @@
+{
+ "description": "Coin-Namen, Logos und Alpha-Kennzeichen aus einem vollständigen Abgleich (CoinGecko-Seite, Binance-Symbolliste, Alpha-Liste; Werte zum Teil erfunden) und aus der Ersatzdatei coin_meta.json (Release «data», nur Binance-Listen). Android CoinMetaParityTest, iOS CoinMetaTests. sync = was die Oberfläche danach liest: names[nameKey], map[normalize] (Logo-Adresse; bei Binance gelistete Krypto-Kürzel nehmen das Binance-Logo, CoinGecko füllt nur Lücken: BTC Binance, ETH CoinGecko), AssetKind. listsOnly = nur Binance-Listen (Namen sofort, vor CoinGecko; ohne TradFi-Namen für Spot-Kürzel); publishNames = gespeicherte Namen vs. frische Listen; CoinListsTest/CoinListsTests: Abruf beider Listen ohne CoinGecko und Bilder, Ersatzdatei. mirrorSymbolsOnly = Ersatzdatei nur mit Kürzeln (ohne fullName/logo/tags, leere alpha): ersetzt nie eine Liste mit Namen, ergänzt nur fehlende Kürzel hinten (CoinMeta.mirrorBinance; afterDirect = Abruf mit gespeicherter direkter Liste binanceList).",
+ "geckoPage": [
+  {
+   "id": "bitcoin",
+   "symbol": "btc",
+   "name": "Bitcoin",
+   "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png",
+   "market_cap_rank": 1
+  },
+  {
+   "id": "ethereum",
+   "symbol": "eth",
+   "name": "Ethereum",
+   "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png",
+   "market_cap_rank": 2
+  },
+  {
+   "id": "simon-s-cat",
+   "symbol": "cat",
+   "name": "Simon's Cat",
+   "image": "https://coin-images.coingecko.com/coins/images/39765/large/cat.png",
+   "market_cap_rank": 300
+  },
+  {
+   "id": "broken",
+   "symbol": "",
+   "name": "No symbol",
+   "image": null
+  }
+ ],
+ "binanceList": {
+  "code": "000000",
+  "message": null,
+  "messageDetail": null,
+  "success": true,
+  "data": [
+   {
+    "id": "1",
+    "name": "BTC",
+    "fullName": "Bitcoin (Binance)",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/btc.png",
+    "tags": [
+     "Layer1_Layer2"
+    ],
+    "onlyFutures": false
+   },
+   {
+    "id": "2",
+    "name": "WLD",
+    "fullName": "Worldcoin",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/wld.png",
+    "tags": []
+   },
+   {
+    "id": "3",
+    "name": "NVDAB",
+    "fullName": "NVIDIA bStocks",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/nvda.png",
+    "tags": [
+     "bStocks"
+    ]
+   },
+   {
+    "id": "4",
+    "name": "XAU",
+    "fullName": "Gold",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/xau.png",
+    "onlyFutures": true
+   },
+   {
+    "id": "5",
+    "name": "",
+    "baseAsset": "PEPE",
+    "fullName": "Pepe",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/pepe.png"
+   },
+   "kaputt"
+  ]
+ },
+ "alphaList": {
+  "code": "000000",
+  "message": null,
+  "messageDetail": null,
+  "success": true,
+  "data": [
+   {
+    "tokenId": "T1",
+    "chainId": "56",
+    "contractAddress": "0x0000000000000000000000000000000000000001",
+    "name": "Froggie",
+    "symbol": "FROGGIE​",
+    "iconUrl": "/images/web3-data/public/token/logos/froggie.png",
+    "marketCap": "1000000",
+    "offline": false,
+    "listingCex": false,
+    "alphaId": "ALPHA_1"
+   },
+   {
+    "tokenId": "T2",
+    "chainId": "56",
+    "contractAddress": "0x0000000000000000000000000000000000000002",
+    "name": "Worldcoin Alpha",
+    "symbol": "WLD",
+    "iconUrl": "https://bin.bnbstatic.com/images/wld_alpha.png",
+    "marketCap": 5000000,
+    "offline": false,
+    "listingCex": true,
+    "alphaId": "ALPHA_2"
+   },
+   {
+    "tokenId": "T3",
+    "chainId": "56",
+    "contractAddress": "0x0000000000000000000000000000000000000003",
+    "name": "Old Token",
+    "symbol": "OLDT",
+    "iconUrl": null,
+    "marketCap": null,
+    "offline": true,
+    "listingCex": false,
+    "alphaId": "ALPHA_3"
+   },
+   {
+    "tokenId": "T4",
+    "chainId": "8453",
+    "contractAddress": "0x0000000000000000000000000000000000000004",
+    "name": "Aia",
+    "symbol": "AIA",
+    "iconUrl": "https://bin.bnbstatic.com/images/aia.png",
+    "marketCap": "2500000",
+    "offline": false,
+    "listingCex": false,
+    "alphaId": "ALPHA_4"
+   }
+  ]
+ },
+ "fullSync": {
+  "names": {
+   "BTC": "Bitcoin",
+   "ETH": "Ethereum",
+   "CAT": "Simon's Cat",
+   "WLD": "Worldcoin",
+   "PEPE": "Pepe",
+   "FROGGIE": "Froggie",
+   "AIA": "Aia",
+   "TRADFI:NVDA": "NVIDIA",
+   "TRADFI:XAU": "Gold"
+  },
+  "map": {
+   "BTC": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/btc.png",
+   "ETH": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png",
+   "WLD": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/wld.png",
+   "FROGGIE": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/froggie.png",
+   "AIA": "https://bin.bnbstatic.com/images/aia.png",
+   "TRADFI:NVDA": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/nvda.png"
+  },
+  "alpha": [
+   "AIA",
+   "FROGGIE"
+  ],
+  "kinds": [
+   {
+    "exchangeKey": "BinanceFutures",
+    "base": "FROGGIE",
+    "tradFi": false,
+    "expected": "ALPHA"
+   },
+   {
+    "exchangeKey": "BinanceFutures",
+    "base": "1000AIA",
+    "tradFi": false,
+    "expected": "ALPHA"
+   },
+   {
+    "exchangeKey": "Binance",
+    "base": "AIA",
+    "tradFi": false,
+    "expected": "TOKEN"
+   },
+   {
+    "exchangeKey": "BinanceFutures",
+    "base": "WLD",
+    "tradFi": false,
+    "expected": "TOKEN"
+   },
+   {
+    "exchangeKey": "BinanceFutures",
+    "base": "NVDA",
+    "tradFi": true,
+    "expected": "TRADFI"
+   }
+  ]
+ },
+ "coinMeta": {
+  "v": 1,
+  "generated": 1760400000000,
+  "source": "Binance public lists",
+  "binance": [
+   {
+    "fullName": "Bitcoin (Binance)",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/btc.png",
+    "tags": [
+     "Layer1_Layer2"
+    ],
+    "onlyFutures": false,
+    "name": "BTC"
+   },
+   {
+    "fullName": "Worldcoin",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/wld.png",
+    "tags": [],
+    "name": "WLD"
+   },
+   {
+    "fullName": "NVIDIA bStocks",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/nvda.png",
+    "tags": [
+     "bStocks"
+    ],
+    "name": "NVDAB"
+   },
+   {
+    "fullName": "Gold",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/xau.png",
+    "onlyFutures": true,
+    "name": "XAU"
+   },
+   {
+    "fullName": "Pepe",
+    "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/pepe.png",
+    "name": "PEPE"
+   }
+  ],
+  "alpha": [
+   {
+    "symbol": "FROGGIE​",
+    "name": "Froggie",
+    "iconUrl": "/images/web3-data/public/token/logos/froggie.png",
+    "chainId": "56",
+    "contractAddress": "0x0000000000000000000000000000000000000001",
+    "marketCap": "1000000",
+    "offline": false,
+    "listingCex": false
+   },
+   {
+    "symbol": "WLD",
+    "name": "Worldcoin Alpha",
+    "iconUrl": "https://bin.bnbstatic.com/images/wld_alpha.png",
+    "chainId": "56",
+    "contractAddress": "0x0000000000000000000000000000000000000002",
+    "marketCap": 5000000,
+    "offline": false,
+    "listingCex": true
+   },
+   {
+    "symbol": "AIA",
+    "name": "Aia",
+    "iconUrl": "https://bin.bnbstatic.com/images/aia.png",
+    "chainId": "8453",
+    "contractAddress": "0x0000000000000000000000000000000000000004",
+    "marketCap": "2500000",
+    "offline": false,
+    "listingCex": false
+   }
+  ]
+ },
+ "metaOnly": {
+  "names": {
+   "BTC": "Bitcoin (Binance)",
+   "WLD": "Worldcoin",
+   "PEPE": "Pepe",
+   "FROGGIE": "Froggie",
+   "AIA": "Aia",
+   "TRADFI:NVDA": "NVIDIA"
+  },
+  "map": {
+   "BTC": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/btc.png",
+   "FROGGIE": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/froggie.png"
+  },
+  "alpha": [
+   "AIA",
+   "FROGGIE"
+  ],
+  "generated": 1760400000000
+ },
+ "invalidMeta": [
+  null,
+  "",
+  "kein json",
+  "[]",
+  "{\"v\":2,\"generated\":1,\"binance\":[{\"name\":\"BTC\"}]}",
+  "{\"v\":1,\"generated\":1,\"binance\":[],\"alpha\":[]}",
+  "{\"v\":1,\"generated\":1}"
+ ],
+ "usable": [
+  {
+   "generated": 1760400000000,
+   "now": 1760400001000,
+   "expected": true
+  },
+  {
+   "generated": 1760400000000,
+   "now": 1761609599999,
+   "expected": true
+  },
+  {
+   "generated": 1760400000000,
+   "now": 1761609600000,
+   "expected": false
+  },
+  {
+   "generated": 1760400000000,
+   "now": 1760399760000,
+   "expected": true
+  },
+  {
+   "generated": 1760400000000,
+   "now": 1760399640000,
+   "expected": false
+  },
+  {
+   "generated": 0,
+   "now": 1760400000000,
+   "expected": false
+  }
+ ],
+ "needed": [
+  {
+   "directOk": false,
+   "lastDirectAt": 1760400000000,
+   "now": 1760400000001,
+   "expected": true
+  },
+  {
+   "directOk": true,
+   "lastDirectAt": 1760400000000,
+   "now": 1760400000001,
+   "expected": false
+  },
+  {
+   "directOk": true,
+   "lastDirectAt": 1760400000000,
+   "now": 1760572800000,
+   "expected": true
+  },
+  {
+   "directOk": true,
+   "lastDirectAt": 0,
+   "now": 1760400000000,
+   "expected": true
+  }
+ ],
+ "listsOnly": {
+  "names": {
+   "BTC": "Bitcoin (Binance)",
+   "WLD": "Worldcoin",
+   "PEPE": "Pepe",
+   "FROGGIE": "Froggie",
+   "AIA": "Aia",
+   "TRADFI:NVDA": "NVIDIA",
+   "TRADFI:XAU": "Gold"
+  },
+  "absent": [
+   "TRADFI:BTC",
+   "TRADFI:WLD",
+   "TRADFI:PEPE",
+   "ETH"
+  ],
+  "alpha": [
+   "AIA",
+   "FROGGIE"
+  ]
+ },
+ "publishNames": [
+  {
+   "known": {
+    "BTC": "Bitcoin"
+   },
+   "snapshot": false,
+   "lists": {
+    "BTC": "Bitcoin (Binance)",
+    "WLD": "Worldcoin"
+   },
+   "expected": {
+    "BTC": "Bitcoin",
+    "WLD": "Worldcoin"
+   }
+  },
+  {
+   "known": {
+    "BTC": "Bitcoin old",
+    "OLD": "Old"
+   },
+   "snapshot": true,
+   "lists": {
+    "BTC": "Bitcoin (Binance)"
+   },
+   "expected": {
+    "BTC": "Bitcoin (Binance)",
+    "OLD": "Old"
+   }
+  },
+  {
+   "known": {},
+   "snapshot": false,
+   "lists": {
+    "WLD": "Worldcoin"
+   },
+   "expected": {
+    "WLD": "Worldcoin"
+   }
+  }
+ ],
+ "mirrorSymbolsOnly": {
+  "coinMeta": {
+   "v": 1,
+   "generated": 1760400000000,
+   "binance": [
+    {
+     "name": "BTC"
+    },
+    {
+     "name": "ETH"
+    },
+    {
+     "name": "WLD"
+    },
+    {
+     "name": "SOL"
+    }
+   ],
+   "alpha": []
+  },
+  "afterDirect": {
+   "names": [
+    "BTC",
+    "WLD",
+    "NVDAB",
+    "XAU",
+    "PEPE",
+    "ETH",
+    "SOL"
+   ],
+   "fullNames": {
+    "BTC": "Bitcoin (Binance)",
+    "WLD": "Worldcoin",
+    "PEPE": "Pepe"
+   },
+   "logos": {
+    "WLD": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/wld.png"
+   },
+   "withoutNames": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "merge": [
+   {
+    "case": "Kürzel-Liste ergänzt nur fehlende Kürzel",
+    "mirror": [
+     {
+      "name": "btc"
+     },
+     {
+      "name": "ETH"
+     }
+    ],
+    "saved": [
+     {
+      "name": "BTC",
+      "fullName": "Bitcoin",
+      "logo": "https://bin.bnbstatic.com/b.png",
+      "tags": [
+       "Layer1_Layer2"
+      ]
+     },
+     {
+      "name": "CAT",
+      "fullName": "Simon's Cat",
+      "onlyFutures": true
+     }
+    ],
+    "expected": [
+     {
+      "name": "BTC",
+      "fullName": "Bitcoin",
+      "logo": "https://bin.bnbstatic.com/b.png",
+      "tags": [
+       "Layer1_Layer2"
+      ]
+     },
+     {
+      "name": "CAT",
+      "fullName": "Simon's Cat",
+      "onlyFutures": true
+     },
+     {
+      "name": "ETH"
+     }
+    ]
+   },
+   {
+    "case": "gespeicherte Liste ohne Namen: Ersatzdatei gilt ganz",
+    "mirror": [
+     {
+      "name": "BTC"
+     },
+     {
+      "name": "ETH"
+     }
+    ],
+    "saved": [
+     {
+      "name": "BTC",
+      "logo": "https://bin.bnbstatic.com/b.png"
+     }
+    ],
+    "expected": [
+     {
+      "name": "BTC"
+     },
+     {
+      "name": "ETH"
+     }
+    ]
+   },
+   {
+    "case": "Ersatzdatei mit Namen: gilt ganz",
+    "mirror": [
+     {
+      "name": "ETH",
+      "fullName": "Ethereum"
+     }
+    ],
+    "saved": [
+     {
+      "name": "BTC",
+      "fullName": "Bitcoin",
+      "logo": "https://bin.bnbstatic.com/b.png",
+      "tags": [
+       "Layer1_Layer2"
+      ]
+     }
+    ],
+    "expected": [
+     {
+      "name": "ETH",
+      "fullName": "Ethereum"
+     }
+    ]
+   },
+   {
+    "case": "nichts gespeichert",
+    "mirror": [
+     {
+      "name": "ETH"
+     }
+    ],
+    "saved": [],
+    "expected": [
+     {
+      "name": "ETH"
+     }
+    ]
+   },
+   {
+    "case": "leerer Name zählt nicht",
+    "mirror": [
+     {
+      "name": "ETH",
+      "fullName": "  "
+     },
+     {
+      "name": "BTC"
+     }
+    ],
+    "saved": [
+     {
+      "name": "BTC",
+      "fullName": "Bitcoin",
+      "logo": "https://bin.bnbstatic.com/b.png",
+      "tags": [
+       "Layer1_Layer2"
+      ]
+     }
+    ],
+    "expected": [
+     {
+      "name": "BTC",
+      "fullName": "Bitcoin",
+      "logo": "https://bin.bnbstatic.com/b.png",
+      "tags": [
+       "Layer1_Layer2"
+      ]
+     },
+     {
+      "name": "ETH",
+      "fullName": "  "
+     }
+    ]
+   }
+  ]
+ },
+ "alternatesBinance": {"data": [{"name": "1000CHEEMS", "fullName": "1000*cheems.pet", "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/20250209/cheems.png"}, {"name": "AIXBT", "fullName": "aixbt by Virtuals", "logo": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/20250110/aixbt.png"}, {"name": "CAT", "fullName": "Caterpillar", "logo": "https://bin.bnbstatic.com/image/cat-futures.png", "onlyFutures": true}, {"name": "NVDAB", "fullName": "NVIDIA bStocks", "logo": "https://bin.bnbstatic.com/image/nvdab.png", "tags": ["bStocks"]}, {"name": "1000CAT", "fullName": "1000*Simons Cat", "logo": "https://bin.bnbstatic.com/image/1000cat.png"}, {"name": "BAD", "logo": "http://example.com/bad.png"}]},
+ "alternatesAlpha": {"code": "000000", "data": [{"symbol": "AIXBT", "name": "aixbt", "iconUrl": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/aixbt.png", "marketCap": "1"}, {"symbol": "Mog", "name": "Mog Coin", "iconUrl": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/mog.png", "marketCap": "40918147"}, {"symbol": "AIOT", "name": "OKZOO", "iconUrl": "/images/web3-data/public/token/logos/aiot.png", "marketCap": "26877014"}, {"symbol": "AIN", "name": "AI Network", "iconUrl": "https://static.example.com/ain.png", "marketCap": "5"}, {"symbol": "CHEEMS", "name": "Cheems copy", "iconUrl": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/20250209/cheems.png", "marketCap": "2"}]},
+ "alternates": {
+  "description": "CoinMeta.alternates: Ersatz-Adressen je Kürzel (normalize) für den Sammel-Abruf, wenn das Bild der Zuordnung scheitert: erst die Binance-Symbolliste ohne Futures-only- und bStocks-Einträge (CAT Caterpillar, NVDAB fallen weg), dann die Alpha-Liste («Mog» für 1000000MOG, relative iconUrl wird bin.bnbstatic.com); nur freigegebene Adressen (AIN mit fremdem Host fällt weg, BAD ohne HTTPS), ohne Doppelte (CHEEMS).",
+  "expected": {"CHEEMS": ["https://bin.bnbstatic.com/image/admin_mgs_image_upload/20250209/cheems.png"], "AIXBT": ["https://bin.bnbstatic.com/image/admin_mgs_image_upload/20250110/aixbt.png", "https://bin.bnbstatic.com/images/web3-data/public/token/logos/aixbt.png"], "CAT": ["https://bin.bnbstatic.com/image/1000cat.png"], "MOG": ["https://bin.bnbstatic.com/images/web3-data/public/token/logos/mog.png"], "AIOT": ["https://bin.bnbstatic.com/images/web3-data/public/token/logos/aiot.png"]}
+ },
+ "binanceFirst": {
+  "description": "CoinMeta.binanceFirst(binanceList): Logos der bei Binance gelisteten Krypto-Kürzel (Spot, keine bStocks, nicht nur Futures), Schlüssel normalize — sie laden vor den Seiten der Rangliste und gehen in merge allen anderen Quellen vor. NVDAB (bStocks) und XAU (nur Futures) fehlen, «kaputt» fällt weg.",
+  "expected": {
+   "BTC": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/btc.png",
+   "WLD": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/wld.png",
+   "PEPE": "https://bin.bnbstatic.com/image/admin_mgs_image_upload/pepe.png"
+  }
+ }
+}

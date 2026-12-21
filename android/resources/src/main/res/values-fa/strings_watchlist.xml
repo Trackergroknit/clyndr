@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">به‌روز · %1$s</string>
+    <string name="watchlist_empty_title">هنوز جفتی نیست</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d از %2$d بدون قیمت</item>
+        <item quantity="other">%1$d از %2$d بدون قیمت</item>
+    </plurals>
+    <string name="watchlist_live_a11y">قیمت‌های زنده فعال است</string>
+    <string name="watchlist_offline_since">اتصال برقرار نیست · آخرین به‌روزرسانی %1$s</string>
+    <string name="watchlist_pull_to_refresh">برای به‌روزرسانی به پایین بکش</string>
+    <string name="watchlist_refresh_report">آخرین تازه‌سازی</string>
+    <string name="watchlist_symbols_legend">توضیح نمادها</string>
+    <string name="watchlist_symbols_legend_alarms">هشدارهای فعال و تعداد آن‌ها</string>
+    <string name="watchlist_symbols_legend_warning">قیمت قدیمی است یا صرافی در دسترس نیست</string>
+    <string name="watchlist_refresh_report_empty">هنوز جزئیاتی نیست: هنوز هیچ تازه‌سازی کاملی انجام نشده است. روی تازه‌سازی بزن و صبر کن تا نشانگر چرخان متوقف شود.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">%1$d از %2$d قدیمی</item>
+        <item quantity="other">%1$d از %2$d قدیمی</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">همهٔ جفت‌های اینجا غیرفعال‌اند</string>
+    <string name="watchlist_status_exchange_prices">قیمت‌های صرافی‌های تو · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">قیمت صرافی‌ها · %1$s</string>
+    <string name="watchlist_status_group_empty">جفتی در این گروه نیست</string>
+    <string name="watchlist_status_none_traded">اینجا جفتی معامله نمی‌شود</string>
+    <string name="watchlist_updated">به‌روزرسانی: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d نزولی</item>
+        <item quantity="other">%1$d نزولی</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d بدون مقدار ۲۴س</item>
+        <item quantity="other">%1$d بدون مقدار ۲۴س</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d بدون مقدار امروز</item>
+        <item quantity="other">%1$d بدون مقدار امروز</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d صعودی</item>
+        <item quantity="other">%1$d صعودی</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · غیرفعال</string>
+    <string name="watchlist_row_outdated">%1$s · قدیمی</string>
+    <string name="watchlist_row_outdated_age">قدیمی · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">قیمت از %1$s بدون تغییر</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s در دسترس نیست</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">به انتها</string>
+    <string name="watchlist_jump_start">به ابتدا</string>
+    <string name="watchlist_search_close">بستن جستجو</string>
+    <string name="watchlist_search_empty">نتیجه‌ای برای «%1$s» یافت نشد</string>
+    <string name="watchlist_search_hint">جستجوی جفت، نام یا صرافی</string>
+    <string name="watchlist_search_open">جستجو</string>
+    <string name="watchlist_sort_ascending">صعودی</string>
+    <string name="watchlist_sort_descending">نزولی</string>
+    <string name="watchlist_sort_hint">جفت را نگه دار و بکش یا از دستگیره استفاده کن. علاقه‌مندی‌ها بالا می‌مانند.</string>
+    <string name="watchlist_sort_name">نام</string>
+    <string name="watchlist_sort_own">ترتیب خودت</string>
+    <string name="watchlist_sort_price">قیمت</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">پاک کردن واچ‌لیست</string>
+    <string name="watchlist_clear_confirm">همه جفت‌ها از واچ‌لیست حذف شوند؟ هشدارهایشان نیز حذف می‌شود.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">%1$d غیرفعال</item>
+        <item quantity="other">%1$d غیرفعال</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">حذف</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">%1$d جفت که دیگر در صرافی خود معامله نمی‌شوند حذف شوند؟ هشدارهایشان نیز حذف می‌شود.</item>
+        <item quantity="other">%1$d جفت که دیگر در صرافی خود معامله نمی‌شوند حذف شوند؟ هشدارهایشان نیز حذف می‌شود.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">حذف جفت‌های بدون معامله (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">حذف جفت‌های بدون معامله</string>
+    <string name="watchlist_removed">%1$s حذف شد</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">%1$d جفت حذف شد</item>
+        <item quantity="other">%1$d جفت حذف شد</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">%1$d جفت بدون معامله حذف شد</item>
+        <item quantity="other">%1$d جفت بدون معامله حذف شد</item>
+    </plurals>
+    <string name="watchlist_select">انتخاب</string>
+    <string name="watchlist_select_all">انتخاب همه</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">%1$d انتخاب‌شده</item>
+        <item quantity="other">%1$d انتخاب‌شده</item>
+    </plurals>
+    <string name="watchlist_show_all">نمایش همه</string>
+    <string name="watchlist_show_only_disabled">فقط غیرفعال‌ها را نشان بده</string>
+    <string name="watchlist_show_only_stale">فقط قدیمی‌ها را نشان بده</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">هشدارها (%1$d)</item>
+        <item quantity="other">هشدارها (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">هنوز علاقه‌مندی‌ای نیست. یک جفت را به راست بکش یا آن را باز کن و «علاقه‌مندی» را بزن.</string>
+    <string name="watchlist_group_empty_hint">برای انتخاب جفت‌های یک گروه، آن را لمس طولانی کن.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">گروه‌هایت اینجا نمایش داده می‌شوند</string>
+    <string name="watchlist_notification">اعلان قیمت</string>
+    <string name="watchlist_tts">خواندن قیمت</string>
+    <string name="watchlist_tts_speech_on">خواندن صوتی روشن است. می‌توانی آن را اینجا تغییر دهی: تنظیمات › هشدارها › خروجی صوتی.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">افزودن به‌عنوان ابزارک</string>
+    <string name="watch_action_alarm">هشدار</string>
+    <string name="watch_action_favorite">علاقه‌مندی</string>
+    <string name="watch_action_why">چه چیزی همراه آن حرکت می‌کند؟</string>
+    <string name="watch_action_change_exchange">تغییر صرافی</string>
+    <string name="watch_action_why_short">چه همراهش حرکت می‌کند؟</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">غیرفعال کردن</string>
+    <string name="watch_disable_hint">بدون درخواست، بدون اعلان</string>
+    <string name="watch_disabled">غیرفعال</string>
+    <string name="watch_disabled_banner">%1$s غیرفعال شد</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">هشدارها باقی می‌مانند – آستانه‌ها را بررسی کن</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">ویرایش جفت</string>
+    <string name="watch_enable">فعال کردن</string>
+    <string name="watch_enable_hint">قیمت‌ها و اعلان‌ها دوباره فعال</string>
+    <string name="watch_enabled_banner">%1$s فعال شد</string>
+    <string name="watch_error_offline">اتصال برقرار نیست</string>
+    <string name="watch_gesture_hint_short">برای انتخاب نگه دار · به چپ بکش برای حذف · به راست برای محبوب</string>
+    <string name="watch_hint_tap_why">برای هشدارها و «چه چیزی همراه آن حرکت می‌کند؟» روی یک ردیف ضربه بزنید</string>
+    <string name="watch_not_traded">دیگر در این صرافی معامله نمی‌شود</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">در واچ‌لیست نیست</string>
+    <string name="watch_price_mid">قیمت میانه (وگرنه mark)</string>
+    <string name="watch_row_source_both">تغییر و نمودار: %1$s</string>
+    <string name="watch_row_source_change">تغییر: %1$s</string>
+    <string name="watch_row_source_chart">نمودار: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s اکنون در واچ‌لیست توست</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s اکنون در واچ‌لیست توست</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">افزودن به علاقه‌مندی‌ها</string>
+    <string name="favorite_added">%1$s به علاقه‌مندی‌ها اضافه شد</string>
+    <string name="favorite_remove">حذف از علاقه‌مندی‌ها</string>
+    <string name="favorite_removed">%1$s از علاقه‌مندی‌ها حذف شد</string>
+    <string name="hint_favorites_list">نکته: یک ردیف را به راست بکش تا محبوب شود – محبوب‌ها بالا می‌مانند.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">گروه جدید</string>
+    <string name="group_all">همه</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">توکن‌های Alpha</string>
+    <string name="group_delete">حذف گروه</string>
+    <string name="group_delete_confirm">جفت‌ها در واچ‌لیستت باقی می‌مانند.</string>
+    <string name="group_done">تمام</string>
+    <string name="group_edit_title">ویرایش گروه</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">علاقه‌مندی‌ها</string>
+    <string name="group_in_other">در %1$s</string>
+    <string name="group_name">نام گروه</string>
+    <string name="group_new">گروه جدید…</string>
+    <string name="group_next">بعدی</string>
+    <string name="group_none">بدون گروه</string>
+    <string name="group_rename">تغییر نام</string>
+    <string name="group_search_hint">جستجوی جفت، نام یا صرافی</string>
+    <string name="group_target">در گروه</string>
+    <string name="group_title">گروه</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">توکن‌ها</string>
+    <string name="group_value">گروه: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">افزودن یادداشت</string>
+    <string name="note_edit">ویرایش یادداشت</string>
+    <string name="note_hint">مثلاً ورود در 0.42، هدف 0.60</string>
+    <string name="note_remove">حذف</string>
+    <string name="note_title">یادداشت</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">برای جابه‌جایی بکش</string>
+    <string name="sort_move_bottom">به انتهای فهرست</string>
+    <string name="sort_move_down">پایین</string>
+    <string name="sort_move_top">به بالای فهرست</string>
+    <string name="sort_move_up">بالا</string>
+
+    <string name="watchlist_first_alarm_title">اولین هشدار را تنظیم کن</string>
+    <string name="watchlist_first_alarm_text">وقتی قیمت به حد تو رسید، باخبر شو – وقتی برنامه بسته است، Android به‌طور نامنظم بررسی می‌کند.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">قیمت mark (بدون قیمت میانه)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">قیمت ساعتی</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">اولین هشدار را تنظیم کن – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">تازه‌سازی (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · متوقف تا %2$s</string>
+
+    <string name="watchlist_refresh_just_done">همین الان به‌روز شد · %1$d ثانیه پیش</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">آخرین معامله %1$s</string>
+
+    <string name="change_candle_source_hint">محاسبه‌شده از شمع‌های %1$s – خود صرافی این مقدار را ارائه نمی‌دهد.</string>
+    <string name="change_candle_source_action">نمایش منبع تغییر</string>
+
+    <string name="watchlist_sort_by_coin">مرتب‌سازی بر اساس کوین</string>
+    <string name="watchlist_sort_by_exchange">مرتب‌سازی بر اساس صرافی</string>
+    <string name="watchlist_limit_reached">واچ‌لیستت حداکثر می‌تواند %1$s جفت داشته باشد.</string>
+    <string name="watch_price_reference">نرخ مرجع، روزانه</string>
+    <string name="watch_price_reference_weekly">نرخ مرجع، هفتگی</string>
+    <string name="watch_price_daily">روزانه</string>
+    <string name="watch_price_weekly">هفتگی</string>
+    <string name="watchlist_compare">مقایسه</string>
+    <string name="watchlist_compare_hint">برای مقایسه ۲ تا ۴ جفت را انتخاب کن.</string>
+    <string name="compare_title">مقایسه</string>
+    <string name="compare_basis">خط‌ها درصد تغییر از ابتدای دوره را نشان می‌دهند.</string>
+    <string name="compare_from_high">نسبت به سقف ۳۰ روزه</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">%1$d جفت برنگشت – واچ‌لیست پر است</item>
+        <item quantity="other">%1$d جفت برنگشت – واچ‌لیست پر است</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">واچ‌لیست همراه با هشدارها فعلاً ذخیره نمی‌شود. این تغییر و تغییرهای بعدی با بستن برنامه از بین می‌روند. باز هم تغییر می‌دهی؟</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">باز هم تغییر بده</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">%1$d جفت</item>
+        <item quantity="other">%1$d جفت</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">%2$d از %1$d جفت</item>
+        <item quantity="other">%2$d از %1$d جفت</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">%1$d جای خالی مانده</item>
+        <item quantity="other">%1$d جای خالی مانده</item>
+    </plurals>
+    <string name="watchlist_footer_full">واچ‌لیست پر است</string>
+    <string name="watchlist_logos_loading">در حال بارگیری لوگوها…</string>
+    <string name="watchlist_logos_loading_percent">در حال بارگیری لوگوها · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">%1$d ارز بدون لوگو</item>
+        <item quantity="other">%1$d ارز بدون لوگو</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">بستن اعلان</string>
+    <string name="watchlist_missing_logos_explain">برای این ارزها لوگویی در دسترس نیست. برنامه حروف اول آن‌ها را نشان می‌دهد.</string>
+    <string name="watchlist_missing_logos_pending">هنوز بارگیری نشده</string>
+    <string name="watchlist_missing_logos_explain_pending">لوگوهایی که «هنوز بارگیری نشده» علامت خورده‌اند با همگام‌سازی بعدی می‌آیند، برخی فقط با Wi-Fi. برای سایر کوین‌ها لوگویی موجود نیست. برنامه حروف اول آن‌ها را نشان می‌دهد.</string>
+    <string name="exchange_retiring_notice">از %2$s، %1$s دیگر قیمت عمومی ارائه نخواهد داد. برای این ارزها صرافی دیگری انتخاب کن.</string>
+    <string name="exchange_retiring_reason">از %2$s، %1$s دیگر قیمت ارائه نخواهد داد</string>
+    <string name="exchange_retired_since">از %2$s، %1$s دیگر قیمت ارائه نمی‌دهد</string>
+    <string name="exchange_retired_alarms">از %2$s، %1$s دیگر قیمت ارائه نمی‌دهد – هشدارهای این جفت دیگر چیزی را بررسی نمی‌کنند</string>
+    <string name="exchange_retired_short">%1$s دیگر قیمت ارائه نمی‌دهد</string>
+    <string name="exchange_retired_notice">از %2$s، %1$s دیگر قیمت عمومی ارائه نمی‌دهد. برای این ارزها صرافی دیگری انتخاب کن.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alarm-Übersicht: warum Portfolio-Alarme gerade nicht prüfen -->
+    <!-- %1$s = Coins, z. B. «PEPE, WIF» -->
+    <string name="portfolio_alarms_paused_price">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ไม่มีราคาปัจจุบันของ %1$s</string>
+    <string name="portfolio_alarms_paused_price_generic">หยุดสัญญาณเตือนพอร์ตชั่วคราว: เหรียญบางตัวไม่มีราคาปัจจุบัน</string>
+    <string name="portfolio_alarms_paused_addresses">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ยังไม่ได้โหลดยอดคงเหลือของที่อยู่ที่ติดตาม</string>
+    <!-- Nicht bestätigte Token-Guthaben (%1$s = Adressnamen), seit über 24 h scheiternde Adressen -->
+    <string name="portfolio_alarms_paused_tokens">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ยอดคงเหลือโทเค็นของ %1$s ล้าสมัยบางส่วน</string>
+    <string name="portfolio_alarms_paused_tokens_generic">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ยอดคงเหลือโทเค็นของที่อยู่ที่ติดตามล้าสมัยบางส่วน</string>
+    <string name="portfolio_alarms_paused_unverified">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ราคาของ %1$s ยังไม่ตรวจสอบ</string>
+    <string name="portfolio_alarms_paused_unverified_generic">หยุดสัญญาณเตือนพอร์ตชั่วคราว: ราคาของบางเหรียญยังไม่ตรวจสอบ</string>
+    <string name="portfolio_alarms_address_failing">สัญญาณเตือนพอร์ตตรวจสอบโดยไม่รวม %1$s: ไม่ได้โหลดยอดคงเหลือมานานกว่า 24 ชั่วโมง</string>
+    <string name="portfolio_alarms_address_failing_generic">สัญญาณเตือนพอร์ตตรวจสอบโดยไม่รวมที่อยู่ที่โหลดยอดคงเหลือไม่ได้มานานกว่า 24 ชั่วโมง</string>
+    <!-- Statuszeile einer Adresse und gescheitertes «Rückgängig» nach «Adresse entfernen» -->
+    <string name="portfolio_address_tokens_partly_stale">โทเค็นล้าสมัยบางส่วน</string>
+    <string name="portfolio_address_zero_unconfirmed">0 ยังไม่ได้รับการยืนยัน</string>
+    <string name="portfolio_address_restore_failed">กู้คืนที่อยู่ไม่ได้ – เพิ่มใหม่อีกครั้งหากจำเป็น</string>
+    <string name="portfolio_address_remove_failed">ไม่สามารถลบที่อยู่ได้ – โปรดลองอีกครั้ง</string>
+</resources>

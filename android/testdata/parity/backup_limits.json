@@ -1,0 +1,1036 @@
+{
+  "description": "Grenzen beim Wiederherstellen von Merkliste und Paar-Alarmen aus einer Sicherung: Android BackupRestoreLimits.kt + BackupWatchlistCodec.jsonToWatch, iOS BackupRestoreLimits.swift + BackupManager.jsonToWatch. «kept» = Paar wird übernommen; Basis/Quote nur aus Buchstaben/Ziffern jeder Schrift und «. _ -» (ausser DexScreener: dort nur die Länge); «group»/«note» = gespeicherter Wert (null = keiner). Längen in Unicode-Codepunkten (Kennungen) bzw. sichtbaren Zeichen (Gruppe, Notiz). «limitCases»: ganze Merkliste der Sicherung lesen, bereinigen und begrenzen (Android BackupWatchlistCodec.readWatchlist, iOS BackupManager.restoredWatchlist); Paare mit Ids 1…«pairs» (Basis «B<id>», Kennung «B<id>USDT»), «invalidPairIds» = Kennung mit Leerzeichen, «duplicates» = [id, gleiches Paar wie id], «alarms» = [Paar-Id, Anzahl] mit fortlaufenden Alarm-Ids; erwartet behaltene und wegen der Grenzen weggelassene Paare und Alarme. «exchangeNames»: Börsenname eines Paars nach dem Lesen (Android BackupWatchlistCodec.catalogueName, iOS BackupManager.catalogueName, beide in readWatchlist bzw. restoredWatchlist angewendet): bekannte Börse («key») → Name aus dem Börsenkatalog, gleich was in der Datei steht («name»); unbekannte Börse → Name aus der Datei.",
+  "limits": {
+    "maxExchangeKey": 64,
+    "maxExchangeName": 60,
+    "maxAsset": 30,
+    "maxPairId": 128,
+    "maxPairs": 2000,
+    "maxAlarmsPerPair": 10,
+    "groupNameMax": 24,
+    "noteMax": 120
+  },
+  "watches": [
+    {
+      "description": "gewöhnliches Paar",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "ohne Paar-Kennung",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": null,
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "DexScreener «chain/adresse»",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "DexScreener",
+        "exchangeName": "DexScreener",
+        "baseAsset": "BONK",
+        "quoteAsset": "SOL",
+        "contractType": "NONE",
+        "pairId": "solana/7qbRF6YsyGuLUVs6Y1q64bdVrfe4ZcUUz1JRdoVNUJnm",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Bitfinex mit Doppelpunkt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Bitfinex",
+        "exchangeName": "Bitfinex",
+        "baseAsset": "TESTBTC",
+        "quoteAsset": "TESTUSD",
+        "contractType": "NONE",
+        "pairId": "tTESTBTC:TESTUSD",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Coinbase mit Bindestrich",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Coinbase",
+        "exchangeName": "Coinbase",
+        "baseAsset": "BTC",
+        "quoteAsset": "USD",
+        "contractType": "NONE",
+        "pairId": "BTC-USD",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kraken mit Schrägstrich",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Kraken",
+        "exchangeName": "Kraken",
+        "baseAsset": "BTC",
+        "quoteAsset": "USD",
+        "contractType": "NONE",
+        "pairId": "XBT/USD",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Binance Coin-M mit Punkt und Unterstrich",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "BinanceFutures",
+        "exchangeName": "Binance Futures",
+        "baseAsset": "BTC",
+        "quoteAsset": "USD",
+        "contractType": "PERPETUAL",
+        "pairId": "2:BTCUSD_PERP",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Latoken: zwei UUIDs (73 Zeichen)",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Latoken",
+        "exchangeName": "LATOKEN",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "92151d82-df98-4d88-9a4d-284fa9eca49f/0c3a106d-bde3-4c13-a26e-3fd2394529e5",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Coin mit chinesischem Namen",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "币安人生",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "币安人生USDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung mit Leerzeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTC USDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung mit «@» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Hyperliquid",
+        "exchangeName": "Hyperliquid",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDC",
+        "contractType": "NONE",
+        "pairId": "@107",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung mit «&» und «=» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTC-EUR&x=1",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung mit Zeilenumbruch fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTC\nUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung 128 Zeichen bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Kennung 129 Zeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis 30 Zeichen bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis 31 Zeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Quote 31 Zeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit Ziffern vorn bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "1000PEPE",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Quote mit Punkt bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "ARB",
+        "quoteAsset": "USDC.e",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit Bindestrich und Unterstrich bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC-PERP_X",
+        "quoteAsset": "USD",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis ohne Kennung (Adresse aus Basis/Quote) bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Coinbase",
+        "exchangeName": "Coinbase",
+        "baseAsset": "BTC",
+        "quoteAsset": "USD",
+        "contractType": "NONE",
+        "pairId": null,
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit «/..» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "A/../B",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit «?» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "A?x",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit «#» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "A#",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit «&» fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "A&",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Quote mit «/» ohne Kennung fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Coinbase",
+        "exchangeName": "Coinbase",
+        "baseAsset": "BTC",
+        "quoteAsset": "USD/../x",
+        "contractType": "NONE",
+        "pairId": null,
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Basis mit Leerzeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC X",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "DexScreener: Basis/Quote sind Anzeigetext, nur begrenzt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "DexScreener",
+        "exchangeName": "DexScreener",
+        "baseAsset": "$WIF",
+        "quoteAsset": "USD (solana)",
+        "contractType": "NONE",
+        "pairId": "solana/7qbRF6YsyGuLUVs6Y1q64bdVrfe4ZcUUz1JRdoVNUJnm",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Börsenname 60 Zeichen bleibt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Börsenname 61 Zeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "unbekannte Börse bleibt (Platzhalter)",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "RemovedExchange",
+        "exchangeName": "Removed",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Börsenschlüssel 65 Zeichen fällt weg",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": null,
+        "disabled": false
+      },
+      "kept": false,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Gruppe getrimmt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": "  DeFi  ",
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": "DeFi",
+      "note": null
+    },
+    {
+      "description": "Gruppe nur Leerzeichen = keine",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": "   ",
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": null
+    },
+    {
+      "description": "Gruppe auf 24 Zeichen gekürzt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": "aaaaaaaaaaaaaaaaaaaaaaaa",
+      "note": null
+    },
+    {
+      "description": "Gruppe: Schnitt auf Leerzeichen, nochmals getrimmt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": "aaaaaaaaaaaaaaaaaaaaaaa b",
+        "note": null,
+        "disabled": false
+      },
+      "kept": true,
+      "group": "aaaaaaaaaaaaaaaaaaaaaaa",
+      "note": null
+    },
+    {
+      "description": "Notiz: Schnitt auf Leerzeichen, nochmals getrimmt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa b",
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "description": "Notiz getrimmt",
+      "watch": {
+        "id": 1,
+        "exchangeKey": "Binance",
+        "exchangeName": "Binance",
+        "baseAsset": "BTC",
+        "quoteAsset": "USDT",
+        "contractType": "NONE",
+        "pairId": "BTCUSDT",
+        "sortOrder": 0,
+        "notificationEnabled": false,
+        "ttsEnabled": false,
+        "favorite": false,
+        "group": null,
+        "note": "  merken  ",
+        "disabled": false
+      },
+      "kept": true,
+      "group": null,
+      "note": "merken"
+    }
+  ],
+  "limitCases": [
+    {
+      "description": "unter den Grenzen: nichts weggelassen",
+      "pairs": 3,
+      "invalidPairIds": [],
+      "duplicates": [],
+      "alarms": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "keptPairs": 3,
+      "keptAlarms": 11,
+      "droppedPairs": 0,
+      "droppedAlarms": 0
+    },
+    {
+      "description": "mehr als 10 Alarme je Paar",
+      "pairs": 2,
+      "invalidPairIds": [],
+      "duplicates": [],
+      "alarms": [
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "keptPairs": 2,
+      "keptAlarms": 20,
+      "droppedPairs": 0,
+      "droppedAlarms": 4
+    },
+    {
+      "description": "mehr als 2000 Paare: die letzten samt ihren Alarmen weg",
+      "pairs": 2003,
+      "invalidPairIds": [],
+      "duplicates": [],
+      "alarms": [
+        [
+          1,
+          2
+        ],
+        [
+          2001,
+          3
+        ],
+        [
+          2003,
+          1
+        ]
+      ],
+      "keptPairs": 2000,
+      "keptAlarms": 2,
+      "droppedPairs": 3,
+      "droppedAlarms": 4
+    },
+    {
+      "description": "unzulässige Kennung: Paar samt Alarmen weg",
+      "pairs": 3,
+      "invalidPairIds": [
+        2
+      ],
+      "duplicates": [],
+      "alarms": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "keptPairs": 2,
+      "keptAlarms": 1,
+      "droppedPairs": 1,
+      "droppedAlarms": 4
+    },
+    {
+      "description": "unzulässige Paare belegen keinen der 2000 Plätze",
+      "pairs": 2002,
+      "invalidPairIds": [
+        1,
+        2
+      ],
+      "duplicates": [],
+      "alarms": [
+        [
+          1,
+          1
+        ],
+        [
+          2002,
+          12
+        ]
+      ],
+      "keptPairs": 2000,
+      "keptAlarms": 10,
+      "droppedPairs": 2,
+      "droppedAlarms": 3
+    },
+    {
+      "description": "Alarme ohne Paar in der Datei zählen nicht als weggelassen",
+      "pairs": 1,
+      "invalidPairIds": [],
+      "duplicates": [],
+      "alarms": [
+        [
+          1,
+          1
+        ],
+        [
+          99,
+          2
+        ]
+      ],
+      "keptPairs": 1,
+      "keptAlarms": 1,
+      "droppedPairs": 0,
+      "droppedAlarms": 0
+    },
+    {
+      "description": "doppeltes Paar: zusammengelegt (nicht gezählt), Alarm-Grenze danach",
+      "pairs": 3,
+      "invalidPairIds": [],
+      "duplicates": [
+        [
+          3,
+          1
+        ]
+      ],
+      "alarms": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "keptPairs": 2,
+      "keptAlarms": 10,
+      "droppedPairs": 0,
+      "droppedAlarms": 2
+    }
+  ],
+  "exchangeNames": [
+    {"key": "Bitpanda", "name": "Kraken", "result": "Bitpanda"},
+    {"key": "Binance", "name": "Bitpanda", "result": "Binance"},
+    {"key": "Kraken", "name": "Kraken", "result": "Kraken"},
+    {"key": "Coinbase", "name": "Coinbase liefert keine Kurse mehr", "result": "Coinbase"},
+    {"key": "RemovedExchange", "name": "Removed", "result": "Removed"}
+  ]
+}

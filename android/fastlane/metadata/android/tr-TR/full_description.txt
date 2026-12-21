@@ -1,0 +1,41 @@
+Crypto Checker borsanın fiyatlarını kontrol eder ve bir kontrolde seviyene ulaşıldığını görünce sana haber verir. Uygulama kapalıyken alarmların ne zaman kontrol edileceğine Android karar verir – en sık 15 dakikada bir, çoğu zaman ancak saatler sonra. Aradaki kısa sıçramalar kaçabilir; uygulama bunu sana söyler. Ortalama değil, senin borsanın fiyatı – ücretsiz, hesap olmadan.
+
+ONU FARKLI KILAN
+• Senin borsan, ortalama değil: her satır, çiftin seçtiğin borsadaki son fiyatını gösterir – Binance, Coinbase, Kraken, OKX, Bybit ve daha fazlası.
+• Bir kez haber veren alarm: “BTC 100.000 USDT’nin üstüne çıkınca bana haber ver.” Bir kontrol seviyenin geçildiğini görünce çalar; her güncellemede değil – “Bir kez” ardından onu kapatır, “Her seferinde” fiyat geri dönünce yeniden kurar.
+• “Onunla birlikte ne hareket ediyor?”: bir coin için etken listesi – genel piyasa, hacim, oynaklık, funding ve open interest, zirveye veya dibe uzaklık, Fear & Greed. Aynı anda neyin hareket ettiğini gösterir – neden değil, haber değil, yatırım tavsiyesi değil.
+• Hesap yok, reklam yok, takip yok. Geliştirici hiçbir verini almaz.
+
+VERİ KONUSUNDA DÜRÜST
+• Varsayılan “Tasarruflu”: fiyatlar uygulamayı açtığında ve arka planda aralıklarla yenilenir. “Açıkken canlı”, liste açıkken Binance, Bybit, OKX, Coinbase ve Kraken için canlı fiyat ekler.
+• % değişim ve grafikler önce çiftin kendi borsasından gelir; borsanın mumları yoksa uygulama Binance ya da Coinbase kullanır ve bunu belirtir.
+• Fear & Greed, dominans ve zincir üstü değerler alternative.me, CoinGecko ve Coin Metrics’ten.
+• Tutarlar cihazdan sadece dışa aktarma ve Android yedeğiyle çıkar. Fiyatlar için yalnızca çift sembolleri o çiftin borsasına gider; ayrıca döviz kurları (ECB), piyasa verileri ve logolar (CoinGecko, Binance), veri aynaları (GitHub). Adresleri veya bir xpub’ı izlersen, herkese açık blokzincir düğümleri adresleri (xpub’da türetilenleri) ve IP’ni görür.
+
+TAKİP LİSTESİ
+• 69 borsada ve merkez bankalarında 82 piyasa: spot ve vadeli, DEX tokenleri, istersen hisse, altın ve döviz (TradFi)
+• 31 para biriminden birinde ikinci satır “≈ değer” (EUR, CHF, USD …), döviz kuruyla çevrilmiş
+• Mini grafik ve 24 saatlik ya da kendi saat diliminde 00:00’dan beri % değişim
+• Gruplar, favoriler, sürükleyerek sıralama ve her coin için not
+• Satırlar “güncel değil” veya “borsaya ulaşılamıyor” gösterir
+
+ALARMLAR
+• Fiyat bir seviyenin üstünde veya altında, ya da yüzde kadar yükseliş veya düşüş – kendi para biriminde de, ör. bir USDT çiftinde 60.000 EUR
+• Bir zaman aralığında x % hareket, hacim sıçraması
+• Ses (kendi ses dosyan da olur), titreşim ve isteğe bağlı sesli duyuru
+• Sessiz saatler, “Alarmı test et” ve alarm günlüğü: ne zaman kontrol edildi, hangi fiyat, bir alarm neden çalmadı
+
+PİYASA
+• Dikkat çekici: listendeki olağandışı fiyat ve hacim hareketleri, isteğe bağlı bildirimle
+• Crypto Pulse, Fear & Greed, Bitcoin göstergeleri, funding ve open interest – yalın ölçümler olarak
+• Ethereum, Bitcoin ve diğerleri için ağ ücretleri, gas alarmıyla
+
+AYRICA
+• Widget’lar: liste, portföy toplam değeri, grafikli tek coin, Kripto nabzı; Wear OS
+• Portföy isteğe bağlı (Ayarlar’dan açılır): alımlar, satımlar, takaslar, transferler, ödüller, yatırma ve çekme işlemleri; FIFO (varsayılan) veya ortalama (Ø); seed olmadan salt okunur adresler: BTC (xpub dahil), ETH ve EVM ağları, SOL, TRX, XRP, LTC, ADA ve TON; Relai, Swissquote, Bitpanda, Kraken, Binance ve Coinbase’ten CSV içe aktarma; CSV olarak yıllık özet; ayrı kilit. Swissquote: kendi fiyatı yok, yalnızca CSV ile.
+• Herkes için okunur: yeşil/kırmızı veya mavi/turuncu, yalnızca renk yerine işaret ve ok; TalkBack her satırı tek cümle olarak okur
+• Bir dosyaya yedekleme ve geri yükleme – Android ile iPhone arasında da
+• Açık ve koyu mod, yedi vurgu rengi, 75 dil
+• Açık kaynak (MIT) – kod GitHub’da herkese açık
+
+Not: Crypto Checker fiyatları ve kendi girdiğin bir portföyü gösterir. Bir borsa veya cüzdan değildir, işlem yapmaz ve yatırım tavsiyesi vermez.

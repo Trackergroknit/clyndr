@@ -1,0 +1,2 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+btc,eth,币价,行情,投资组合,altcoin,dex,ticker,bitcoin,ethereum,widget

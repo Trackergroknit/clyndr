@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">ကွိုင် မရွေးရသေးပါ</string>
+    <string name="watch_loading">ဖွင့်နေသည်…</string>
+    <string name="watch_error">လဲလှယ်ရေးဌာနများကို ချိတ်ဆက်၍မရပါ</string>
+    <string name="watch_updated">%1$s အထိ</string>
+    <string name="watch_refresh">ပြန်တင်ရန်</string>
+    <string name="watch_choose">ကွိုင် ရွေးရန်</string>
+    <string name="watch_notify_channel">ဖုန်းမှ</string>
+    <string name="watch_alarm_channel">ဖုန်းမှ သတိပေးချက်များ</string>
+    <string name="watch_choose_hint">ကွိုင်: အများဆုံး %1$d</string>
+    <string name="watch_complication_label">ဈေးနှုန်း</string>
+    <string name="a11y_watch_row">%1$s %2$s, 24 နာရီအတွင်း %3$s</string>
+    <string name="watch_list_from_phone">ဖုန်းမှ စာရင်း</string>
+    <string name="watch_phone_empty">ဖုန်းပေါ်တွင် အကြိုက်ဆုံးများ မရှိပါ</string>
+    <string name="watch_portfolio">ပေါ့ဖိုလီယို</string>
+    <string name="watch_portfolio_today">ယနေ့ %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">ပမာဏ ဖျောက်ထားသည်</string>
+    <string name="watch_portfolio_off">ပိတ်</string>
+    <string name="watch_portfolio_turn_on">ဖုန်းတွင် ဖွင့်ပေးပါ</string>
+    <string name="a11y_watch_outdated">ဈေးနှုန်း ခေတ်မမီတော့ပါ</string>
+    <string name="a11y_watch_no_price_unreachable">စျေးနှုန်းမရှိ၊ %1$s ကို ဆက်သွယ်၍ မရပါ</string>
+    <string name="a11y_watch_no_price_phone_only">စျေးနှုန်းမရှိ၊ နာရီက ဤအတွဲကို ဖွင့်၍ မရပါ</string>
+    <string name="a11y_watch_no_price_via_phone">စျေးနှုန်းမရှိ၊ နာရီသည် %1$s စျေးနှုန်းများကို ဖုန်းမှသာ ရယူပါသည်</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">စျေးနှုန်းမရှိ၊ ယခု လဲလှယ်ရေးဌာနများကို ချိတ်ဆက်၍မရပါ</string>
+    <string name="watch_no_price_phone">ဖုန်းမှသာ</string>
+    <string name="watch_no_price_unreachable">ချိတ်ဆက်၍မရပါ</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="other">နောက်ဆုံး အပ်ဒိတ်လုပ်ခဲ့သည်မှာ %1$d မိနစ်က</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="other">နောက်ဆုံး အပ်ဒိတ်လုပ်ခဲ့သည်မှာ %1$d နာရီက</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="other">နောက်ဆုံး အပ်ဒိတ်လုပ်ခဲ့သည်မှာ %1$d ရက်က</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s သည် စျေးနှုန်းများ မပေးတော့ပါ</string>
+</resources>

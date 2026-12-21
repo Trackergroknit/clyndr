@@ -1,0 +1,2 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+btc,eth,코인,포트폴리오,altcoin,dex,ticker,bitcoin,ethereum,widget

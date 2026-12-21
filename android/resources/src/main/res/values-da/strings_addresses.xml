@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">Tilføj adresse</string>
+    <string name="portfolio_address_count">Medregn</string>
+    <string name="portfolio_address_error">Opdatering mislykkedes</string>
+    <string name="portfolio_address_hint">Offentlig adresse (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) eller xpub</string>
+    <string name="portfolio_address_label">Navn (valgfrit)</string>
+    <string name="portfolio_address_not_since_buy">Fra adresse · ikke i «Siden køb»: %1$s</string>
+    <string name="portfolio_address_overlap">Også i dine egne transaktioner: %1$s – kun det, adressen har ud over dine transaktioner i denne wallet, tæller.</string>
+    <string name="portfolio_address_overlap_ask">Du registrerer allerede %1$s med egne transaktioner. Skal saldoen for denne adresse tælle med i porteføljen eller kun vises?</string>
+    <string name="portfolio_address_overlap_auto">«%1$s» vises nu kun og tælles ikke med – %2$s findes også i dine transaktioner.</string>
+    <string name="portfolio_address_overlap_title">Samme coins som i dine transaktioner?</string>
+    <string name="portfolio_address_period_observed">Overvågede adresser tæller fra den første observerede saldo; senere ændringer er ind-/udstrømninger, ikke gevinst.</string>
+    <string name="portfolio_address_privacy">Kun den offentlige adresse sendes til %1$s – aldrig nøgler eller seed-sætninger. Udbyderen ser den sammen med din IP-adresse. Tjekkes højst hvert 10. minut.</string>
+    <string name="portfolio_address_remove">Fjern adresse</string>
+    <string name="portfolio_address_retarget">Skift modtager</string>
+    <string name="portfolio_address_retarget_ask">Overførsel %1$s: modtager «%2$s» → «%3$s»?</string>
+    <string name="portfolio_address_retarget_confirm">Skift</string>
+    <string name="portfolio_address_show_only">Vis kun, tæl ikke med i porteføljen</string>
+    <string name="portfolio_address_show_only_short">Vis kun</string>
+    <string name="portfolio_address_tokens">Medregn tokens</string>
+    <string name="portfolio_address_withdrawal_match">Samme mængde som din overførsel til «%1$s» – sæt modtageren til denne adresse, ellers tæller den dobbelt.</string>
+    <string name="portfolio_address_xpub_privacy">En xpub afslører alle adresser i denne wallet. De udledes på din enhed; kun enkelte adresser sendes til %1$s – mindst 40 forespørgsler ved første søgning, senere færre. Private nøgler (xprv) accepteres aldrig.</string>
+    <string name="portfolio_address_xpub_gap">Søgningen stopper efter %1$d ubrugte adresser i træk (BIP44-standarden, som de fleste wallets bruger). En brugt adresse efter dette hul tælles ikke med – tilføj den separat.</string>
+    <string name="portfolio_address_xpub_used">Adresser i brug: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">For mange brugte adresser til en opdatering</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">Rigtig mange adresser – nye betalinger til gamle, tomme adresser registreres måske ikke</string>
+    <string name="portfolio_addresses_title">Adresser</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">Bitcoin Cash-adresser kan ikke overvåges: der findes ingen gratis offentlig tjeneste uden API-nøgle, hvis vilkår tillader det.</string>
+    <string name="address_bep2_shutdown">BNB Beacon Chain (BEP-2) blev lukket i 2024 – saldi ligger nu på BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">Forkert kontrolsum – tastefejl?</string>
+    <string name="address_doge_unsupported">Dogecoin-adresser kan ikke overvåges: der findes ingen gratis offentlig tjeneste uden API-nøgle, hvis vilkår tillader det.</string>
+    <string name="address_duplicate">Denne adresse er allerede tilføjet</string>
+    <string name="address_ens">ENS-navne understøttes ikke – indtast 0x-adressen</string>
+    <string name="address_invalid">Ikke en gyldig adresse på et understøttet netværk</string>
+    <string name="address_limit">Højst 20 adresser</string>
+    <string name="address_secret">Det ligner en privat nøgle eller seed-sætning – indtast det aldrig nogen steder. Kun offentlige adresser.</string>
+    <string name="address_testnet">Testnet-adresser understøttes ikke</string>
+    <string name="address_unsupported">Denne adressetype understøttes ikke</string>
+    <string name="address_wrong_chain">Adressen hører til et andet netværk</string>
+    <string name="address_xpub_multisig">Multisig-nøgler (Ypub/Zpub) understøttes ikke</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">Taproot-konto (BIP86): Der udledes bc1p…-adresser fra denne nøgle, til modtagelse og byttepenge.</string>
+    <string name="portfolio_address_taproot_hint">Taproot-wallet? Indsæt i stedet deskriptoren tr(…) fra din wallet – en almindelig xpub gennemsøges kun som Legacy- og SegWit-adresser.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">Egen server kan ikke nås</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">Den, der driver %1$s, ser alle forespurgte adresser i denne wallet og kan koble dem til hinanden og til din IP-adresse.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">Undgå det ved at angive din egen server under Indstillinger › Portefølje › Egen server til adresser.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="one">+%1$d ukendt token (ikke medregnet)</item>
+        <item quantity="other">+%1$d ukendte tokens (ikke medregnet)</item>
+    </plurals>
+</resources>

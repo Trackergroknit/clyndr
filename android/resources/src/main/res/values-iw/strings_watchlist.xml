@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">עדכני · %1$s</string>
+    <string name="watchlist_empty_title">אין עדיין צמדים</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d מתוך %2$d ללא מחיר</item>
+        <item quantity="two">%1$d מתוך %2$d ללא מחיר</item>
+        <item quantity="other">%1$d מתוך %2$d ללא מחיר</item>
+    </plurals>
+    <string name="watchlist_live_a11y">מחירים חיים פעילים</string>
+    <string name="watchlist_offline_since">אין חיבור · עדכון אחרון %1$s</string>
+    <string name="watchlist_pull_to_refresh">משכו למטה לרענון</string>
+    <string name="watchlist_refresh_report">רענון אחרון</string>
+    <string name="watchlist_symbols_legend">הסבר הסמלים</string>
+    <string name="watchlist_symbols_legend_alarms">התראות פעילות ומספרן</string>
+    <string name="watchlist_symbols_legend_warning">המחיר לא עדכני או שהבורסה אינה זמינה</string>
+    <string name="watchlist_refresh_report_empty">אין עדיין פירוט: טרם בוצע רענון מלא. הקישו על רענון והמתינו עד שסמל הטעינה ייעצר.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">%1$d מתוך %2$d לא עדכני</item>
+        <item quantity="two">%1$d מתוך %2$d לא עדכניים</item>
+        <item quantity="other">%1$d מתוך %2$d לא עדכניים</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">כל הצמדים כאן מושבתים</string>
+    <string name="watchlist_status_exchange_prices">מחירים מהבורסות שלך · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">מחירי בורסה · %1$s</string>
+    <string name="watchlist_status_group_empty">אין צמדים בקבוצה הזו</string>
+    <string name="watchlist_status_none_traded">אין כאן צמדים נסחרים</string>
+    <string name="watchlist_updated">עודכן: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d יורד</item>
+        <item quantity="two">%1$d יורדים</item>
+        <item quantity="other">%1$d יורדים</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d ללא ערך 24 ש׳</item>
+        <item quantity="two">%1$d ללא ערך 24 ש׳</item>
+        <item quantity="other">%1$d ללא ערך 24 ש׳</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d ללא ערך היום</item>
+        <item quantity="two">%1$d ללא ערך היום</item>
+        <item quantity="other">%1$d ללא ערך היום</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d עולה</item>
+        <item quantity="two">%1$d עולים</item>
+        <item quantity="other">%1$d עולים</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · מושבת</string>
+    <string name="watchlist_row_outdated">%1$s · לא עדכני</string>
+    <string name="watchlist_row_outdated_age">לא עדכני · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">המחיר ללא שינוי מאז %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s לא זמינה</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">לסוף</string>
+    <string name="watchlist_jump_start">להתחלה</string>
+    <string name="watchlist_search_close">סגירת החיפוש</string>
+    <string name="watchlist_search_empty">אין תוצאות עבור ״%1$s״</string>
+    <string name="watchlist_search_hint">חיפוש צמד, שם או בורסה</string>
+    <string name="watchlist_search_open">חיפוש</string>
+    <string name="watchlist_sort_ascending">בסדר עולה</string>
+    <string name="watchlist_sort_descending">בסדר יורד</string>
+    <string name="watchlist_sort_hint">החזיקו וגררו צמד, או השתמשו בידית. המועדפים נשארים למעלה.</string>
+    <string name="watchlist_sort_name">שם</string>
+    <string name="watchlist_sort_own">סדר משלך</string>
+    <string name="watchlist_sort_price">מחיר</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">ניקוי רשימת המעקב</string>
+    <string name="watchlist_clear_confirm">להסיר את כל הצמדים מרשימת המעקב? גם ההתראות שלהם יימחקו.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">%1$d מושבת</item>
+        <item quantity="two">%1$d מושבתים</item>
+        <item quantity="other">%1$d מושבתים</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">הסרה</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">להסיר צמד %1$d שכבר לא נסחר בבורסה שלו? גם ההתראות שלו יימחקו.</item>
+        <item quantity="two">להסיר %1$d צמדים שכבר לא נסחרים בבורסה שלהם? גם ההתראות שלהם יימחקו.</item>
+        <item quantity="other">להסיר %1$d צמדים שכבר לא נסחרים בבורסה שלהם? גם ההתראות שלהם יימחקו.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">הסרת צמדים שלא נסחרים (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">הסרת צמדים שלא נסחרים</string>
+    <string name="watchlist_removed">%1$s הוסר</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">הוסרו צמדים: %1$d</item>
+        <item quantity="two">הוסרו צמדים: %1$d</item>
+        <item quantity="other">הוסרו צמדים: %1$d</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">הוסר צמד %1$d שלא נסחר</item>
+        <item quantity="two">הוסרו %1$d צמדים שלא נסחרים</item>
+        <item quantity="other">הוסרו %1$d צמדים שלא נסחרים</item>
+    </plurals>
+    <string name="watchlist_select">בחירה</string>
+    <string name="watchlist_select_all">בחירת הכול</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">נבחרו: %1$d</item>
+        <item quantity="two">נבחרו: %1$d</item>
+        <item quantity="other">נבחרו: %1$d</item>
+    </plurals>
+    <string name="watchlist_show_all">הצגת הכול</string>
+    <string name="watchlist_show_only_disabled">הצגת מושבתים בלבד</string>
+    <string name="watchlist_show_only_stale">הצגת לא עדכניים בלבד</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">התראת מחיר (%1$d)</item>
+        <item quantity="two">התראות מחיר (%1$d)</item>
+        <item quantity="other">התראות מחיר (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">עדיין אין מועדפים. החליקו צמד ימינה, או פתחו אותו והקישו ״מועדף״.</string>
+    <string name="watchlist_group_empty_hint">לחיצה ארוכה על קבוצה כדי לבחור את הצמדים שלה.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">הקבוצות שלך יופיעו כאן</string>
+    <string name="watchlist_notification">עדכון מחיר</string>
+    <string name="watchlist_tts">הקראת מחיר</string>
+    <string name="watchlist_tts_speech_on">ההקראה פעילה. אפשר לשנות זאת כאן: הגדרות › התראות › הקראה קולית.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">הוספה כווידג׳ט</string>
+    <string name="watch_action_alarm">התראה</string>
+    <string name="watch_action_favorite">מועדף</string>
+    <string name="watch_action_why">מה זז יחד איתו?</string>
+    <string name="watch_action_change_exchange">החלפת בורסה</string>
+    <string name="watch_action_why_short">מה זז יחד איתו?</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">השבתה</string>
+    <string name="watch_disable_hint">בלי בקשות, בלי התראות</string>
+    <string name="watch_disabled">מושבת</string>
+    <string name="watch_disabled_banner">%1$s הושבת</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">ההתראות נשמרות – בדקו את הספים</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">עריכת צמד</string>
+    <string name="watch_enable">הפעלה</string>
+    <string name="watch_enable_hint">שערים והתראות חוזרים</string>
+    <string name="watch_enabled_banner">%1$s הופעל</string>
+    <string name="watch_error_offline">אין חיבור</string>
+    <string name="watch_gesture_hint_short">לחיצה ארוכה לבחירה · החלקה שמאלה למחיקה · ימינה למועדף</string>
+    <string name="watch_hint_tap_why">הקש על שורה להתראות ול«מה זז יחד איתו?»</string>
+    <string name="watch_not_traded">כבר לא נסחר בבורסה הזו</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">לא ברשימת המעקב</string>
+    <string name="watch_price_mid">מחיר אמצע (אחרת mark)</string>
+    <string name="watch_row_source_both">שינוי וגרף: %1$s</string>
+    <string name="watch_row_source_change">שינוי: %1$s</string>
+    <string name="watch_row_source_chart">גרף: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s נמצא עכשיו ברשימת המעקב</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s נמצאים עכשיו ברשימת המעקב</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">הוספה למועדפים</string>
+    <string name="favorite_added">%1$s נוסף למועדפים</string>
+    <string name="favorite_remove">הסרה מהמועדפים</string>
+    <string name="favorite_removed">%1$s הוסר מהמועדפים</string>
+    <string name="hint_favorites_list">טיפ: החלקה של שורה ימינה הופכת אותה למועדפת – המועדפים נשארים למעלה.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">קבוצה חדשה</string>
+    <string name="group_all">הכול</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">טוקני Alpha</string>
+    <string name="group_delete">מחיקת קבוצה</string>
+    <string name="group_delete_confirm">הצמדים נשארים ברשימת המעקב שלך.</string>
+    <string name="group_done">סיום</string>
+    <string name="group_edit_title">עריכת קבוצה</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">מועדפים</string>
+    <string name="group_in_other">ב־%1$s</string>
+    <string name="group_name">שם הקבוצה</string>
+    <string name="group_new">קבוצה חדשה…</string>
+    <string name="group_next">הבא</string>
+    <string name="group_none">ללא קבוצה</string>
+    <string name="group_rename">שינוי שם</string>
+    <string name="group_search_hint">חיפוש צמד, שם או בורסה</string>
+    <string name="group_target">בקבוצה</string>
+    <string name="group_title">קבוצה</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">טוקנים</string>
+    <string name="group_value">קבוצה: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">הוספת הערה</string>
+    <string name="note_edit">עריכת הערה</string>
+    <string name="note_hint">למשל כניסה ב-0.42, יעד 0.60</string>
+    <string name="note_remove">הסרה</string>
+    <string name="note_title">הערה</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">גררו כדי להזיז</string>
+    <string name="sort_move_bottom">לסוף הרשימה</string>
+    <string name="sort_move_down">למטה</string>
+    <string name="sort_move_top">לראש הרשימה</string>
+    <string name="sort_move_up">למעלה</string>
+
+    <string name="watchlist_first_alarm_title">הגדירו את ההתראה הראשונה</string>
+    <string name="watchlist_first_alarm_text">קבלו הודעה כשמחיר מגיע לרף שלך – כשהאפליקציה סגורה, Android בודק באופן לא סדיר.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">מחיר mark (אין מחיר אמצע)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">מחיר שעתי</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">הגדירו את ההתראה הראשונה – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">רענון (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · מושהה עד %2$s</string>
+
+    <string name="watchlist_refresh_just_done">עודכן הרגע · לפני %1$d שנ׳</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">עסקה אחרונה %1$s</string>
+
+    <string name="change_candle_source_hint">חושב לפי נרות %1$s – הבורסה עצמה לא מספקת ערך זה.</string>
+    <string name="change_candle_source_action">הצגת מקור השינוי</string>
+
+    <string name="watchlist_sort_by_coin">מיון לפי מטבע</string>
+    <string name="watchlist_sort_by_exchange">מיון לפי בורסה</string>
+    <string name="watchlist_limit_reached">רשימת המעקב יכולה להכיל עד %1$s צמדים.</string>
+    <string name="watch_price_reference">שער ייחוס, יומי</string>
+    <string name="watch_price_reference_weekly">שער ייחוס, שבועי</string>
+    <string name="watch_price_daily">יומי</string>
+    <string name="watch_price_weekly">שבועי</string>
+    <string name="watchlist_compare">השוואה</string>
+    <string name="watchlist_compare_hint">סמנו 2 עד 4 צמדים כדי להשוות.</string>
+    <string name="compare_title">השוואה</string>
+    <string name="compare_basis">הקווים מציגים את השינוי באחוזים מתחילת התקופה.</string>
+    <string name="compare_from_high">מול שיא 30 יום</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">צמדים שלא שוחזרו: %1$d – רשימת המעקב מלאה</item>
+        <item quantity="two">צמדים שלא שוחזרו: %1$d – רשימת המעקב מלאה</item>
+        <item quantity="other">צמדים שלא שוחזרו: %1$d – רשימת המעקב מלאה</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">רשימת המעקב וההתראות שלה לא נשמרות כרגע. השינוי הזה ושינויים נוספים יאבדו כשהאפליקציה תיסגר. לשנות בכל זאת?</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">לשנות בכל זאת</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">צמדים: %1$d</item>
+        <item quantity="two">צמדים: %1$d</item>
+        <item quantity="other">צמדים: %1$d</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">צמדים: %2$d מתוך %1$d</item>
+        <item quantity="two">צמדים: %2$d מתוך %1$d</item>
+        <item quantity="other">צמדים: %2$d מתוך %1$d</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">מקומות פנויים: %1$d</item>
+        <item quantity="two">מקומות פנויים: %1$d</item>
+        <item quantity="other">מקומות פנויים: %1$d</item>
+    </plurals>
+    <string name="watchlist_footer_full">רשימת המעקב מלאה</string>
+    <string name="watchlist_logos_loading">טוען לוגואים…</string>
+    <string name="watchlist_logos_loading_percent">טוען לוגואים · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">מטבעות בלי לוגו: %1$d</item>
+        <item quantity="two">מטבעות בלי לוגו: %1$d</item>
+        <item quantity="other">מטבעות בלי לוגו: %1$d</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">סגירת ההודעה</string>
+    <string name="watchlist_missing_logos_explain">אין לוגו זמין למטבעות האלה. האפליקציה מציגה את ראשי התיבות שלהם.</string>
+    <string name="watchlist_missing_logos_pending">טרם נטען</string>
+    <string name="watchlist_missing_logos_explain_pending">לוגואים שמסומנים כטרם נטענו יגיעו בסנכרון הבא, חלקם רק ב-Wi-Fi. לשאר המטבעות אין לוגו זמין. האפליקציה מציגה את ראשי התיבות שלהם.</string>
+    <string name="exchange_retiring_notice">החל מ-%2$s %1$s לא תספק עוד מחירים ציבוריים. בחרו בורסה אחרת למטבעות האלה.</string>
+    <string name="exchange_retiring_reason">החל מ-%2$s %1$s לא תספק עוד מחירים</string>
+    <string name="exchange_retired_since">מאז %2$s %1$s כבר לא מספקת מחירים</string>
+    <string name="exchange_retired_alarms">מאז %2$s %1$s כבר לא מספקת מחירים – התראות המחיר של הצמד הזה כבר לא בודקות דבר</string>
+    <string name="exchange_retired_short">%1$s כבר לא מספקת מחירים</string>
+    <string name="exchange_retired_notice">מאז %2$s %1$s כבר לא מספקת מחירים ציבוריים. בחרו בורסה אחרת למטבעות האלה.</string>
+</resources>

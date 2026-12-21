@@ -1,0 +1,467 @@
+{
+ "description": "Pair alarms read from a backup (Android AlarmJson.fromJson / iOS BackupManager.alarmFromJson). An unknown condition (newer app version) makes the alarm invalid: it is counted and named in the restore confirmation, never turned into «price above» with a foreign threshold. An optional \"windowHours\" per case is the expected window after reading: clamped to 1 … 365 (no overflow, no 32-bit wrap). A threshold <= 0 is also invalid for price level (PRICE_ABOVE/BELOW), percent change (CHANGE_PERCENT_UP/DOWN) and move (MOVE_PERCENT_WINDOW) alarms — they fired on every check; funding may be negative and «near high/low» may be 0. A falling percent alarm (CHANGE_PERCENT_DOWN, OI_DOWN) with a threshold >= 100 is invalid as well — a drop of 100 % or more never fires; rising and move alarms stay open. Such a falling alarm >= 100 % is no longer invalid: it is taken over but switched off (the alarm list marks it «threshold invalid – please adjust»). An optional \"expectedEnabled\" per case is the enabled state after reading. \"expectedArmed\": true = an alarm loaded from a backup is armed: no last trigger (lastTriggeredAt 0, no lastTriggeredPrice) and referenceAt 0 — also when an alarm with the same id and values has fired on the device since the backup (the restore replaces the stored state, it never merges the old trigger state into it).",
+ "cases": [
+  {
+   "name": "known condition is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "PRICE_ABOVE",
+    "threshold": 60000,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "percent alarm is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_UP",
+    "threshold": 5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "unknown condition from a newer version is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "RSI_ABOVE",
+    "threshold": 70,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "huge window is clamped to 365 (no overflow)",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "MOVE_PERCENT_WINDOW",
+    "threshold": 5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 9223372036854775807,
+    "currency": null
+   },
+   "valid": true,
+   "windowHours": 365
+  },
+  {
+   "name": "window beyond 32 bit is clamped, not wrapped",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "MOVE_PERCENT_WINDOW",
+    "threshold": 5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 4294967320,
+    "currency": null
+   },
+   "valid": true,
+   "windowHours": 365
+  },
+  {
+   "name": "negative window becomes 1",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "MOVE_PERCENT_WINDOW",
+    "threshold": 5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": -4,
+    "currency": null
+   },
+   "valid": true,
+   "windowHours": 1
+  },
+  {
+   "name": "valid window is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "MOVE_PERCENT_WINDOW",
+    "threshold": 5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 24,
+    "currency": null
+   },
+   "valid": true,
+   "windowHours": 24
+  },
+  {
+   "name": "price level at 0 is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "PRICE_ABOVE",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "negative price level is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "PRICE_BELOW",
+    "threshold": -5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "percent change of 0 is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_DOWN",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "negative percent change is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_UP",
+    "threshold": -3,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "move of 0 percent is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "MOVE_PERCENT_WINDOW",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "negative funding threshold is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "FUNDING_BELOW",
+    "threshold": -0.01,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "near high with 0 percent distance is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "NEAR_HIGH",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "volume spike with factor 0 is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "VOLUME_SPIKE",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "open interest up with negative threshold is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "OI_UP",
+    "threshold": -5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "open interest down with 0 percent is invalid",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "OI_DOWN",
+    "threshold": 0,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": false
+  },
+  {
+   "name": "volume spike with factor 3 is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "VOLUME_SPIKE",
+    "threshold": 3,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "percent down 99.5 is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_DOWN",
+    "threshold": 99.5,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": true
+  },
+  {
+   "name": "percent down 100 is kept switched off",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_DOWN",
+    "threshold": 100,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": false
+  },
+  {
+   "name": "percent down 150 is kept switched off",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_DOWN",
+    "threshold": 150,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": false
+  },
+  {
+   "name": "open interest down 100 is kept switched off",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "OI_DOWN",
+    "threshold": 100,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": false
+  },
+  {
+   "name": "percent up 150 is kept",
+   "alarm": {
+    "id": 1,
+    "watchId": 10,
+    "condition": "CHANGE_PERCENT_UP",
+    "threshold": 150,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true
+  },
+  {
+   "name": "one-shot alarm from a backup is armed",
+   "alarm": {
+    "id": 3,
+    "watchId": 10,
+    "condition": "PRICE_ABOVE",
+    "threshold": 100000,
+    "enabled": true,
+    "repeating": false,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": true,
+   "expectedArmed": true
+  },
+  {
+   "name": "repeating alarm from a backup is armed",
+   "alarm": {
+    "id": 4,
+    "watchId": 10,
+    "condition": "PRICE_BELOW",
+    "threshold": 50000,
+    "enabled": true,
+    "repeating": true,
+    "sound": true,
+    "vibrate": true,
+    "speak": false,
+    "referencePrice": null,
+    "windowHours": 1,
+    "currency": null
+   },
+   "valid": true,
+   "expectedEnabled": true,
+   "expectedArmed": true
+  }
+ ]
+}

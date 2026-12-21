@@ -1,0 +1,143 @@
+{
+  "_comment": "Eine Tageskurs-Regel im Steuer-Export (TaxDayClose.kt / TaxDayClose.swift): geschätzte Marktwerte (Gebühr-Zeile, Verschenkt/bezahlt, Tausch ohne Wert, Belohnung ohne Wert, Netzwerkgebühr als Veräusserung, FR-Gesamtwert) nehmen den Schluss des UTC-Tags der Transaktion (nicht den des Vortags). closes = Tagesschluss USDT je Coin und UTC-Tag (epochDay: 20543 = 31.3.2026, 20544 = 1.4.2026). trades: Kraken-Gebühr-Zeile (SELL, feeRow, ohne Preis) 1.4. 09:00 UTC und Umbuchung mit Netzwerkgebühr im Coin derselben Stunde (09:30 UTC) → beide 63000, Wert je 0.01 BTC = 630.00. lateLocal: 1.4. 00:30 Zürich = 31.3. 22:30 UTC → Schluss des 31.3. (60000), nicht des lokalen 1.4.",
+  "closes": [
+    { "coin": "BTC", "day": 20543, "close": "60000" },
+    { "coin": "BTC", "day": 20544, "close": "63000" }
+  ],
+  "trades": [
+    { "id": 1, "coin": "BTC", "type": "SELL", "amount": "0.01", "time": 1775034000000, "feeRow": true },
+    { "id": 2, "coin": "BTC", "type": "TRANSFER", "amount": "0.5", "time": 1775035800000, "fee": "0.01", "feeUnit": "COIN" }
+  ],
+  "end": 1775087999999,
+  "expectedDay": 20544,
+  "expectedClose": "63000",
+  "expectedFeeValue": "630.00",
+  "lateLocal": { "time": 1774996200000, "expectedDay": 20543, "expectedClose": "60000" },
+  "thirdFee": {
+    "_comment": "Gebühr im dritten Coin ohne Preis, jede Art (Kauf, Verkauf, Tausch, Umbuchung): der Gebühr-Coin braucht den Schluss SEINES UTC-Tags (PortfolioLedger.dayCloseNeeds); der Steuer-Export setzt ihn als Gebühr-Preis (valueThirdFeesAtDayClose, Vermerk «Wert geschätzt»). Kauf 0.1 BTC zu 40000 am 1.4. mit 0.01 BNB: Schluss 600, Wert 6, Einstand 4006. Verkauf am 2.4. mit 0.01 BNB: Schluss 610, Wert 6.1. Tausch am 3.4. mit 0.005 BNB: Schluss 620, Wert 3.1. Umbuchung am 4.4. mit 0.001 BNB: Bedarf, aber kein Schluss — bleibt ohne Gebühr-Preis («ohne Wert der Gebühr»). Verkauf mit erfasstem Gebühr-Preis 500: kein Bedarf, unverändert.",
+    "closes": [
+      {
+        "coin": "BNB",
+        "day": 20544,
+        "close": "600"
+      },
+      {
+        "coin": "BNB",
+        "day": 20545,
+        "close": "610"
+      },
+      {
+        "coin": "BNB",
+        "day": 20546,
+        "close": "620"
+      }
+    ],
+    "trades": [
+      {
+        "id": 11,
+        "coin": "BTC",
+        "type": "BUY",
+        "amount": "0.1",
+        "price": "40000",
+        "time": 1775034000000,
+        "feeCoin": "BNB",
+        "feeCoinAmount": "0.01"
+      },
+      {
+        "id": 12,
+        "coin": "BTC",
+        "type": "SELL",
+        "amount": "0.05",
+        "price": "50000",
+        "time": 1775120400000,
+        "feeCoin": "BNB",
+        "feeCoinAmount": "0.01"
+      },
+      {
+        "id": 13,
+        "coin": "BTC",
+        "type": "SWAP",
+        "amount": "0.01",
+        "time": 1775206800000,
+        "toCoin": "ETH",
+        "toAmount": "0.3",
+        "swapValue": "600",
+        "feeCoin": "BNB",
+        "feeCoinAmount": "0.005"
+      },
+      {
+        "id": 14,
+        "coin": "BTC",
+        "type": "TRANSFER",
+        "amount": "0.02",
+        "time": 1775293200000,
+        "transferFrom": "X",
+        "transferTo": "Y",
+        "feeCoin": "BNB",
+        "feeCoinAmount": "0.001"
+      },
+      {
+        "id": 15,
+        "coin": "BTC",
+        "type": "SELL",
+        "amount": "0.01",
+        "price": "50000",
+        "time": 1775293200000,
+        "feeCoin": "BNB",
+        "feeCoinAmount": "0.01",
+        "feeCoinPrice": "500"
+      }
+    ],
+    "needs": [
+      [
+        "BNB",
+        20544
+      ],
+      [
+        "BNB",
+        20545
+      ],
+      [
+        "BNB",
+        20546
+      ],
+      [
+        "BNB",
+        20547
+      ]
+    ],
+    "valued": [
+      {
+        "id": 11,
+        "feeCoinPrice": "600",
+        "estimated": true,
+        "feeValue": "6"
+      },
+      {
+        "id": 12,
+        "feeCoinPrice": "610",
+        "estimated": true,
+        "feeValue": "6.1"
+      },
+      {
+        "id": 13,
+        "feeCoinPrice": "620",
+        "estimated": true,
+        "feeValue": "3.1"
+      },
+      {
+        "id": 14,
+        "feeCoinPrice": null,
+        "estimated": false,
+        "feeValue": null
+      },
+      {
+        "id": 15,
+        "feeCoinPrice": "500",
+        "estimated": false,
+        "feeValue": "5"
+      }
+    ],
+    "cost": "4006"
+  }
+}

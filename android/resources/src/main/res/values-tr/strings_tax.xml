@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">Referans tarihi dışa aktarımı…</string>
+    <string name="portfolio_tax_worksheet_action">Çalışma belgesi…</string>
+    <string name="portfolio_export_address_unobserved">adres bu tarihte izlenmiyordu – dahil değil</string>
+    <string name="portfolio_export_button">CSV dışa aktar</string>
+    <string name="portfolio_export_col_amount">Miktar</string>
+    <string name="portfolio_export_col_coin">Coin</string>
+    <string name="portfolio_export_col_note">Not</string>
+    <string name="portfolio_export_col_price">Fiyat USDT</string>
+    <string name="portfolio_export_col_rate">Kur USDT→%1$s</string>
+    <string name="portfolio_export_col_value">Değer USDT</string>
+    <string name="portfolio_export_col_value_cur">Değer %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># Referans tarihi %1$s, para birimi %2$s, %3$s döviz kuru</string>
+    <string name="portfolio_export_currency">Para birimi: %1$s</string>
+    <string name="portfolio_export_date">Referans tarihi</string>
+    <string name="portfolio_export_done">Dışa aktarım kaydedildi</string>
+    <string name="portfolio_export_estv_note">Servet vergisi için ESTV %1$s kur listesinin resmî yıl sonu değerleri geçerlidir (listede varsa): %2$s</string>
+    <string name="portfolio_export_failed">Dışa aktarım başarısız</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">Dışa aktarım başarısız: dosya yazılamadı – kayıt konumu artık yok veya yazmaya kapalı</string>
+    <string name="portfolio_export_failed_prices">Dışa aktarım başarısız: fiyatlar eksik – bağlantı yok veya borsa yanıt vermiyor</string>
+    <string name="portfolio_export_from_address">adresten – alış fiyatı yok</string>
+    <string name="portfolio_export_hint">Seçilen günün sonundaki varlıklar; USDT cinsinden günlük kapanış fiyatıyla (UTC) değerlenir ve o günün ECB referans kuruyla çevrilir. Para birimini “Şuna çevir” ile değiştir.</string>
+    <string name="portfolio_export_incomplete">eksik</string>
+    <string name="portfolio_export_no_fx">döviz kuru yok</string>
+    <string name="portfolio_export_no_price">fiyat yok</string>
+    <string name="portfolio_export_running">Geçmiş fiyatlar alınıyor…</string>
+    <string name="portfolio_export_title">Referans tarihi dışa aktarımı</string>
+    <string name="portfolio_export_today_hint">Bugün henüz bitmedi: günlük kapanış fiyatı yerine güncel fiyat kullanılıyor.</string>
+    <string name="portfolio_export_total">Toplam</string>
+    <string name="portfolio_export_unchecked">doğrulanmadı (eşleşen fiyat yok)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">görünürde zarar (superficial loss) – düzeltilmiş maliyet esasına (ACB) eklendi</string>
+    <string name="tax_export_at_wallet_note">Avusturya: coin ve cüzdan (borsa) bazında hareketli ortalama – cüzdanlar arası transferler maliyeti de taşır – ödüller 0 edinim maliyetiyle – yeni varlık ücretsiz hesaplanır (ücretler indirilemez) – lending faizi alındığı andaki değerle (yüzde 27,5 ile gelir).</string>
+    <string name="tax_export_avg_cost_rates">alış tarihlerindeki kurlarla maliyet (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">Servet vergisi hesaplanmadı – ESTV kur listesi: %1$s</string>
+    <string name="tax_export_col_acquired">Alış tarihi</string>
+    <string name="tax_export_col_adjustment">İndirilemeyen zarar %1$s</string>
+    <string name="tax_export_col_cost">Maliyet %1$s</string>
+    <string name="tax_export_col_date">Tarih</string>
+    <string name="tax_export_col_days">Elde tutma süresi (gün)</string>
+    <string name="tax_export_col_gain">Kâr %1$s</string>
+    <string name="tax_export_col_gross">Ücret öncesi fiyat %1$s</string>
+    <string name="tax_export_col_long_term">elde tutma &gt; 1 yıl</string>
+    <string name="tax_export_col_portfolio_value">Portföy değeri %1$s</string>
+    <string name="tax_export_col_proceeds">Satış geliri %1$s</string>
+    <string name="tax_export_col_sold">Satış tarihi</string>
+    <string name="tax_export_cost_incomplete">toplam edinim maliyeti eksik</string>
+    <string name="tax_export_cost_missing">alış fiyatı eksik</string>
+    <string name="tax_export_fee_consumed">Ücret girişin tamamını tüketiyor</string>
+    <string name="tax_export_fee_leg">başka coin ile ücret</string>
+    <string name="tax_export_fee_row">Ücret</string>
+    <string name="tax_export_fee_value_missing">üçüncü coin\'deki ücretin değeri olmadan</string>
+    <string name="tax_export_gains">Gerçekleşen elden çıkarmalar (CSV)</string>
+    <string name="tax_export_gains_title">Gerçekleşen elden çıkarmalar %1$s</string>
+    <string name="tax_export_gift">Hediye</string>
+    <string name="tax_export_holdings_cutoff">%1$s itibarıyla varlıklar (CSV)</string>
+    <string name="tax_export_holdings_title">%1$s itibarıyla varlıklar</string>
+    <string name="tax_export_income">Gelir (CSV)</string>
+    <string name="tax_export_income_title">Gelir %1$s</string>
+    <string name="tax_export_info_template">Şablon: %1$s · Yöntem: %2$s · Vergi yılı: %3$s · Para birimi: %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">ödenmiş lotu olmayan ağ ücreti maliyeti</string>
+    <string name="tax_export_match_pool">Section 104 uyarınca ortak havuz (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">aynı gün (HMRC)</string>
+    <string name="tax_export_match_thirty_day">30 gün kuralı (HMRC)</string>
+    <string name="tax_export_method_change_warning">Yöntem veya şablon değişti mi? Önceki yıllar da yeniden hesaplanır – zaten beyan ettiklerinle karşılaştır.</string>
+    <string name="tax_export_method_overridden">Şablon %1$s hesaplar – %2$s değil</string>
+    <string name="tax_export_new_holding">1.3.2021’den itibaren edinildi</string>
+    <string name="tax_export_no">hayır</string>
+    <string name="tax_export_old_holding">1.3.2021’den önce edinildi</string>
+    <string name="tax_export_oversold">kaydedilenden fazla satıldı</string>
+    <string name="tax_export_payment">Kriptoyla ödeme</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">satış fiyatı eksik</string>
+    <string name="tax_export_proceeds_without_cost">Alış fiyatı olmadan satış geliri</string>
+    <string name="tax_export_realized_differs">Vergi CSV’si “gerçekleşen”den farklı olabilir (ülkenin vergi kuralları).</string>
+    <string name="tax_export_rule">&gt; 1 yıl: alış tarihi + 1 takvim yılından sonra satıldı. Tarihler yerel saatle. Kurlar: işlem gününün ECB günlük kuru; yoksa en fazla 7 gün öncesine kadarki son kur.</string>
+    <string name="tax_export_rules_date">Kurallar tarihi: %1$s</string>
+    <string name="tax_export_rules_stale">Kurallar %1$s tarihli – %2$s için oranlar ve muafiyetler değişmiş olabilir. Değerleri kontrol et.</string>
+    <string name="tax_export_spouse_gift">eşe/partnere – kâr yok, zarar yok</string>
+    <string name="tax_export_summary">Yıllık özet %1$s (CSV)</string>
+    <string name="tax_export_swap">takas</string>
+    <string name="tax_export_tax_year">Vergi yılı</string>
+    <string name="tax_export_transfer_fee_info">USDT/nakit transfer ücreti – zarar değil, maliyete dahil değil, yalnızca bilgi</string>
+    <string name="tax_export_unassigned_fee">ücret atanmadı – maliyet bilinmiyor</string>
+    <string name="tax_export_usdt_usd_note">USDT, USDT/USD günlük kapanışıyla çevrildi; kapanış yoksa 1 USD (satırda belirtilir)</string>
+    <string name="tax_export_value_estimated">Tahmini değer (günlük kapanış)</string>
+    <string name="tax_export_value_missing">alındığı andaki değer eksik</string>
+    <string name="tax_export_wallet">Cüzdan: %1$s</string>
+    <string name="tax_export_wallet_unspecified">belirtilmedi</string>
+    <string name="tax_export_withdrawal_fee">Çekim ücreti</string>
+    <string name="tax_export_withdrawal_fee_info">USDT/nakit çekim ücreti – zarar değil, yalnızca bilgi</string>
+    <string name="tax_export_workpaper_disclaimer">Çalışma belgesi – vergi beyannamesi ve vergi tavsiyesi değildir</string>
+    <string name="tax_export_workpaper_title">Çalışma belgesi</string>
+    <string name="tax_export_year_local_zone">Tarihler yerel saatle (%1$s)</string>
+    <string name="tax_export_yes">evet</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">Lending faizi (alındığı andaki değer)</string>
+    <string name="tax_line_at_old_long">1.3.2021’den önce edinildi – elde tutma &gt; 1 yıl: genellikle vergiye tabi değil – kontrol et</string>
+    <string name="tax_line_at_rate">Özel oran yüzde 27,5: 1.3.2021’den itibaren edinilip 1.3.2022’den itibaren satılanların neti + faiz</string>
+    <string name="tax_line_au_discounted">Zararlar ve yüzde 50 indirim sonrası net sermaye kazancı</string>
+    <string name="tax_line_ca_taxable">Vergiye tabi sermaye kazancı (dahil etme oranı 1/2)</string>
+    <string name="tax_line_ch_income">Ödüller listelendi – işlem için bkz. ESTV çalışma belgesi</string>
+    <string name="tax_line_ch_private">Özel varlıklarda sermaye kazançları: hesaplanmadı – sınıflandırma için bkz. ESTV</string>
+    <string name="tax_line_ch_wealth">Servet vergisi: hesaplanmaz – varlık CSV’si 31.12 tarihli borsa fiyatı × USD/CHF kullanır – vergi değerleri: ESTV kur listesi</string>
+    <string name="tax_line_de_long">Elde tutma &gt; 1 yıl: § 23 EStG\'ye göre genellikle vergiye tabi değil – kontrol et</string>
+    <string name="tax_line_denied_loss">İndirilemeyen zararlar (görünürde zarar / superficial loss)</string>
+    <string name="tax_line_fr_outflow">Satışsız çıkışlar (çekimler) – toplam edinim maliyeti orantılı olarak düşürüldü</string>
+    <string name="tax_line_fr_rate">Sabit oran yüzde 12,8 artı sosyal katkılar (veya tercihe bağlı tarife)</string>
+    <string name="tax_line_fr_threshold">Yılda 305 €’ya kadar elden çıkarmalar: genellikle muaf (satış fiyatları toplamı) – kontrol et</string>
+    <string name="tax_line_gains">Kârlar</string>
+    <string name="tax_line_income">Gelir (ödüller alındığı andaki değerle)</string>
+    <string name="tax_line_jp_misc">Diğer gelirler (雑所得): net kâr + gelir</string>
+    <string name="tax_line_long_net">Net – elde tutma &gt; 1 yıl</string>
+    <string name="tax_line_losses">Zararlar</string>
+    <string name="tax_line_net">Net kâr/zarar</string>
+    <string name="tax_line_new_net">Net – 1.3.2021’den itibaren edinildi, 1.3.2022’den itibaren satıldı</string>
+    <string name="tax_line_old_long_net">Net – 1.3.2021’den önce edinildi – elde tutma &gt; 1 yıl</string>
+    <string name="tax_line_old_short_net">Net – spekülatif işlemler (eski mevzuat): 1.3.2021’den önce edinilip ≤ 1 yıl tutulan veya 1.3.2022’den önce satılan</string>
+    <string name="tax_line_proceeds">Satış gelirleri</string>
+    <string name="tax_line_short_net">Net – elde tutma ≤ 1 yıl</string>
+    <string name="tax_line_transfer_fees">Transfer ücretleri (kendi cüzdanların)</string>
+    <string name="tax_line_uk_after_exempt">Muaf tutarın üzerindeki net kâr (yalnızca kripto)</string>
+    <string name="tax_line_uk_exempt">Yıllık muaf tutar (Annual Exempt Amount) – tüm elden çıkarmalar için birlikte geçerli, burada tamamı düşüldü</string>
+    <string name="tax_line_us_terms">Kısa vadeli (≤ 1 yıl): olağan oranlar – uzun vadeli (&gt; 1 yıl): sermaye kazancı oranları</string>
+    <string name="tax_line_withdrawal_fees">Çekim ücretleri</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">sınırın altında</string>
+    <string name="tax_de_col_item">Kalem</string>
+    <string name="tax_de_disclaimer">Yol gösterici – vergi beyannamesi ve vergi tavsiyesi değildir.</string>
+    <string name="tax_de_explain_below">%1$s’ye kadar: sınırın altında (yol gösterici).</string>
+    <string name="tax_de_explain_loss">Net zarar: bu satışlarda vergi yok. § 23 EStG kapsamındaki zararlar yalnızca özel satış kazançlarıyla mahsup edilir – aynı yıl ya da önceki yıla geri ve sonraki yıllara ileri taşınarak (§ 23 Abs. 3 / § 10d EStG). Zararın tespit edilmesi için vergi beyannamende bildir.</string>
+    <string name="tax_de_explain_reached">%1$s itibarıyla tutarın tamamı sayılır (muafiyet sınırı – indirim değil).</string>
+    <string name="tax_de_explain_unknown">Kontrol edilemez: döviz kurları / alış fiyatları veya elde tutma süreleri eksik.</string>
+    <string name="tax_de_income_limit">Muafiyet sınırı hizmetler (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">Sınırlar yılın tüm özel satışları veya hizmetleri için birlikte geçerlidir – uygulama dışındakiler dahil.</string>
+    <string name="tax_de_loading">Hesaplanıyor…</string>
+    <string name="tax_de_long_gains">Kârlar – elde tutma &gt; 1 yıl</string>
+    <string name="tax_de_long_losses">Zararlar – elde tutma &gt; 1 yıl</string>
+    <string name="tax_de_loss">net zarar – yalnızca özel satış kazançlarıyla mahsup edilebilir (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">Muafiyet sınırı özel satışlar (§ 23 EStG)</string>
+    <string name="tax_de_reached">sınıra ulaşıldı – genellikle tutarın tamamı sayılır – kontrol et</string>
+    <string name="tax_de_short_gains">Kârlar – elde tutma ≤ 1 yıl</string>
+    <string name="tax_de_short_losses">Zararlar – elde tutma ≤ 1 yıl</string>
+    <string name="tax_de_unclassified">Elde tutma süresi olmadan</string>
+    <string name="tax_de_unknown">kontrol edilemez</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">Avusturya</string>
+    <string name="tax_template_au">Avustralya</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">Beta: ülke kuralları basitleştirildi, henüz bir vergi uzmanınca kontrol edilmedi, vergi beyannamesinden önce kontrol et. Bir hata mı buldun? %1$s üzerinden bildir – herkese yardımcı olur.</string>
+    <string name="tax_template_ca">Kanada</string>
+    <string name="tax_template_ch">İsviçre</string>
+    <string name="tax_template_confirm_text">Beta, basitleştirilmiş kurallar, diğer platformlardaki işlemler eksik – beyannameden önce kontrol et.</string>
+    <string name="tax_template_confirm_title">Vergi şablonu (beta)</string>
+    <string name="tax_template_current">Şablon: %1$s · Yöntem: %2$s · Para birimi: %3$s</string>
+    <string name="tax_template_de">Almanya</string>
+    <string name="tax_template_fr">Fransa</string>
+    <string name="tax_template_hint">Yalnızca yol gösterici: çalışma belgesinin yöntemini / vergi yılını ve özetini belirler. Portföy kartı tarafsız kalır – hediyeler ve transfer ücretleri çalışma belgesinden farklı olabilir.</string>
+    <string name="tax_template_jp">Japonya</string>
+    <string name="tax_template_neutral">Tarafsız (tüm ülkeler)</string>
+    <string name="tax_template_suggestion">Bölgen için öneri: %1$s</string>
+    <string name="tax_template_title">Vergi şablonu</string>
+    <string name="tax_template_uk">Birleşik Krallık</string>
+    <string name="tax_template_us">ABD</string>
+    <string name="tax_template_use">%1$s kullan</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">Eski/yeni varlık – hareketli ortalama</string>
+    <string name="tax_method_ca_acb">Ortalama düzeltilmiş maliyet esası (ACB – görünürde zarar kuralı / superficial loss)</string>
+    <string name="tax_method_fr_pta">Toplam edinim fiyatı (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">Toplam ortalama (総平均法)</string>
+    <string name="tax_method_uk_pool">Section 104 uyarınca ortak havuz (Section 104 pool – aynı gün / 30 gün)</string>
+    <string name="tax_note_at">Coin ve cüzdan bazında hareketli ortalama – tüm cüzdanlar genelinde değil (KryptowährungsVO § 2). Ödüller yeni varlığa 0 edinim maliyetiyle girer (BMF: staking / airdrop) – gelir dosyası onları alındığı andaki değerle listeler. 1.3.2021’den itibaren edinilen varlıkta ücretler indirilemez (§ 27a f. 4 no. 2, § 20 f. 2 EStG): maliyet ve gelir ücretsiz hesaplanır. Lending faizi (CSV içe aktarmadaki tür veya not) alındığı anda yüzde 27,5 ile gelirdir ve bu değeri edinim maliyeti olarak korur.</string>
+    <string name="tax_note_at_staking">Kendi coinlerinle staking ve airdrop’lar: alındığı andaki değer vergi açısından önemsizdir – yasaya göre edinim maliyeti 0’dır (§ 27b Abs. 2 EStG; BMF “Kryptowährungen”). Vergi yalnızca satışta doğar.</string>
+    <string name="tax_note_fr">Satışlar ve kripto ile ödenen ücretler elden çıkarmadır – takaslar ertelenir. Satışta kripto ile ödenen ücret ücret öncesi fiyata dahil edilir – aksi halde kendi değeriyle ayrı bir elden çıkarmadır. Portföy değeri günlük kapanışlardan – biri eksikse maliyet boş kalır.</string>
+    <string name="tax_note_network_fee">Kripto olarak ödenen ağ ücreti (kendi cüzdanına transfer, çekim), ücret coinlerinin piyasa değeriyle elden çıkarılmasıdır – kâr veya zarar yalnızca bu coinler üzerindedir, ücretin tamamı zarar değildir (%1$s). Girilmiş fiyat yoksa: aynı günün kapanışı (UTC); kapanış yoksa satış tutarı boş kalır.</string>
+    <string name="tax_note_specific_id">Özel tanımlama (Specific Identification) desteklenmiyor – FIFO geçerli (ilk alınan – ilk satılan).</string>
+    <string name="tax_note_spouse_gift">“Eşe / partnere” olarak işaretlenen bağış kârsız ve zararsızdır: satış tutarı = maliyetin; bunu partnerin devralır (%1$s).</string>
+    <string name="tax_note_stable_swap">Elinde tuttuğun bir stablecoin (USDT/USDC/DAI …) karşılığında satış burada kriptodan kriptoya sayılır ve vergilendirilmez – bunu stablecoin’e takas olarak kaydet. Yalnızca euro karşılığı satış vergilendirilir – “Satım” euro karşılığı satış sayılır.</string>
+    <string name="tax_note_transfer_fee">Kendi cüzdanların arasındaki bir transferde USDT veya nakit ücret için de aynısı geçerlidir: maliyete eklenmez, yalnızca bilgi olarak gösterilir.</string>
+    <string name="tax_note_uk">HMRC’ye göre eşleştirme: aynı gün → sonra sonraki 30 gün → sonra Section 104 uyarınca ortak havuz (Section 104 pool).</string>
+    <string name="tax_note_us_transition">1.1.2025 geçişi (Rev. Proc. 2024-28, safe harbor): önceki yıllarda tüm cüzdanlarda FIFO kullanıldıysa, 31.12.2024 itibarıyla kalan partiler coin’leri tutan cüzdanlara gider – en eski coin’leri tutan cüzdan en eski maliyeti alır. Bu dağıtım uygulamanın kuralıdır – kendi kayıtlarınla karşılaştır.</string>
+    <string name="tax_note_us_wallet">2025 vergi yılından itibaren IRS cüzdan/borsa bazında maliyet istiyor (Rev. Proc. 2024-28) – dışa aktarma 2025’ten itibaren cüzdan bazında FIFO kullanır – 2025 öncesinde tüm cüzdanlar genelinde FIFO, maliyet yöntemin cüzdan bazında FIFO ise cüzdan bazında FIFO kullanılır.</string>
+    <string name="tax_note_withdrawal_fee">USDT veya nakit çekim ücreti zarar değildir: nakit ücret indirilemez, USDT ücreti kârsız bir nominal değerden elden çıkarmadır – yalnızca bilgi olarak gösterilir (%1$s).</string>
+    <string name="tax_summary_at_interest_income">sayılır: alındığı anda yüzde 27,5 özel oranla gelir (§ 27b f. 2 no. 1 EStG / BMF) – coinler bu değeri edinim maliyeti olarak korur</string>
+    <string name="tax_summary_at_reward_info">yalnızca bilgi için – hiçbir toplamda yok: ödüller yeni varlığa 0 edinim maliyetiyle girer ve yalnızca satışta vergilendirilir (zaten kazançlarda) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">1.1.–28.2.2022: yüzde 27,5 seçeneği mümkün</string>
+    <string name="tax_summary_at_withdrawal_fee">Çekim ücreti – yeni varlıkla mahsup edilmedi (özel oranda giderler indirilemez, § 20 f. 2 EStG)</string>
+    <string name="tax_summary_ch_fifo_info">yalnızca bilgi için – uygulamanın FIFO hesabı – sınıflandırılmadı – bkz. ESTV</string>
+    <string name="tax_summary_ch_year_end_value">31.12 itibarıyla varlık CSV’sindeki değer = borsa fiyatı × USD/CHF – ESTV kur listesindeki vergi değerleri değil</string>
+    <string name="tax_summary_de_withdrawal_fee">Çekim ücreti – § 23 kapsamında mahsup edilmedi, gider olarak indirilebilirliğini kontrol et (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">hesaplanmadı – ESTV kur listesi: %1$s</string>
+    <string name="tax_summary_orientation">Yol gösterici</string>
+    <string name="tax_summary_orientation_block">Yol gösterici – vergi tavsiyesi değil – tarh değil</string>
+    <string name="tax_summary_orientation_item">Yol gösterici: %1$s</string>
+    <string name="tax_summary_title">Yıllık özet %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">USDT/nakit transfer ücretleri – zarar değil, maliyete dahil değil, yalnızca bilgi</string>
+    <string name="tax_summary_withdrawal_fee_info">USDT/nakit çekim ücretleri – zarar sayılmaz, yalnızca bilgi</string>
+
+    <string name="tax_line_at_old_speculation_limit">Spekülatif işlemler (eski mevzuat, ≤ 1 yıl tutulmuş): muafiyet sınırı (§ 31 (3) EStG eski hâli)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">1.3.2022’den önce lending faizi (alındığı andaki değer)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">1.3.2022’den önce faiz: eski mevzuat (gelir vergisi tarifesi), yüzde 27,5 değil</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">1.3.2022’den önce – bir uzmanla kontrol et</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">Faiz – tahsilatta vergiye tabi</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">Staking – yalnızca bilgi amaçlı (edinme maliyeti 0, satışta vergilendirilir)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">Toplam faiz (vergiye tabi)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">Toplam staking (bilgi)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">Net sermaye zararı (devreden)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">seçenek olmadan: 1.1.–28.2.2022 satışları dahil</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">1.3.2022’den önce staking: edinim maliyeti 0 alındı – bir uzmanla kontrol et</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">30 gün kuralı bu rakamları hâlâ değiştirebilir (%1$s tarihine kadarki alımlar)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">Ücretlerden önceki satış hasılatı bildirim sınırının üzerinde (50.000 £; 2020/21–2022/23: 49.200 £): Self Assessment’e kayıtlıysan vergiye tabi kazanç olmasa da HMRC’ye bildirim gerekli</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">Servet değeri 31.12.%1$s (yol gösterici)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">Esas olan ESTV kur listesidir (ictax.admin.ch). Listede yer almayan coinler için genellikle borsanın kapanış fiyatı geçerlidir. Servet vergisi hesaplanmadı.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – varlık %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">hesaplanmadı</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">İzlenen adresler okunamadı – bakiyeleri bu dosyada eksik</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">İzlenen adreslerin partileri alış tarihlerinden itibaren sayılır; adresin bugünkü bakiyesi daha düşükse azaltılır.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">İzlenen adresler toplam değere dahildir ancak edinme maliyetleri yoktur – bu nedenle kazanç büyük olasılıkla fazla yüksektir. Maliyeti alım olarak kaydet.</string>
+    <string name="tax_summary_fr_rewards_income">Tutar, ödüllerin alındığında gelir olarak vergilendirildiğini varsayar (alındığı andaki değer edinim maliyetinde) – aksi halde ihtiyatlı yorum edinim maliyetinin 0 olmasıdır.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">Fiyatı girilmemiş piyasa değerleri (ücretler, hediye/ödeme, takas, ödüller, ağ ücretleri, portföy değeri) işlem gününün günlük kapanışından (UTC)</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">Dosyalar varlıkları, tutarları, tarihleri ve adresleri içerir.</string>
+</resources>

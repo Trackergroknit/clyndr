@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Монеты не выбраны</string>
+    <string name="watch_loading">Загрузка…</string>
+    <string name="watch_error">Биржи недоступны</string>
+    <string name="watch_updated">На %1$s</string>
+    <string name="watch_refresh">Обновить</string>
+    <string name="watch_choose">Выбрать монеты</string>
+    <string name="watch_notify_channel">С телефона</string>
+    <string name="watch_alarm_channel">Оповещения с телефона</string>
+    <string name="watch_choose_hint">Монеты: не более %1$d</string>
+    <string name="watch_complication_label">Курс</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s за 24 часа</string>
+    <string name="watch_list_from_phone">Список с телефона</string>
+    <string name="watch_phone_empty">На телефоне нет избранного</string>
+    <string name="watch_portfolio">Портфель</string>
+    <string name="watch_portfolio_today">%1$s сегодня</string>
+    <string name="a11y_watch_portfolio_hidden">сумма скрыта</string>
+    <string name="watch_portfolio_off">выкл.</string>
+    <string name="watch_portfolio_turn_on">включите на телефоне</string>
+    <string name="a11y_watch_outdated">Курс устарел</string>
+    <string name="a11y_watch_no_price_unreachable">нет курса, %1$s недоступна</string>
+    <string name="a11y_watch_no_price_phone_only">нет курса, часы не могут загрузить эту пару</string>
+    <string name="a11y_watch_no_price_via_phone">нет курса, курсы %1$s часы получают только с телефона</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">нет курса, биржи сейчас недоступны</string>
+    <string name="watch_no_price_phone">только с телефона</string>
+    <string name="watch_no_price_unreachable">недоступно</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">последнее обновление %1$d минуту назад</item>
+        <item quantity="few">последнее обновление %1$d минуты назад</item>
+        <item quantity="many">последнее обновление %1$d минут назад</item>
+        <item quantity="other">последнее обновление %1$d минуты назад</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">последнее обновление %1$d час назад</item>
+        <item quantity="few">последнее обновление %1$d часа назад</item>
+        <item quantity="many">последнее обновление %1$d часов назад</item>
+        <item quantity="other">последнее обновление %1$d часа назад</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">последнее обновление %1$d день назад</item>
+        <item quantity="few">последнее обновление %1$d дня назад</item>
+        <item quantity="many">последнее обновление %1$d дней назад</item>
+        <item quantity="other">последнее обновление %1$d дня назад</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s больше не предоставляет цены</string>
+</resources>

@@ -1,0 +1,523 @@
+{
+  "description": "Stichtag-Export (CutoffExport.kt / CutoffExport.swift) exakt: holdings = exakte Mengen (Text), prices = Tagesschluss in USDT (Text), fxRate = USD→Ziel (Text, null = keiner), unchecked = ungeprüfte Coins, unavailable (optional) = Coins ohne Kurs, weil eine Quelle bzw. der aktuelle Kurs gerade nicht abrufbar war (Hinweis «nicht abrufbar», geht vor «ungeprüft»; zählt wie «kein Kurs» als unvollständig). Wert = Menge × Kurs, Zielwert = Wert × Devisenkurs, je 34 gültige Stellen (halbe auf gerade); gerundet wird nur im Text (HALF_UP): Geld 2, Devisenkurs 6, Kurs 10 Nachkommastellen bzw. 10 gültige Stellen, Menge exakt (max. 18). Total = Summe der GERUNDETEN Zeilenwerte (Nachsummieren der Spalte geht auf, z. B. 0.44 + 123.46 = 123.90 statt exakt 123.89). expected = CSV-Zeilen ab der ersten Datenzeile bis Total (ohne Kommentar und Kopf), Texte: noPrice «kein Kurs», noFx «kein Devisenkurs», unchecked «ungeprüft», incomplete «unvollständig», total «Total». Mit Double wären u. a. ETH 0.075×3 (0.22 statt 0.23) und XRP+ZZZ falsch. addressCases: Stichtag mit beobachteten Adressen wie die Karte (AddressCutoff.at + holdingsAt + addressRows): Posten im Bestand, Adress-Zeile nur für den Rest ohne Einstand, eine erfasste Umbuchung zur Adresse zählt einmal; expected = CSV-Zeilen nach dem Kommentar (Texte wie oben, fromAddress «aus Adresse», addressLots «Posten nach Beobachtung»), Währung CHF, Ende des Tags in zone. referenceCases: CutoffExport.referencePrices(current, unchecked, unverified) — Bezugskurse der Identitaetspruefung fuer die Tagesschluesse: nur gueltige (> 0, endlich) aktuelle Kurse, ohne ungepruefte Kerzenkurse (unchecked) und ohne Binance-Kurse mit unbestaetigtem Token (unverified, «Kurs ungeprueft»); fehlt ein Coin, ist sein Tagesschluss «ungeprueft» (Zeile wie unchecked in cases: ohne Kurs, Hinweis «ungeprüft», Total «unvollständig»). NaN steht als Text \"NaN\". chainReferenceCases: CutoffExport.referenceOf(coin, layers) — Bezugskurs des Wertverlaufs (Speicher, dann gemerkter Stand): der erste geprüfte Kurs nach derselben Regel; expected null = keiner (Tagesschlüsse nicht bestätigt).",
+  "cases": [
+    {
+      "name": "exact products and sum",
+      "separator": ";",
+      "decimal": ".",
+      "holdings": [
+        [
+          "BTC",
+          "123456789.123456789"
+        ],
+        [
+          "ETH",
+          "0.075"
+        ],
+        [
+          "FOO",
+          "2"
+        ],
+        [
+          "SOL",
+          "0.000000000000000001"
+        ],
+        [
+          "USDT",
+          "0.3"
+        ],
+        [
+          "XRP",
+          "0.105"
+        ],
+        [
+          "ZZZ",
+          "0.105"
+        ]
+      ],
+      "prices": {
+        "BTC": "12345.6789",
+        "ETH": "3",
+        "SOL": "150.5",
+        "XRP": "1",
+        "ZZZ": "2"
+      },
+      "fxRate": "0.79123",
+      "unchecked": [],
+      "expected": [
+        "BTC;123456789.123456789;12345.6789;1524157876543.21;0.79123;1205959436657.28;",
+        "ETH;0.075;3;0.23;0.79123;0.18;",
+        "FOO;2;;;0.79123;;kein Kurs",
+        "SOL;0.000000000000000001;150.5;0.00;0.79123;0.00;",
+        "USDT;0.3;1;0.30;0.79123;0.24;",
+        "XRP;0.105;1;0.11;0.79123;0.08;",
+        "ZZZ;0.105;2;0.21;0.79123;0.17;",
+        "Total;;;1524157876544.06;0.79123;1205959436657.95;unvollständig"
+      ]
+    },
+    {
+      "name": "decimal comma, halfway after fx",
+      "separator": ";",
+      "decimal": ",",
+      "holdings": [
+        [
+          "ADA",
+          "0.145"
+        ],
+        [
+          "DOT",
+          "1000000000.000000001"
+        ],
+        [
+          "ETH",
+          "0.1"
+        ]
+      ],
+      "prices": {
+        "ADA": "3",
+        "DOT": "0.000000123456789",
+        "ETH": "0.2"
+      },
+      "fxRate": "1.1",
+      "unchecked": [
+        "ETH"
+      ],
+      "expected": [
+        "ADA;0,145;3;0,44;1,1;0,48;",
+        "DOT;1000000000,000000001;0,000000123456789;123,46;1,1;135,80;",
+        "ETH;0,1;;;1,1;;ungeprüft",
+        "Total;;;123,90;1,1;136,28;unvollständig"
+      ]
+    },
+    {
+      "name": "no fx, comma separator",
+      "separator": ",",
+      "decimal": ".",
+      "holdings": [
+        [
+          "BTC",
+          "0.30000000000000000"
+        ],
+        [
+          "PEPE",
+          "98765432109.87654321"
+        ]
+      ],
+      "prices": {
+        "BTC": "87654.321",
+        "PEPE": "0.00000000003"
+      },
+      "fxRate": null,
+      "unchecked": [],
+      "expected": [
+        "BTC,0.3,87654.321,26296.30,,,kein Devisenkurs",
+        "PEPE,98765432109.87654321,0.00000000003,2.96,,,kein Devisenkurs",
+        "Total,,,26299.26,,,kein Devisenkurs"
+      ]
+    },
+    {
+      "name": "unavailable source: own note, never unchecked or no price",
+      "separator": ";",
+      "decimal": ".",
+      "holdings": [
+        [
+          "BAR",
+          "3"
+        ],
+        [
+          "BTC",
+          "1"
+        ],
+        [
+          "FOO",
+          "2"
+        ]
+      ],
+      "prices": {
+        "BTC": "100"
+      },
+      "fxRate": "0.9",
+      "unchecked": [
+        "BAR"
+      ],
+      "unavailable": [
+        "BAR",
+        "FOO"
+      ],
+      "expected": [
+        "BAR;3;;;0.9;;nicht abrufbar",
+        "BTC;1;100;100.00;0.9;90.00;",
+        "FOO;2;;;0.9;;nicht abrufbar",
+        "Total;;;100.00;0.9;90.00;unvollständig"
+      ]
+    }
+  ],
+  "addressCases": [
+    {
+      "name": "recorded transfer to an address with lot: counted once (1.4, not 1.7)",
+      "date": "2023-12-31",
+      "zone": "UTC",
+      "method": "FIFO",
+      "addresses": [
+        {
+          "id": 7,
+          "chain": "BTC",
+          "address": "bc1qtestledgerin",
+          "label": "Ledger",
+          "lastBalance": "1.3",
+          "lastUpdated": 1703980800000,
+          "costLots": [
+            {
+              "id": 1,
+              "coin": "BTC",
+              "t": 1551398400000,
+              "amount": "1",
+              "price": "4000"
+            }
+          ]
+        }
+      ],
+      "trades": [
+        {
+          "id": 1,
+          "coin": "BTC",
+          "type": "BUY",
+          "amount": "0.5",
+          "price": "20000",
+          "time": 1600000000000,
+          "exchange": "Binance"
+        },
+        {
+          "id": 2,
+          "coin": "BTC",
+          "type": "TRANSFER",
+          "amount": "0.3",
+          "time": 1610000000000,
+          "transferFrom": "Binance",
+          "transferTo": "Ledger"
+        },
+        {
+          "id": 3,
+          "coin": "BTC",
+          "type": "SELL",
+          "amount": "0.1",
+          "price": "30000",
+          "time": 1650000000000,
+          "exchange": "Binance"
+        }
+      ],
+      "prices": {
+        "BTC": "40000"
+      },
+      "fxRate": "0.9",
+      "expected": [
+        "Coin;Menge;Kurs USDT;Wert USDT;Kurs;Wert;Hinweis",
+        "BTC;1.4;40000;56000.00;0.9;50400.00;",
+        "Total;;;56000.00;0.9;50400.00;"
+      ]
+    },
+    {
+      "name": "recorded transfer to an address without lot: address row without the transfer",
+      "date": "2023-12-31",
+      "zone": "UTC",
+      "method": "FIFO_WALLET",
+      "addresses": [
+        {
+          "id": 9,
+          "chain": "BTC",
+          "address": "bc1qtestnolotin",
+          "label": "Ledger",
+          "lastBalance": "1.3",
+          "lastUpdated": 1703980800000
+        }
+      ],
+      "trades": [
+        {
+          "id": 1,
+          "coin": "BTC",
+          "type": "BUY",
+          "amount": "0.5",
+          "price": "20000",
+          "time": 1600000000000,
+          "exchange": "Binance"
+        },
+        {
+          "id": 2,
+          "coin": "BTC",
+          "type": "TRANSFER",
+          "amount": "0.3",
+          "time": 1610000000000,
+          "transferFrom": "Binance",
+          "transferTo": "Ledger"
+        },
+        {
+          "id": 3,
+          "coin": "BTC",
+          "type": "SELL",
+          "amount": "0.1",
+          "price": "30000",
+          "time": 1650000000000,
+          "exchange": "Binance"
+        }
+      ],
+      "prices": {
+        "BTC": "40000"
+      },
+      "fxRate": "0.9",
+      "expected": [
+        "Coin;Menge;Kurs USDT;Wert USDT;Kurs;Wert;Hinweis",
+        "BTC;0.4;40000;16000.00;0.9;14400.00;",
+        "BTC;1;40000;40000.00;0.9;36000.00;aus Adresse",
+        "Total;;;56000.00;0.9;50400.00;"
+      ]
+    },
+    {
+      "name": "lot after the balance check: note line",
+      "date": "2023-12-31",
+      "zone": "UTC",
+      "method": "AVERAGE",
+      "addresses": [
+        {
+          "id": 14,
+          "chain": "BTC",
+          "address": "bc1qtestlatelot",
+          "label": "Ledger",
+          "lastBalance": "0.5",
+          "lastUpdated": 1650000000000,
+          "costLots": [
+            {
+              "id": 1,
+              "coin": "BTC",
+              "t": 1659312000000,
+              "amount": "0.4",
+              "price": "10000"
+            }
+          ]
+        }
+      ],
+      "trades": [],
+      "prices": {
+        "BTC": "40000"
+      },
+      "fxRate": "0.9",
+      "expected": [
+        "Posten nach Beobachtung",
+        "Coin;Menge;Kurs USDT;Wert USDT;Kurs;Wert;Hinweis",
+        "BTC;0.4;40000;16000.00;0.9;14400.00;",
+        "BTC;0.1;40000;4000.00;0.9;3600.00;aus Adresse",
+        "Total;;;20000.00;0.9;18000.00;"
+      ]
+    },
+    {
+      "name": "lot before the first observation: counted from its purchase date, address part not observed",
+      "date": "2024-12-31",
+      "zone": "UTC",
+      "method": "FIFO",
+      "addresses": [
+        {
+          "id": 17,
+          "chain": "BTC",
+          "address": "bc1qtestcutoff17",
+          "label": "Cold",
+          "lastBalance": "0.5",
+          "lastUpdated": 1738368000000,
+          "observations": [
+            {
+              "t": 1738368000000,
+              "b": "0.5"
+            }
+          ],
+          "costLots": [
+            {
+              "id": 1,
+              "coin": "BTC",
+              "t": 1672531200000,
+              "amount": "0.5",
+              "price": "16500"
+            }
+          ]
+        }
+      ],
+      "trades": [],
+      "prices": {
+        "BTC": "40000"
+      },
+      "fxRate": "0.9",
+      "expected": [
+        "Coin;Menge;Kurs USDT;Wert USDT;Kurs;Wert;Hinweis",
+        "BTC;0.5;40000;20000.00;0.9;18000.00;",
+        "BTC;;;;0.9;;aus Adresse, nicht beobachtet",
+        "Total;;;20000.00;0.9;18000.00;unvollständig"
+      ]
+    },
+    {
+      "name": "lot covered by today's balance: counted in full at the cutoff",
+      "date": "2024-12-31",
+      "zone": "UTC",
+      "method": "FIFO",
+      "addresses": [
+        {
+          "id": 18,
+          "chain": "BTC",
+          "address": "bc1qtestcutoff18",
+          "label": "Cold",
+          "lastBalance": "1.0",
+          "lastUpdated": 1740787200000,
+          "observations": [
+            {
+              "t": 1685577600000,
+              "b": "0.5"
+            },
+            {
+              "t": 1740787200000,
+              "b": "1.0"
+            }
+          ],
+          "costLots": [
+            {
+              "id": 1,
+              "coin": "BTC",
+              "t": 1673740800000,
+              "amount": "1",
+              "price": "20000"
+            }
+          ]
+        }
+      ],
+      "trades": [],
+      "prices": {
+        "BTC": "40000"
+      },
+      "fxRate": "0.9",
+      "expected": [
+        "Coin;Menge;Kurs USDT;Wert USDT;Kurs;Wert;Hinweis",
+        "BTC;1;40000;40000.00;0.9;36000.00;",
+        "Total;;;40000.00;0.9;36000.00;"
+      ]
+    }
+  ],
+  "referenceCases": [
+    {
+      "name": "ungeprueft (Token nicht bestaetigt) ist kein Bezug",
+      "current": {
+        "BTC": 100,
+        "BEAM": 0.02,
+        "FOO": 2,
+        "BAR": 0
+      },
+      "unchecked": [
+        "FOO"
+      ],
+      "unverified": [
+        "BEAM"
+      ],
+      "expected": {
+        "BTC": 100
+      }
+    },
+    {
+      "name": "ohne ungepruefte Kurse",
+      "current": {
+        "BTC": 100,
+        "ETH": 3,
+        "BAZ": "NaN"
+      },
+      "unchecked": [],
+      "unverified": [],
+      "expected": {
+        "BTC": 100,
+        "ETH": 3
+      }
+    },
+    {
+      "name": "ungeprueft ohne aktuellen Kurs aendert nichts",
+      "current": {
+        "ETH": 3
+      },
+      "unchecked": [],
+      "unverified": [
+        "BEAM"
+      ],
+      "expected": {
+        "ETH": 3
+      }
+    }
+  ],
+  "chainReferenceCases": [
+    {
+      "name": "Speicher geprueft",
+      "coin": "BTC",
+      "layers": [
+        {
+          "prices": {
+            "BTC": 100
+          }
+        },
+        {
+          "prices": {
+            "BTC": 90
+          }
+        }
+      ],
+      "expected": 100
+    },
+    {
+      "name": "Speicher ungeprueft (Token), gemerkter Stand ebenso: kein Bezug",
+      "coin": "BEAM",
+      "layers": [
+        {
+          "prices": {
+            "BEAM": 0.02
+          },
+          "unverified": [
+            "BEAM"
+          ]
+        },
+        {
+          "prices": {
+            "BEAM": 0.02
+          },
+          "unverified": [
+            "BEAM"
+          ]
+        }
+      ],
+      "expected": null
+    },
+    {
+      "name": "Speicher ungeprueft (Kerze), gemerkter Stand geprueft",
+      "coin": "FOO",
+      "layers": [
+        {
+          "prices": {
+            "FOO": 2
+          },
+          "unchecked": [
+            "FOO"
+          ]
+        },
+        {
+          "prices": {
+            "FOO": 1.9
+          }
+        }
+      ],
+      "expected": 1.9
+    },
+    {
+      "name": "kein Kurs",
+      "coin": "ZZZ",
+      "layers": [
+        {
+          "prices": {}
+        },
+        {
+          "prices": {
+            "BTC": 90
+          }
+        }
+      ],
+      "expected": null
+    }
+  ]
+}

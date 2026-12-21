@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">Alle Treffer</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d Börse</item>
+        <item quantity="other">%1$d Börsen</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">In den geladenen Listen gibt es kein Paar zu diesem Coin.</string>
+    <string name="explorer_coin_not_loaded">Paarlisten noch nicht geladen</string>
+    <string name="explorer_coin_other_pairs">Weitere Paare</string>
+    <string name="explorer_coin_show_pairs">Paare zeigen</string>
+    <string name="explorer_coin_suggested">Vorschlag</string>
+    <string name="explorer_coins_title">Coins</string>
+    <string name="explorer_lists_failed_many">%1$s antworten zurzeit nicht – Paarlisten nicht geladen. Versuch es später nochmals.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d weitere</item>
+        <item quantity="other">+%1$d weitere</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s antwortet zurzeit nicht – Paarliste nicht geladen. Versuch es später nochmals.</string>
+    <string name="explorer_lists_load">Listen laden</string>
+    <string name="explorer_lists_loading">Paarlisten werden geladen… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">Die Paarliste von %1$d Börse ist noch nicht auf dem Gerät.</item>
+        <item quantity="other">Die Paarlisten von %1$d Börsen sind noch nicht auf dem Gerät.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">Lädt je Börse die vollständige öffentliche Liste – für alle gleich. Deine Suche bleibt auf dem Gerät.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">Zuletzt gesucht: %1$s</string>
+    <string name="explorer_recent_clear">Löschen</string>
+    <string name="explorer_recent_clear_a11y">Zuletzt gesuchte Begriffe löschen</string>
+    <string name="explorer_recent_title">Zuletzt gesucht</string>
+    <string name="explorer_search_choose_manually">Börse und Paar selbst wählen</string>
+    <string name="explorer_search_empty">Keine Treffer.</string>
+    <string name="explorer_search_hint">Coin, Paar oder Börse suchen</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">Tippe Name oder Kürzel eines Coins, z. B. Bitcoin oder BTC – dann wählst du das Paar.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">Zur Merkliste hinzufügen</string>
+    <string name="explorer_added_to_watchlist">Zur Merkliste hinzugefügt.</string>
+    <string name="explorer_already_in_watchlist">Dieses Paar steht bereits in der Merkliste.</string>
+    <string name="explorer_exchange_missing">Börse fehlt?</string>
+    <string name="explorer_loading_pairs">Handelspaare werden geladen…</string>
+    <string name="explorer_no_pair_selected">Zuerst ein Paar auswählen.</string>
+    <string name="explorer_no_pairs_yet">Für diese Börse sind noch keine Paare geladen.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d Paar · aktualisiert %2$s</item>
+        <item quantity="other">%1$d Paare · aktualisiert %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">Paare</string>
+    <string name="explorer_price_loading">Kurs wird geladen…</string>
+    <string name="explorer_select_exchange_hint">Wähle eine Börse – ihre Handelspaare laden automatisch.</string>
+    <string name="explorer_select_placeholder">Bitte auswählen</string>
+    <string name="explorer_step_pair">Paar wählen</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">Gewinner</string>
+    <string name="explorer_filter_losers">Verlierer</string>
+    <string name="explorer_filter_volume">Volumen</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">Alle %1$s-Paare dieser Börse</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">%1$d %2$s-Paar gefunden</item>
+        <item quantity="other">%1$d %2$s-Paare gefunden</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">Keine %1$s-Paare auf dieser Börse für den gewählten Kontrakttyp. Zuerst die Börse abgleichen, oder einen anderen Kontrakttyp wählen.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">%1$d Paar in die Merkliste</item>
+        <item quantity="other">Alle %1$d Paare in die Merkliste</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">%1$d hinzugefügt, %2$d bereits vorhanden.</item>
+        <item quantity="other">%1$d hinzugefügt, %2$d bereits vorhanden.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">Das %1$d %2$s-Paar von %3$s kommt in die Merkliste, falls es nicht schon vorhanden ist.</item>
+        <item quantity="other">Alle %1$d %2$s-Paare von %3$s kommen in die Merkliste. Bereits vorhandene werden übersprungen.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">%1$d Paar hinzufügen?</item>
+        <item quantity="other">%1$d Paare hinzufügen?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">Liste ausblenden</string>
+    <string name="explorer_bulk_show_list">Liste anzeigen</string>
+    <string name="explorer_bulk_tap_hint">Paar antippen, um es oben auszuwählen.</string>
+    <string name="explorer_bulk_title">Mehrere Paare auf einmal</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">Lädt die aktuellen Paare der gewählten Börse.</string>
+    <string name="explorer_no_pair_list">Keine Handelspaare</string>
+    <string name="explorer_sync_sheet_last">Zuletzt: %1$s</string>
+    <string name="explorer_sync_never">nie</string>
+    <string name="explorer_sync_sheet_action">Jetzt abgleichen</string>
+    <string name="explorer_sync_sheet_title">Handelspaare abgleichen</string>
+    <string name="explorer_field_coin">Coin</string>
+    <string name="explorer_field_contract">Kontrakt</string>
+    <string name="explorer_field_exchange">Börse</string>
+    <string name="explorer_field_quote">Gegenwährung</string>
+    <string name="explorer_contract_spot">Spot</string>
+    <string name="explorer_reload_pairs">Abgleichen</string>
+    <string name="sync_pairs_count">Handelspaare: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">Hinzufügen</string>
+    <string name="dex_added">%1$s zur Merkliste hinzugefügt.</string>
+    <string name="dex_already">%1$s ist schon in der Merkliste.</string>
+    <string name="dex_intro">Token ausserhalb der grossen Börsen, von dezentralen Börsen (Uniswap, PancakeSwap, Raydium …) über DexScreener. Token suchen und einen seiner Handelspools hinzufügen – Kurse in US-Dollar.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">Pools von %1$s über DexScreener</string>
+    <string name="dex_search_hit_generic">Pools von dezentralen Börsen über DexScreener</string>
+    <string name="dex_liquidity">Liquidität %1$s</string>
+    <string name="dex_no_results">Keine Pools gefunden.</string>
+    <string name="dex_search">Suchen</string>
+    <string name="dex_search_hint">Token-Name, Symbol oder Adresse</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">Alpha-Token</string>
+    <string name="asset_kind_token">Token</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">Geringe Liquidität – kein Alarm</string>
+    <string name="dex_low_liquidity_alarm_hint">Dieser Pool hat weniger als 10’000 USD Liquidität (oder keine Angabe). Schon kleine Beträge bewegen den Kurs, darum lassen sich hier keine Alarme setzen. Bestehende Alarme bleiben, lösen aber erst wieder aus, wenn die Liquidität steigt.</string>
+
+    <string name="explorer_bulk_show_all">Alle anzeigen (%1$d)</string>
+    <string name="dex_token_address_copy">Token-Adresse kopieren</string>
+    <string name="dex_token_address_copied">Token-Adresse kopiert</string>
+    <string name="dex_token_address_label">Token-Adresse, endet auf %1$s</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">%1$d Paar nicht hinzugefügt – deine Merkliste kann höchstens %2$s Paare enthalten.</item>
+        <item quantity="other">%1$d Paare nicht hinzugefügt – deine Merkliste kann höchstens %2$s Paare enthalten.</item>
+    </plurals>
+    <string name="bulk_add_progress">Paare werden hinzugefügt … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">%1$d neues Paar in die Merkliste</item>
+        <item quantity="other">%1$d neue Paare in die Merkliste</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">%1$d neu, %2$d schon in der Merkliste</item>
+        <item quantity="other">%1$d neu, %2$d schon in der Merkliste</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">Alle schon in der Merkliste</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">%1$d Paar wieder entfernen?</item>
+        <item quantity="other">%1$d Paare wieder entfernen?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">Paare, für die du inzwischen einen Alarm gesetzt hast, bleiben.</string>
+    <string name="bulk_undo_expired">Rückgängig ist nicht mehr möglich – die Paare bleiben in der Merkliste.</string>
+    <string name="explorer_section_spot">Spot</string>
+    <string name="explorer_section_futures">Futures</string>
+    <string name="explorer_section_forex">Forex (Referenzkurs)</string>
+    <string name="explorer_market_forex">Devisen</string>
+    <string name="explorer_recent_exchanges_title">Zuletzt genutzte Börsen</string>
+    <string name="explorer_all_exchanges_title">Alle Börsen</string>
+    <string name="explorer_exchanges_title">Börsen</string>
+    <string name="explorer_forex_hint">Tageskurs der Europäischen Zentralbank, nicht live – keine Alarme.</string>
+    <string name="explorer_forex_live">Live (Börse)</string>
+    <string name="explorer_forex_reference">Referenzkurs</string>
+    <string name="explorer_forex_hint_bank">Referenzkurs einer Zentralbank, nicht live – keine Alarme.</string>
+    <string name="explorer_source_ecb">Quelle: EZB</string>
+    <string name="explorer_source_nbu">Quelle: Nationalbank der Ukraine</string>
+    <string name="explorer_source_nbp">Quelle: Polnische Nationalbank</string>
+    <string name="explorer_source_converted">umgerechnet</string>
+</resources>

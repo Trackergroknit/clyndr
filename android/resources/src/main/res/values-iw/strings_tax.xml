@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">ייצוא לתאריך קובע…</string>
+    <string name="portfolio_tax_worksheet_action">מסמך עבודה…</string>
+    <string name="portfolio_export_address_unobserved">הכתובת לא הייתה במעקב בתאריך זה – לא נכללה</string>
+    <string name="portfolio_export_button">ייצוא CSV</string>
+    <string name="portfolio_export_col_amount">כמות</string>
+    <string name="portfolio_export_col_coin">מטבע</string>
+    <string name="portfolio_export_col_note">הערה</string>
+    <string name="portfolio_export_col_price">מחיר USDT</string>
+    <string name="portfolio_export_col_rate">שער USDT→%1$s</string>
+    <string name="portfolio_export_col_value">שווי USDT</string>
+    <string name="portfolio_export_col_value_cur">שווי %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># תאריך קובע %1$s, מטבע %2$s, שער חליפין מ-%3$s</string>
+    <string name="portfolio_export_currency">מטבע: %1$s</string>
+    <string name="portfolio_export_date">תאריך קובע</string>
+    <string name="portfolio_export_done">הייצוא נשמר</string>
+    <string name="portfolio_export_estv_note">למס עושר חלים שערי סוף השנה הרשמיים של רשימת השערים של ESTV %1$s (אם מופיעים): %2$s</string>
+    <string name="portfolio_export_failed">הייצוא נכשל</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">הייצוא נכשל: לא ניתן לכתוב את הקובץ – מיקום השמירה כבר לא קיים או מוגן מפני כתיבה</string>
+    <string name="portfolio_export_failed_prices">הייצוא נכשל: חסרים מחירים – אין חיבור או שהבורסה לא מגיבה</string>
+    <string name="portfolio_export_from_address">מכתובת – בלי מחיר קנייה</string>
+    <string name="portfolio_export_hint">האחזקות בסוף היום שנבחר, לפי מחיר הסגירה היומי (UTC) ב-USDT, מומרות לפי שער הייחוס של ה-ECB באותו יום. אפשר לשנות את המטבע דרך ״המרה ל״.</string>
+    <string name="portfolio_export_incomplete">חלקי</string>
+    <string name="portfolio_export_no_fx">אין שער</string>
+    <string name="portfolio_export_no_price">אין מחיר</string>
+    <string name="portfolio_export_running">טוען מחירים היסטוריים…</string>
+    <string name="portfolio_export_title">ייצוא לתאריך קובע</string>
+    <string name="portfolio_export_today_hint">היום עוד לא הסתיים: במקום מחיר הסגירה היומי נעשה שימוש במחיר הנוכחי.</string>
+    <string name="portfolio_export_total">סה״כ</string>
+    <string name="portfolio_export_unchecked">לא נבדק (אין מחיר תואם)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">הפסד מדומה (superficial loss) – נוסף לבסיס העלות המתואם (ACB)</string>
+    <string name="tax_export_at_wallet_note">אוסטריה: ממוצע נע לכל מטבע וארנק (בורסה) – העברות בין ארנקים לוקחות איתן את עלות הרכישה – תגמולים בעלות רכישה 0 – יתרה חדשה ללא עמלות (אינן ניתנות לניכוי) – ריבית מהלוואות לפי השווי בעת הקבלה (הכנסה בשיעור 27.5 אחוז).</string>
+    <string name="tax_export_avg_cost_rates">עלות הרכישה לפי שערי תאריכי הקנייה (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">מס הון לא חושב – רשימת השערים של ESTV: %1$s</string>
+    <string name="tax_export_col_acquired">תאריך קנייה</string>
+    <string name="tax_export_col_adjustment">הפסד שאינו מותר בניכוי %1$s</string>
+    <string name="tax_export_col_cost">עלות %1$s</string>
+    <string name="tax_export_col_date">תאריך</string>
+    <string name="tax_export_col_days">ימי החזקה</string>
+    <string name="tax_export_col_gain">רווח %1$s</string>
+    <string name="tax_export_col_gross">מחיר לפני עמלות %1$s</string>
+    <string name="tax_export_col_long_term">החזקה &gt; שנה</string>
+    <string name="tax_export_col_portfolio_value">שווי התיק %1$s</string>
+    <string name="tax_export_col_proceeds">תמורה %1$s</string>
+    <string name="tax_export_col_sold">תאריך מכירה</string>
+    <string name="tax_export_cost_incomplete">סך עלות הרכישה חלקי</string>
+    <string name="tax_export_cost_missing">חסר מחיר קנייה</string>
+    <string name="tax_export_fee_consumed">העמלה צורכת את כל הכניסה</string>
+    <string name="tax_export_fee_leg">עמלה במטבע אחר</string>
+    <string name="tax_export_fee_row">עמלה</string>
+    <string name="tax_export_fee_value_missing">בלי שווי העמלה במטבע שלישי</string>
+    <string name="tax_export_gains">מימושים שבוצעו (CSV)</string>
+    <string name="tax_export_gains_title">מימושים שבוצעו %1$s</string>
+    <string name="tax_export_gift">מתנה</string>
+    <string name="tax_export_holdings_cutoff">יתרה ל-%1$s (CSV)</string>
+    <string name="tax_export_holdings_title">יתרה ל-%1$s</string>
+    <string name="tax_export_income">הכנסות (CSV)</string>
+    <string name="tax_export_income_title">הכנסות %1$s</string>
+    <string name="tax_export_info_template">תבנית: %1$s · שיטה: %2$s · שנת מס: %3$s · מטבע: %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">עלות עמלת רשת ללא מנה ששולמה</string>
+    <string name="tax_export_match_pool">מאגר משותף לפי Section 104 (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">אותו יום (HMRC)</string>
+    <string name="tax_export_match_thirty_day">כלל 30 הימים (HMRC)</string>
+    <string name="tax_export_method_change_warning">שינית שיטה או תבנית? גם שנים קודמות מחושבות מחדש – השוו למה שכבר הגשת.</string>
+    <string name="tax_export_method_overridden">התבנית מחשבת %1$s – לא %2$s</string>
+    <string name="tax_export_new_holding">נרכש מ-1.3.2021</string>
+    <string name="tax_export_no">לא</string>
+    <string name="tax_export_old_holding">נרכש לפני 1.3.2021</string>
+    <string name="tax_export_oversold">נמכר יותר מהרשום</string>
+    <string name="tax_export_payment">תשלום בקריפטו</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">חסר מחיר מכירה</string>
+    <string name="tax_export_proceeds_without_cost">תמורה ללא מחיר קנייה</string>
+    <string name="tax_export_realized_differs">קובץ ה-CSV למס עשוי להיות שונה מ«ממומש» (כללי המס של המדינה).</string>
+    <string name="tax_export_rule">&gt; שנה: נמכר אחרי תאריך הקנייה + שנה קלנדרית. תאריכים בשעון מקומי. שערים: שער יומי של ה-ECB ביום העסקה; אם אין, השער האחרון עד 7 ימים לפני כן.</string>
+    <string name="tax_export_rules_date">מצב הכללים: %1$s</string>
+    <string name="tax_export_rules_stale">מצב הכללים: %1$s – ייתכן שהשיעורים והפטורים השתנו עבור %2$s. בדקו את הערכים.</string>
+    <string name="tax_export_spouse_gift">לבן/בת הזוג – ללא רווח וללא הפסד</string>
+    <string name="tax_export_summary">סיכום שנתי %1$s (CSV)</string>
+    <string name="tax_export_swap">החלפה</string>
+    <string name="tax_export_tax_year">שנת מס</string>
+    <string name="tax_export_transfer_fee_info">עמלת העברה ב-USDT/מזומן – לא הפסד, מחוץ לעלות, לידיעה בלבד</string>
+    <string name="tax_export_unassigned_fee">עמלה לא שויכה – העלות לא ידועה</string>
+    <string name="tax_export_usdt_usd_note">USDT מומר לפי שער הסגירה היומי של USDT/USD; בלי סגירה 1 USD (מסומן בכל שורה)</string>
+    <string name="tax_export_value_estimated">שווי משוער (שער סגירה)</string>
+    <string name="tax_export_value_missing">חסר שווי בעת הקבלה</string>
+    <string name="tax_export_wallet">ארנק: %1$s</string>
+    <string name="tax_export_wallet_unspecified">לא צוין</string>
+    <string name="tax_export_withdrawal_fee">עמלת משיכה</string>
+    <string name="tax_export_withdrawal_fee_info">עמלת משיכה ב-USDT/מזומן – לא הפסד, לידיעה בלבד</string>
+    <string name="tax_export_workpaper_disclaimer">מסמך עבודה – לא דוח מס ולא ייעוץ מס</string>
+    <string name="tax_export_workpaper_title">מסמך עבודה</string>
+    <string name="tax_export_year_local_zone">תאריכים בשעון מקומי (%1$s)</string>
+    <string name="tax_export_yes">כן</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">ריבית מהלוואות (שווי בעת הקבלה)</string>
+    <string name="tax_line_at_old_long">נרכש לפני 1.3.2021 – החזקה &gt; שנה: בדרך כלל לא חייב במס – יש לבדוק</string>
+    <string name="tax_line_at_rate">שיעור מיוחד 27.5 אחוז: נטו של הנרכש מ-1.3.2021 והנמכר מ-1.3.2022 + ריבית</string>
+    <string name="tax_line_au_discounted">רווח הון נטו אחרי הפסדים והנחה של 50 אחוז</string>
+    <string name="tax_line_ca_taxable">רווח הון חייב במס (שיעור הכללה 1/2)</string>
+    <string name="tax_line_ch_income">תגמולים רשומים – לטיפול ראו מסמך העבודה של ESTV</string>
+    <string name="tax_line_ch_private">רווחי הון בנכסים פרטיים: לא חושבו – לסיווג ראו ESTV</string>
+    <string name="tax_line_ch_wealth">מס עושר: לא מחושב – CSV היתרות לפי שער הבורסה × USD/CHF ב-31.12 – ערכי מס: רשימת השערים של ESTV</string>
+    <string name="tax_line_de_long">החזקה &gt; שנה: לפי § 23 EStG בדרך כלל לא חייב במס – יש לבדוק</string>
+    <string name="tax_line_denied_loss">הפסדים שאינם מותרים בניכוי (הפסד מדומה / superficial loss)</string>
+    <string name="tax_line_fr_outflow">יציאות ללא מכירה (משיכות) – סך עלות הרכישה הופחת באופן יחסי</string>
+    <string name="tax_line_fr_rate">שיעור קבוע 12.8 אחוז ועוד דמי ביטוח סוציאלי (או מדרגות לפי בחירה)</string>
+    <string name="tax_line_fr_threshold">העברות עד 305 € בשנה: בדרך כלל פטורות (סך מחירי המכירה) – יש לבדוק</string>
+    <string name="tax_line_gains">רווחים</string>
+    <string name="tax_line_income">הכנסות (תגמולים לפי השווי בעת הקבלה)</string>
+    <string name="tax_line_jp_misc">הכנסות שונות (雑所得): רווח נטו + הכנסות</string>
+    <string name="tax_line_long_net">נטו – החזקה &gt; שנה</string>
+    <string name="tax_line_losses">הפסדים</string>
+    <string name="tax_line_net">רווח/הפסד נטו</string>
+    <string name="tax_line_new_net">נטו – נרכש מ-1.3.2021, נמכר מ-1.3.2022</string>
+    <string name="tax_line_old_long_net">נטו – נרכש לפני 1.3.2021 – החזקה &gt; שנה</string>
+    <string name="tax_line_old_short_net">נטו – עסקאות ספקולטיביות (הדין הקודם): נרכש לפני 1.3.2021 והוחזק ≤ שנה, או נמכר לפני 1.3.2022</string>
+    <string name="tax_line_proceeds">תמורות</string>
+    <string name="tax_line_short_net">נטו – החזקה ≤ שנה</string>
+    <string name="tax_line_transfer_fees">עמלות העברה (ארנקים שלך)</string>
+    <string name="tax_line_uk_after_exempt">רווח נטו מעל הסכום הפטור (קריפטו בלבד)</string>
+    <string name="tax_line_uk_exempt">סכום פטור שנתי (Annual Exempt Amount) – חל על כל המימושים יחד, כאן מנוכה במלואו</string>
+    <string name="tax_line_us_terms">לטווח קצר (≤ שנה): שיעורים רגילים – לטווח ארוך (&gt; שנה): שיעורי רווחי הון</string>
+    <string name="tax_line_withdrawal_fees">עמלות משיכה</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">מתחת לתקרה</string>
+    <string name="tax_de_col_item">סעיף</string>
+    <string name="tax_de_disclaimer">להתמצאות – לא דוח מס ולא ייעוץ מס.</string>
+    <string name="tax_de_explain_below">עד %1$s: מתחת לתקרה (להתמצאות).</string>
+    <string name="tax_de_explain_loss">הפסד נטו: אין מס על מכירות אלה. הפסדים לפי § 23 EStG מתקזזים רק מול רווחים ממכירות פרטיות – באותה שנה או בהעברה לשנה הקודמת ולשנים הבאות (§ 23 Abs. 3 / § 10d EStG). דווחו על ההפסד בדוח המס כדי שייקבע.</string>
+    <string name="tax_de_explain_reached">מ-%1$s נספר כל הסכום (תקרת פטור – לא סכום פטור).</string>
+    <string name="tax_de_explain_unknown">לא ניתן לבדיקה: חסרים שערי חליפין / מחירי קנייה או תקופות החזקה.</string>
+    <string name="tax_de_income_limit">תקרת פטור שירותים (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">התקרות חלות על כל המכירות הפרטיות או השירותים בשנה יחד – גם מחוץ לאפליקציה.</string>
+    <string name="tax_de_loading">מחשב…</string>
+    <string name="tax_de_long_gains">רווחים – החזקה &gt; שנה</string>
+    <string name="tax_de_long_losses">הפסדים – החזקה &gt; שנה</string>
+    <string name="tax_de_loss">הפסד נטו – ניתן לקיזוז רק מול רווחים ממכירות פרטיות (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">תקרת פטור מכירות פרטיות (§ 23 EStG)</string>
+    <string name="tax_de_reached">התקרה הושגה – בדרך כלל כל הסכום נספר – יש לבדוק</string>
+    <string name="tax_de_short_gains">רווחים – החזקה ≤ שנה</string>
+    <string name="tax_de_short_losses">הפסדים – החזקה ≤ שנה</string>
+    <string name="tax_de_unclassified">ללא תקופת החזקה</string>
+    <string name="tax_de_unknown">לא ניתן לבדיקה</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">אוסטריה</string>
+    <string name="tax_template_au">אוסטרליה</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">בטא: כללי המדינה מפושטים ועדיין לא נבדקו על ידי מומחה מס, בדקו לפני הגשת הדוח למס. מצאתם שגיאה? דווחו עליה ב-%1$s – זה עוזר לכולם.</string>
+    <string name="tax_template_ca">קנדה</string>
+    <string name="tax_template_ch">שווייץ</string>
+    <string name="tax_template_confirm_text">בטא, כללים מפושטים, חסרות עסקאות מפלטפורמות אחרות – בדקו לפני הגשת הדוח.</string>
+    <string name="tax_template_confirm_title">תבנית מס (בטא)</string>
+    <string name="tax_template_current">תבנית: %1$s · שיטה: %2$s · מטבע: %3$s</string>
+    <string name="tax_template_de">גרמניה</string>
+    <string name="tax_template_fr">צרפת</string>
+    <string name="tax_template_hint">להתמצאות בלבד: קובע שיטה / שנת מס וסיכום של מסמך העבודה. הכרטיס בתיק ההשקעות נשאר ניטרלי – מתנות ועמלות העברה עשויות להיות שונות ממסמך העבודה.</string>
+    <string name="tax_template_jp">יפן</string>
+    <string name="tax_template_neutral">ניטרלי (כל המדינות)</string>
+    <string name="tax_template_suggestion">הצעה לאזור שלך: %1$s</string>
+    <string name="tax_template_title">תבנית מס</string>
+    <string name="tax_template_uk">בריטניה</string>
+    <string name="tax_template_us">ארה״ב</string>
+    <string name="tax_template_use">שימוש ב-%1$s</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">יתרה ישנה/חדשה – ממוצע נע</string>
+    <string name="tax_method_ca_acb">בסיס עלות מתואם ממוצע (ACB – כלל ההפסד המדומה / superficial loss)</string>
+    <string name="tax_method_fr_pta">סך מחיר הרכישה (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">ממוצע כולל (総平均法)</string>
+    <string name="tax_method_uk_pool">מאגר משותף לפי Section 104 (Section 104 pool – אותו יום / 30 ימים)</string>
+    <string name="tax_note_at">ממוצע נע לכל מטבע וארנק – לא על פני כל הארנקים (KryptowährungsVO § 2). תגמולים נכנסים ליתרה החדשה בעלות רכישה 0 (BMF: staking / airdrops) – קובץ ההכנסות מציג אותם לפי השווי בעת הקבלה. עמלות אינן ניתנות לניכוי ביתרה שנרכשה מ-1.3.2021 (§ 27a ס׳ 4 מס׳ 2, § 20 ס׳ 2 EStG): עלות ותמורה ללא עמלות. ריבית מהלוואות (סוג מייבוא CSV או הערה) היא הכנסה בעת הקבלה בשיעור 27.5 אחוז ושומרת על שווי זה כעלות רכישה.</string>
+    <string name="tax_note_at_staking">סטייקינג עם מטבעות שבבעלותך ואיירדרופים: השווי בעת הקבלה אינו רלוונטי למס – לפי החוק עלות הרכישה היא 0 (§ 27b Abs. 2 EStG; BMF ‏«Kryptowährungen»). מס חל רק במכירה.</string>
+    <string name="tax_note_fr">מכירות ועמלות ששולמו בקריפטו הן העברות – החלפות נדחות. עמלת קריפטו במכירה נכללת במחיר לפני עמלות – אחרת היא העברה נפרדת לפי שוויה. שווי התיק לפי מחירי סגירה יומיים – אם חסר אחד העלות נשארת ריקה.</string>
+    <string name="tax_note_network_fee">עמלת רשת ששולמה בקריפטו (העברה לארנק שלך, משיכה) היא מימוש של מטבעות העמלה לפי שווי שוק – רווח או הפסד רק על המטבעות האלה, לא הפסד של כל העמלה (%1$s). ללא מחיר רשום: מחיר הסגירה של אותו יום (UTC); ללא מחיר סגירה התמורה נשארת ריקה.</string>
+    <string name="tax_note_specific_id">זיהוי ספציפי (Specific Identification) אינו נתמך – חל FIFO (נקנה ראשון – נמכר ראשון).</string>
+    <string name="tax_note_spouse_gift">מתנה שמסומנת «לבן/בת הזוג» היא ללא רווח וללא הפסד: התמורה = עלות הרכישה שלך, שבן/בת הזוג מקבלים (%1$s).</string>
+    <string name="tax_note_stable_swap">מכירה תמורת מטבע יציב (USDT/USDC/DAI …) שנשאר אצלך נחשבת כאן קריפטו מול קריפטו ואינה חייבת במס – רשמו אותה כהחלפה למטבע היציב. רק מכירה תמורת יורו חייבת במס – «מכירה» נחשבת מכירה תמורת יורו.</string>
+    <string name="tax_note_transfer_fee">אותו דבר חל על עמלה ב-USDT או במזומן בהעברה בין הארנקים שלך: היא לא מתווספת לעלות ומוצגת לידיעה בלבד.</string>
+    <string name="tax_note_uk">התאמה לפי HMRC: אותו יום, אחר כך 30 הימים הבאים, אחר כך מאגר משותף לפי Section 104 (Section 104 pool).</string>
+    <string name="tax_note_us_transition">מעבר ב-1.1.2025 (Rev. Proc. 2024-28, safe harbor): אם בשנים קודמות חושב FIFO על פני כל הארנקים, היתרות ב-31.12.2024 עוברות לארנקים שבהם המטבעות – הארנק עם המטבעות הוותיקים ביותר מקבל את העלות המוקדמת ביותר. הקצאה זו היא כלל של האפליקציה – השוו לרישומים שלך.</string>
+    <string name="tax_note_us_wallet">החל משנת המס 2025 ה-IRS דורש עלות רכישה לפי ארנק/בורסה (Rev. Proc. 2024-28) – הייצוא מחשב FIFO לפי ארנק מ-2025 – לפני 2025 FIFO על כל הארנקים יחד, או FIFO לפי ארנק אם זו שיטת חישוב עלות הרכישה שנבחרה.</string>
+    <string name="tax_note_withdrawal_fee">עמלת משיכה ב-USDT או במזומן אינה הפסד: עמלה במזומן אינה ניתנת לניכוי, עמלה ב-USDT היא מימוש לפי הערך הנקוב ללא רווח – היא מוצגת לידיעה בלבד (%1$s).</string>
+    <string name="tax_summary_at_interest_income">נספר: הכנסה בעת הקבלה בשיעור המיוחד של 27.5 אחוז (§ 27b ס׳ 2 מס׳ 1 EStG / BMF) – המטבעות שומרים על שווי זה כעלות רכישה</string>
+    <string name="tax_summary_at_reward_info">לידיעה בלבד – לא נכלל באף סכום: תגמולים נכנסים ליתרה החדשה בעלות רכישה 0 וממוסים רק במכירה (כבר ברווחים) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">1.1.–28.2.2022: אפשרות לשיעור של 27.5 אחוז</string>
+    <string name="tax_summary_at_withdrawal_fee">עמלת משיכה – לא מקוזזת מול האחזקה החדשה (הוצאות אינן מותרות בניכוי בשיעור המיוחד, § 20(2) EStG)</string>
+    <string name="tax_summary_ch_fifo_info">לידיעה בלבד – חישוב FIFO של האפליקציה – ללא סיווג – ראו ESTV</string>
+    <string name="tax_summary_ch_year_end_value">שווי ל-31.12 ב-CSV היתרות = שער הבורסה × USD/CHF – לא ערכי המס מרשימת השערים של ESTV</string>
+    <string name="tax_summary_de_withdrawal_fee">עמלת משיכה – לא מקוזזת לפי § 23, בדקו ניכוי כהוצאה (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">לא חושב – רשימת השערים של ESTV: %1$s</string>
+    <string name="tax_summary_orientation">להתמצאות</string>
+    <string name="tax_summary_orientation_block">להתמצאות – לא ייעוץ מס – לא שומה</string>
+    <string name="tax_summary_orientation_item">להתמצאות: %1$s</string>
+    <string name="tax_summary_title">סיכום שנתי %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">עמלות העברה ב-USDT/מזומן – לא הפסד ולא חלק מהעלות, לידיעה בלבד</string>
+    <string name="tax_summary_withdrawal_fee_info">עמלות משיכה ב-USDT/מזומן – לא נספרות כהפסד, לידיעה בלבד</string>
+
+    <string name="tax_line_at_old_speculation_limit">עסקאות ספקולטיביות (הדין הקודם, הוחזק ≤ שנה): תקרת פטור (§ 31 (3) EStG בנוסח הישן)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">ריבית מהלוואות לפני 1.3.2022 (שווי בעת הקבלה)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">ריבית לפני 1.3.2022: הדין הקודם (מדרגות מס), לא 27.5 אחוז</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">לפני 1.3.2022 – יש לבדוק מול איש מקצוע</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">ריבית – חייבת במס בעת הקבלה</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">סטייקינג – לידיעה בלבד (עלות רכישה 0, ממוסה במכירה)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">סה״כ ריבית (חייבת במס)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">סה״כ סטייקינג (לידיעה)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">הפסד הון נטו (להעברה)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">ללא האפשרות: כולל מכירות 1.1.–28.2.2022</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">סטייקינג לפני 1.3.2022: עלות הרכישה נקבעה ל-0 – יש לבדוק מול איש מקצוע</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">כלל 30 הימים עדיין עשוי לשנות נתונים אלה (רכישות עד %1$s)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">תמורה לפני עמלות מעל סף הדיווח (50,000 ליש״ט; 2020/21–2022/23: 49,200 ליש״ט): דיווח ל-HMRC אם נרשמת ל-Self Assessment, גם ללא רווח חייב במס</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">שווי הון ב-31.12.%1$s (להתמצאות)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">הקובע הוא רשימת השערים של ESTV (ictax.admin.ch). למטבעות שאינם ברשימה חל בדרך כלל שער הסגירה של הבורסה. מס עושר לא מחושב.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – יתרה %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">לא חושב</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">לא ניתן היה לקרוא את הכתובות שבמעקב – היתרות שלהן חסרות בקובץ זה</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">המנות של כתובות במעקב נספרות מתאריך הרכישה שלהן; אם היתרה הנוכחית של הכתובת נמוכה יותר, הן מוקטנות.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">כתובות במעקב נכללות בשווי הכולל אך אין להן עלות רכישה – לכן הרווח כנראה גבוה מדי. רשמו את העלות כרכישה.</string>
+    <string name="tax_summary_fr_rewards_income">הסכום מניח שהתגמולים חויבו במס כהכנסה בעת קבלתם (השווי בעת הקבלה בעלות הרכישה) – אחרת, הקריאה הזהירה היא עלות רכישה 0.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">שווי שוק ללא מחיר רשום (עמלות, ניתן במתנה/שולם, החלפה, תגמולים, עמלות רשת, שווי התיק) לפי מחיר הסגירה היומי (UTC) של יום העסקה</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">הקבצים מכילים אחזקות, סכומים, תאריכים וכתובות.</string>
+</resources>

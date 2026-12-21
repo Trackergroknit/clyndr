@@ -1,0 +1,145 @@
+{
+  "_comment": "«Diagnose teilen»: adressähnliche Zeichenfolgen werden im Bericht ersetzt. Android: DiagnosticReportTest.kt, iOS: DiagnosticReportTests.swift.",
+  "redacted": "[redacted]",
+  "redact": [
+    {
+      "in": "BTC/CHF",
+      "out": "BTC/CHF"
+    },
+    {
+      "in": "Kraken",
+      "out": "Kraken"
+    },
+    {
+      "in": "PEPE/0x6982508145454ce325ddbe47a25d4ec3d2311933",
+      "out": "PEPE/[redacted]"
+    },
+    {
+      "in": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+      "out": "[redacted]"
+    },
+    {
+      "in": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "out": "[redacted]"
+    },
+    {
+      "in": "xpub6CUGRUonZSQ4TWtTMmzXdrXDtypWKiKrhko4egpiMZbpiaQL2jkwSB1icqYh2cfDfVxdx4df189oLKnC5fSwqPfgyP3hooxujYzAu3fDVmz",
+      "out": "[redacted]"
+    },
+    {
+      "in": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 on Solana",
+      "out": "[redacted] on Solana"
+    },
+    {
+      "in": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+      "out": "[redacted]"
+    },
+    {
+      "in": "Binance USDⓈ-M",
+      "out": "Binance USDⓈ-M"
+    },
+    {
+      "in": "SM-S918B",
+      "out": "SM-S918B"
+    },
+    {
+      "in": "16.2.2",
+      "out": "16.2.2"
+    },
+    {
+      "in": "Cardano addr1qx2fxv2umyhttkxyxp8x0dlpdt3k6cwng5pxj3jhsydzer3n0d3vllmyqwsx5wktcd8cc3sq835lu7drv2xwl2wywfgse35a3x",
+      "out": "Cardano [redacted]"
+    },
+    {
+      "in": "stake1u9ylzsgxaa6xctf4juup682ar3juj85n8tx3hthnljg47zctvm3rc",
+      "out": "[redacted]"
+    },
+    {
+      "in": "ATOM cosmos1vqpjljwsynsn58dugz0w8ut7kun7t8ls2qkmsq",
+      "out": "ATOM [redacted]"
+    },
+    {
+      "in": "tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx",
+      "out": "[redacted]"
+    },
+    {
+      "in": "ltc1qg82tf0yx7ddzwkq9xvvp9lglr7lvj0vgtf3lvh",
+      "out": "[redacted]"
+    },
+    {
+      "in": "BC1QW508D6QEJXTDG4Y5R3ZARVARY0C5XW7KV8F3T4",
+      "out": "[redacted]"
+    },
+    {
+      "in": "Gate.io Futures v1",
+      "out": "Gate.io Futures v1"
+    },
+    {
+      "in": "release1-candidate",
+      "out": "release1-candidate"
+    },
+    {
+      "in": "TON EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2",
+      "out": "TON [redacted]"
+    },
+    {
+      "in": "UQBvW8Z5huBkMJYdnfAEM5JqTNkuWX3diqYENkWsIL0XggGG",
+      "out": "[redacted]"
+    },
+    {
+      "in": "0QAs9VlT6S776tq3unJcP5Ogsj-ELLunLXuOb1EKcOQi4-QO on TON",
+      "out": "[redacted] on TON"
+    },
+    {
+      "in": "EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q",
+      "out": "EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q"
+    },
+    {
+      "in": "XQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2",
+      "out": "XQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2"
+    }
+  ],
+  "_comment_sourceCommit": "Zeile «Source» im Bericht — 7 bis 40 Hex-Zeichen, gekürzt auf 12 (klein), sonst «local»; nie ersetzt wie eine Adresse.",
+  "sourceCommit": [
+    {
+      "in": "3f9a1c2e7b4d5a6f8e9d0c1b2a3f4e5d6c7b8a9f",
+      "out": "3f9a1c2e7b4d"
+    },
+    {
+      "in": "DEADBEEFCAFEBABE1234ABCDEF9876543210FEDC",
+      "out": "deadbeefcafe"
+    },
+    {
+      "in": "abc1234",
+      "out": "abc1234"
+    },
+    {
+      "in": " 3f9a1c2e7b4d5a6f \n",
+      "out": "3f9a1c2e7b4d"
+    },
+    {
+      "in": "local",
+      "out": "local"
+    },
+    {
+      "in": "",
+      "out": "local"
+    },
+    {
+      "in": "abc12",
+      "out": "local"
+    },
+    {
+      "in": "$(GIT_COMMIT)",
+      "out": "local"
+    },
+    {
+      "in": "3f9a1c2e7b4d5a6f8e9d0c1b2a3f4e5d6c7b8a9f0",
+      "out": "local"
+    },
+    {
+      "in": "main",
+      "out": "local"
+    }
+  ]
+}

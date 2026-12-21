@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Widgets: allgemein (Einrichten, Beschreibung, Hintergrund) -->
+    <string name="widget_background">Háttér</string>
+    <string name="widget_configure_hint">Válaszd ki a hátteret és az átlátszatlanságot. A szín az alkalmazást követi. A widget a listádat vagy a lent kiválasztott csoportot mutatja; egy sorra koppintva megnyílik az alkalmazás.</string>
+    <string name="widget_configure_title">Widget beállítása</string>
+    <string name="widget_description">Egy pár árát mutatja a figyelőlistáról.</string>
+    <string name="widget_empty">Még nincsenek párok a figyelőlistán.</string>
+    <string name="widget_group_hint">Csak ennek a csoportnak a párjait mutassa.</string>
+    <string name="widget_kind_single">Egy érme</string>
+    <string name="widget_loading_prices">Árfolyamok betöltése</string>
+    <string name="widget_opacity">Háttér átlátszatlansága: %1$s</string>
+    <string name="widget_pulse_description">Ami most kiemelkedik a piacon: címsor, rövid összefoglaló, valamint Bitcoin, Ethereum és Solana.</string>
+
+    <!-- Widgets: veraltete Kurse (Regel wie in der Merkliste) -->
+    <!-- Allein, wenn für «outdated · 06:42» der Platz fehlt (Kopfzeile Listen-Widget) -->
+    <string name="widget_outdated">elavult</string>
+    <!-- Statt der Uhrzeit: «outdated · 06:42» (heute) bzw. «outdated · 5 Oct, 06:42» -->
+    <string name="widget_outdated_time">elavult · %1$s</string>
+
+    <!-- Widgets: Chart und Zeitraum -->
+    <string name="widget_chart_candles">Gyertyák</string>
+    <string name="widget_chart_line">Vonal</string>
+    <string name="widget_chart_range">Grafikon időtávja</string>
+    <string name="widget_chart_type">Diagram típusa</string>
+    <!-- «1 Jahr» im Chart des Aktionsblatts (365 Tageskerzen; Chip neben 24h · 7T · 30T) -->
+    <string name="widget_range_1y">1 év</string>
+    <string name="widget_range_24h">24h</string>
+    <string name="widget_range_30d">30 nap</string>
+    <string name="widget_range_7d">7 nap</string>
+    <string name="widget_range_short_1y">1É</string>
+    <string name="widget_range_short_24h">24h</string>
+    <string name="widget_range_short_30d">30N</string>
+    <string name="widget_range_short_7d">7N</string>
+
+    <!-- Portfolio-Widget -->
+    <!-- Fusszeile, %1$s Uhrzeit ohne Sekunden («Stand 15:19») -->
+    <string name="widget_portfolio_as_of">Állapot: %1$s</string>
+    <!-- Statt des Wertverlaufs, solange es zu wenige Stundenwerte gibt -->
+    <string name="widget_portfolio_chart_pending">Értékalakulás hamarosan</string>
+    <string name="widget_portfolio_description">A portfóliód teljes értéke és mai változása</string>
+    <string name="widget_portfolio_entries">Tételek az érmék alatt</string>
+    <string name="widget_portfolio_entries_both">Mindkettő</string>
+    <string name="widget_portfolio_entries_buys">Vételek</string>
+    <string name="widget_portfolio_entries_hint">Csak akkor látszik, ha van hely az érmék alatt. A vételekbe a befizetések, az eladásokba a kifizetések is beleszámítanak; «Mindkettő» esetén a sorok kiadják az állományt.</string>
+    <string name="widget_portfolio_entries_off">Ki</string>
+    <string name="widget_portfolio_entries_sells">Eladások</string>
+    <string name="widget_portfolio_display">Megjelenítés</string>
+    <string name="widget_portfolio_display_conversion">Csak átváltás</string>
+    <string name="widget_portfolio_display_conversion_usdt">Átváltás + USDT</string>
+    <string name="widget_portfolio_display_hint">Az USDT-sor nem jelenik meg, ha az átváltási pénznem USD-alapú stablecoin (pl. USDC).</string>
+    <string name="widget_portfolio_display_usdt">Csak USDT</string>
+    <string name="widget_portfolio_empty">Vásárlások rögzítése a Portfólió lapon</string>
+    <string name="widget_portfolio_list_hint">Nyisd meg az alkalmazást, hogy itt megjelenjenek a pozícióid.</string>
+    <string name="widget_portfolio_locked_hint">Zárolva – oldd fel az alkalmazásban</string>
+    <!-- Offene Coins ohne Kurs zählen im Gesamtwert als 0 -->
+    <plurals name="widget_portfolio_missing_coins">
+        <item quantity="one">%1$d érme nélkül</item>
+        <item quantity="other">%1$d érme nélkül</item>
+    </plurals>
+    <plurals name="widget_portfolio_more">
+        <item quantity="one">+ %1$d további</item>
+        <item quantity="other">+ %1$d további</item>
+    </plurals>
+    <string name="widget_portfolio_name">Portfólió</string>
+    <string name="widget_portfolio_off_hint">Bekapcsolás: %1$s.</string>
+    <string name="widget_portfolio_off_short">Portfólió ki</string>
+    <string name="widget_portfolio_off_title">A portfólió ki van kapcsolva</string>
+    <string name="widget_portfolio_partly_stale">részben régi árfolyam</string>
+    <string name="widget_portfolio_period">Időszak</string>
+    <string name="widget_portfolio_period_without">%1$s %2$s nélkül</string>
+    <string name="widget_portfolio_range_48h">48h</string>
+    <!-- Gewählter Zeitraum ohne geladene Tageskurse (Widget zeigt 24 h); %1$s Kurzform des Zeitraums (widget_range_short_7d/30d/1y) -->
+    <string name="widget_portfolio_range_fallback">%1$s még töltődik</string>
+    <string name="widget_portfolio_range_short_48h">48h</string>
+    <string name="widget_portfolio_today_without">Ma %1$s nélkül</string>
+    <string name="widget_portfolio_view">Nézet</string>
+    <string name="widget_portfolio_view_chart">Diagram</string>
+    <string name="widget_portfolio_view_list">Lista</string>
+    <string name="widget_portfolio_view_overview">Áttekintés</string>
+
+    <!-- Einzel-Widget -->
+    <string name="single_widget_choose">Pár kiválasztása</string>
+    <string name="single_widget_description">Egy érmét mutat nagyban: árfolyam, változás és 24 órás grafikon.</string>
+    <string name="single_widget_label">Crypto Checker – egy érme</string>
+    <string name="single_widget_title">Egyedi widget beállítása</string>
+
+    <!-- Widgets aus der App hinzufügen -->
+    <string name="widgets_add">Hozzáadás</string>
+    <!-- Screenreader: Knopf «Add» mit dem Namen des Widgets -->
+    <string name="widgets_add_named">%1$s widget hozzáadása</string>
+    <string name="widgets_manual_text">A kezdőképernyőd nem tud widgetet hozzáadni az alkalmazásból. Tartsd lenyomva a kezdőképernyő egy üres részét, válaszd a „Widgetek” lehetőséget, és keresd meg a „Crypto Checker” elemet.</string>
+    <!-- Startbildschirm (Launcher) kann keine Widgets aus der App annehmen -->
+    <string name="widgets_manual_title">Add hozzá magad a widgetet</string>
+    <string name="widgets_sheet_title">Widget hozzáadása</string>
+
+    <!-- Nur iOS: Widget selbst hinzufügen (drei Schritte) -->
+    <string name="widgets_ios_intro" tools:ignore="UnusedResources">Az iOS nem engedi, hogy az alkalmazások maguk adjanak hozzá widgetet. Csak egy pillanat:</string>
+    <string name="widgets_ios_kinds" tools:ignore="UnusedResources">Elérhető widgetek</string>
+    <string name="widgets_ios_step1" tools:ignore="UnusedResources">Tartsd lenyomva a Főképernyő egy üres részét, amíg az appok remegni nem kezdenek.</string>
+    <string name="widgets_ios_step2" tools:ignore="UnusedResources">Koppints fent a „Szerkesztés” › „Widget hozzáadása” elemre (régebbi iOS-verziókban a „+” gombra).</string>
+    <string name="widgets_ios_step3" tools:ignore="UnusedResources">Keresd meg a „Crypto Checker” elemet, válassz widgetet, és koppints a „Widget hozzáadása” gombra.</string>
+
+    <!-- Merkliste-Widget: Screenreader-Text des Countdowns während der 15-s-Sperre (WidgetRefreshState) -->
+    <string name="widget_refresh_blocked_a11y">Frissítés – újra lehetséges %1$d mp múlva</string>
+    <string name="settings_watch">Óra</string>
+    <string name="settings_watch_hint">Coinok a Wear OS-es óraalkalmazáshoz (legfeljebb %1$d). A kedvencek ★ megtartják a pontos párjukat, a határidős ügyleteket és más jegyzési devizákat is; a saját lista ára USDT-hez mért.</string>
+    <string name="settings_watch_mode_phone">Mint a telefonon (kedvencek ★)</string>
+    <string name="settings_watch_mode_own">Saját lista</string>
+    <string name="settings_watch_own_title">Saját lista: %1$d / %2$d</string>
+    <string name="settings_watch_none">Még nincsenek kedvencek</string>
+    <string name="settings_watch_prices">Árak az órán</string>
+    <string name="settings_watch_prices_phone">Árak a telefonról, különben az óra maga kéri le</string>
+    <string name="settings_watch_prices_self">Az óra mindig maga kéri le</string>
+    <string name="settings_watch_portfolio">Portfólióérték az órán</string>
+    <string name="settings_watch_portfolio_hint">Az érték látható a csuklón.</string>
+
+    <!-- Nur iOS: Untertitel von «Umrechnung + USDT» in der Einrichtung des Portfolio-Widgets – die Ansicht «Liste» hat keine USDT-Zeile und zeigt dort «Umrechnung» (App Intents können die Möglichkeit nicht je Ansicht ausblenden; Android bietet sie bei «Liste» nicht an) -->
+    <string name="widget_portfolio_display_not_list" tools:ignore="UnusedResources">A „Lista” nézetben nincs USDT-sor</string>
+    <!-- Nur iOS: Untertitel von 24 h und 7 Tage beim Zeitraum des Portfolio-Widgets – die Ansicht «Übersicht» zeigt «Heute» und «7 T» schon fest und nimmt dafür 30 Tage (Android bietet dort nur 30 T und 1 J an) -->
+    <string name="widget_portfolio_range_overview" tools:ignore="UnusedResources">Az „Áttekintés” nézetben 30 napként</string>
+    <string name="pulse_widget_view_impulse">Lendület</string>
+    <string name="pulse_widget_view_movers">Nyertesek és vesztesek</string>
+    <string name="pulse_widget_lead_up">Legnagyobb emelkedés: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_down">Legnagyobb esés: %1$s, %2$s.</string>
+    <string name="pulse_widget_lead_mixed">Elöl %1$s (%2$s), hátul %3$s (%4$s).</string>
+    <string name="pulse_widget_halving_left">még kb. %1$s</string>
+    <string name="pulse_widget_halving_note">Naptár szerinti becslés</string>
+</resources>

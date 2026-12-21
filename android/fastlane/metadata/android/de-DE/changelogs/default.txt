@@ -1,0 +1,2 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+Erste Version von Crypto Checker: Kurse direkt von der Börse, Alarme auf dem Gerät, Widgets – ohne Konto, ohne Werbung.

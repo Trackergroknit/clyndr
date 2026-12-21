@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alarm-Übersicht: warum Portfolio-Alarme gerade nicht prüfen -->
+    <!-- %1$s = Coins, z. B. «PEPE, WIF» -->
+    <string name="portfolio_alarms_paused_price">התראות התיק מושהות: אין מחיר עדכני עבור %1$s</string>
+    <string name="portfolio_alarms_paused_price_generic">התראות התיק מושהות: לא לכל המטבעות יש מחיר עדכני</string>
+    <string name="portfolio_alarms_paused_addresses">התראות התיק מושהות: יתרות הכתובות במעקב עדיין לא נטענו</string>
+    <!-- Nicht bestätigte Token-Guthaben (%1$s = Adressnamen), seit über 24 h scheiternde Adressen -->
+    <string name="portfolio_alarms_paused_tokens">התראות התיק מושהות: יתרות הטוקנים של %1$s לא עדכניות בחלקן</string>
+    <string name="portfolio_alarms_paused_tokens_generic">התראות התיק מושהות: יתרות הטוקנים של הכתובות במעקב לא עדכניות בחלקן</string>
+    <string name="portfolio_alarms_paused_unverified">התראות התיק מושהות: מחיר לא נבדק עבור %1$s</string>
+    <string name="portfolio_alarms_paused_unverified_generic">התראות התיק מושהות: המחיר של חלק מהמטבעות לא נבדק</string>
+    <string name="portfolio_alarms_address_failing">התראות התיק בודקות בלי %1$s: היתרה לא נטענה יותר מ-24 שעות</string>
+    <string name="portfolio_alarms_address_failing_generic">התראות התיק בודקות בלי כתובות שהיתרה שלהן לא נטענת יותר מ-24 שעות</string>
+    <!-- Statuszeile einer Adresse und gescheitertes «Rückgängig» nach «Adresse entfernen» -->
+    <string name="portfolio_address_tokens_partly_stale">טוקנים לא עדכניים בחלקם</string>
+    <string name="portfolio_address_zero_unconfirmed">0 טרם אושר</string>
+    <string name="portfolio_address_restore_failed">לא ניתן היה לשחזר את הכתובת – הוסיפו אותה שוב לפי הצורך</string>
+    <string name="portfolio_address_remove_failed">לא ניתן היה להסיר את הכתובת – נסו שוב</string>
+</resources>

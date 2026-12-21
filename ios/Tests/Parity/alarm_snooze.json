@@ -1,0 +1,55 @@
+{
+  "_comment": "«1 h später» aus der Alarm-Mitteilung: Ende der Pause (AlarmSnooze.snoozeUntil), hält sie die Meldung jetzt zurück (isSnoozed; Uhr zurückgestellt = vorbei) und Aufräumen (prune); Knopf nur, wo die Pause wirkt (offeredFor: wiederholende Prozent- und Bewegungsalarme; auch Kursmarken, die die Pause wieder scharf stellt: rearmsOnSnooze). Gemeinsam für AlarmSnoozeTest.kt und AlarmSnoozeTests.swift.",
+  "snoozeMillis": 3600000,
+  "until": [
+    {"now": 1000, "until": 3601000},
+    {"now": 1760000000000, "until": 1760003600000}
+  ],
+  "isSnoozed": [
+    {"name": "keine Pause", "until": null, "now": 1000, "snoozed": false},
+    {"name": "0 = keine Pause", "until": 0, "now": 1000, "snoozed": false},
+    {"name": "eben getippt", "until": 3601000, "now": 1000, "snoozed": true},
+    {"name": "kurz vor dem Ende", "until": 3601000, "now": 3600999, "snoozed": true},
+    {"name": "Ende erreicht", "until": 3601000, "now": 3601000, "snoozed": false},
+    {"name": "längst vorbei", "until": 3601000, "now": 9000000, "snoozed": false},
+    {"name": "Uhr zurückgestellt: mehr als eine Stunde übrig gilt als vorbei", "until": 3601000, "now": -1000, "snoozed": false}
+  ],
+  "prune": {
+    "now": 2000,
+    "all": {"1": 3601000, "2": 1500, "3": 999999999},
+    "kept": [1]
+  },
+  "offeredFor": [
+    {"name": "Kursmarke: Pause stellt wieder scharf", "condition": "PRICE_ABOVE", "repeating": true, "offered": true},
+    {"name": "Kursmarke: Pause stellt wieder scharf", "condition": "PRICE_BELOW", "repeating": true, "offered": true},
+    {"name": "Prozent: neuer Bezug, bleibt scharf", "condition": "CHANGE_PERCENT_UP", "repeating": true, "offered": true},
+    {"name": "Prozent: neuer Bezug, bleibt scharf", "condition": "CHANGE_PERCENT_DOWN", "repeating": true, "offered": true},
+    {"name": "Bewegung: neues Fenster, bleibt scharf", "condition": "MOVE_PERCENT_WINDOW", "repeating": true, "offered": true},
+    {"name": "Volumen: höchstens einmal je Stundenkerze", "condition": "VOLUME_SPIKE", "repeating": true, "offered": false},
+    {"name": "Nahe am Hoch: erst ausserhalb der Zone wieder scharf", "condition": "NEAR_HIGH", "repeating": true, "offered": false},
+    {"name": "Nahe am Tief: erst ausserhalb der Zone wieder scharf", "condition": "NEAR_LOW", "repeating": true, "offered": false},
+    {"name": "Funding: erst nach Rückkehr wieder scharf", "condition": "FUNDING_ABOVE", "repeating": true, "offered": false},
+    {"name": "Funding: erst nach Rückkehr wieder scharf", "condition": "FUNDING_BELOW", "repeating": true, "offered": false},
+    {"name": "Open Interest: erst nach Rückkehr wieder scharf", "condition": "OI_UP", "repeating": true, "offered": false},
+    {"name": "Open Interest: erst nach Rückkehr wieder scharf", "condition": "OI_DOWN", "repeating": true, "offered": false},
+    {"name": "einmalig: nach dem Melden aus", "condition": "CHANGE_PERCENT_UP", "repeating": false, "offered": false},
+    {"name": "einmalig: nach dem Melden aus", "condition": "MOVE_PERCENT_WINDOW", "repeating": false, "offered": false},
+    {"name": "Kursmarke einmalig: Pause schaltet wieder ein", "condition": "PRICE_ABOVE", "repeating": false, "offered": true},
+    {"name": "Kursmarke einmalig: Pause schaltet wieder ein", "condition": "PRICE_BELOW", "repeating": false, "offered": true},
+    {"name": "Funding einmalig: nach dem Melden aus", "condition": "FUNDING_ABOVE", "repeating": false, "offered": false}
+  ],
+  "rearmsOnSnooze": [
+    {"condition": "PRICE_ABOVE", "rearms": true},
+    {"condition": "PRICE_BELOW", "rearms": true},
+    {"condition": "CHANGE_PERCENT_UP", "rearms": false},
+    {"condition": "CHANGE_PERCENT_DOWN", "rearms": false},
+    {"condition": "MOVE_PERCENT_WINDOW", "rearms": false},
+    {"condition": "VOLUME_SPIKE", "rearms": false},
+    {"condition": "NEAR_HIGH", "rearms": false},
+    {"condition": "NEAR_LOW", "rearms": false},
+    {"condition": "FUNDING_ABOVE", "rearms": false},
+    {"condition": "FUNDING_BELOW", "rearms": false},
+    {"condition": "OI_UP", "rearms": false},
+    {"condition": "OI_DOWN", "rearms": false}
+  ]
+}

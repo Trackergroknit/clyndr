@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">Kaikki tulokset</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d pörssi</item>
+        <item quantity="other">%1$d pörssiä</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">Ladatuissa listoissa ei ole paria tälle kolikolle.</string>
+    <string name="explorer_coin_not_loaded">Parilistoja ei ole vielä ladattu</string>
+    <string name="explorer_coin_other_pairs">Muut parit</string>
+    <string name="explorer_coin_show_pairs">Näytä parit</string>
+    <string name="explorer_coin_suggested">Ehdotus</string>
+    <string name="explorer_coins_title">Kolikot</string>
+    <string name="explorer_lists_failed_many">%1$s eivät vastaa juuri nyt – parilistoja ei ladattu. Yritä myöhemmin uudelleen.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d muu</item>
+        <item quantity="other">+%1$d muuta</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s ei vastaa juuri nyt – parilistaa ei ladattu. Yritä myöhemmin uudelleen.</string>
+    <string name="explorer_lists_load">Lataa listat</string>
+    <string name="explorer_lists_loading">Ladataan parilistoja… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">%1$d pörssin parilista ei ole vielä laitteella.</item>
+        <item quantity="other">%1$d pörssin parilistat eivät ole vielä laitteella.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">Lataa jokaisen pörssin koko julkisen listan – sama kaikille. Hakusi pysyy laitteella.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">Viimeisin haku: %1$s</string>
+    <string name="explorer_recent_clear">Tyhjennä</string>
+    <string name="explorer_recent_clear_a11y">Tyhjennä viimeisimmät haut</string>
+    <string name="explorer_recent_title">Viimeisimmät haut</string>
+    <string name="explorer_search_choose_manually">Valitse pörssi ja pari itse</string>
+    <string name="explorer_search_empty">Ei tuloksia.</string>
+    <string name="explorer_search_hint">Hae kolikkoa, paria tai pörssiä</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">Kirjoita kolikon nimi tai tunnus, esim. Bitcoin tai BTC, ja valitse sitten pari.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">Lisää seurantalistaan</string>
+    <string name="explorer_added_to_watchlist">Lisätty seurantalistaan.</string>
+    <string name="explorer_already_in_watchlist">Tämä pari on jo seurantalistalla.</string>
+    <string name="explorer_exchange_missing">Puuttuuko pörssi?</string>
+    <string name="explorer_loading_pairs">Ladataan kaupankäyntipareja…</string>
+    <string name="explorer_no_pair_selected">Valitse ensin pari.</string>
+    <string name="explorer_no_pairs_yet">Tälle pörssille ei ole vielä ladattu pareja.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d pari · päivitetty %2$s</item>
+        <item quantity="other">%1$d paria · päivitetty %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">Parit</string>
+    <string name="explorer_price_loading">Ladataan hintaa…</string>
+    <string name="explorer_select_exchange_hint">Valitse pörssi – sen parit ladataan automaattisesti.</string>
+    <string name="explorer_select_placeholder">Valitse</string>
+    <string name="explorer_step_pair">Valitse pari</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">Nousijat</string>
+    <string name="explorer_filter_losers">Laskijat</string>
+    <string name="explorer_filter_volume">Volyymi</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">Kaikki pörssin %1$s-parit</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">%1$d %2$s-pari löytyi</item>
+        <item quantity="other">%1$d %2$s-paria löytyi</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">Tässä pörssissä ei ole %1$s-pareja valitulle sopimustyypille. Synkronoi pörssi ensin tai kokeile toista sopimustyyppiä.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">Lisää %1$d pari seurantalistaan</item>
+        <item quantity="other">Lisää kaikki %1$d paria seurantalistaan</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">Lisätty: %1$d, jo seurantalistalla: %2$d.</item>
+        <item quantity="other">Lisätty: %1$d, jo seurantalistalla: %2$d.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">%1$d %2$s-pari pörssistä %3$s lisätään listalle, ellei se ole jo siellä.</item>
+        <item quantity="other">Kaikki %1$d %2$s-paria pörssistä %3$s lisätään listalle. Jo listalla olevat ohitetaan.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">Lisätäänkö %1$d pari?</item>
+        <item quantity="other">Lisätäänkö %1$d paria?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">Piilota lista</string>
+    <string name="explorer_bulk_show_list">Näytä lista</string>
+    <string name="explorer_bulk_tap_hint">Valitse pari yllä napauttamalla.</string>
+    <string name="explorer_bulk_title">Useita pareja kerralla</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">Lataa valitun pörssin nykyiset parit.</string>
+    <string name="explorer_no_pair_list">Ei valuuttapareja</string>
+    <string name="explorer_sync_sheet_last">Viimeisin synkronointi: %1$s</string>
+    <string name="explorer_sync_never">ei koskaan</string>
+    <string name="explorer_sync_sheet_action">Synkronoi nyt</string>
+    <string name="explorer_sync_sheet_title">Päivitä valuuttaparit</string>
+    <string name="explorer_field_coin">Perusvaluutta</string>
+    <string name="explorer_field_contract">Sopimustyyppi</string>
+    <string name="explorer_field_exchange">Markkina</string>
+    <string name="explorer_field_quote">Hintavaluutta</string>
+    <string name="explorer_contract_spot">Spot</string>
+    <string name="explorer_reload_pairs">Synkronoi</string>
+    <string name="sync_pairs_count">Kaupankäyntiparit: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">Lisää</string>
+    <string name="dex_added">%1$s lisätty seurantalistaan.</string>
+    <string name="dex_already">%1$s on jo seurantalistalla.</string>
+    <string name="dex_intro">Tokeneita suurten pörssien ulkopuolelta, hajautetuista pörsseistä (Uniswap, PancakeSwap, Raydium …) DexScreenerin kautta. Hae tokenia ja lisää yksi sen kaupankäyntipooleista – hinnat Yhdysvaltain dollareina.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">%1$s-poolit DexScreenerin kautta</string>
+    <string name="dex_search_hit_generic">Hajautettujen pörssien poolit DexScreenerin kautta</string>
+    <string name="dex_liquidity">Likviditeetti %1$s</string>
+    <string name="dex_no_results">Pooleja ei löytynyt.</string>
+    <string name="dex_search">Hae</string>
+    <string name="dex_search_hint">Tokenin nimi, symboli tai osoite</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">Alpha-token</string>
+    <string name="asset_kind_token">Token</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">Matala likviditeetti – ei hälytystä</string>
+    <string name="dex_low_liquidity_alarm_hint">Tässä poolissa on alle 10 000 USD likviditeettiä (tai tieto puuttuu). Pienetkin summat liikuttavat hintaa, joten tähän ei voi asettaa hälytyksiä. Nykyiset hälytykset säilyvät, mutta laukeavat vasta, kun likviditeetti taas kasvaa.</string>
+
+    <string name="explorer_bulk_show_all">Näytä kaikki (%1$d)</string>
+    <string name="dex_token_address_copy">Kopioi tokenin osoite</string>
+    <string name="dex_token_address_copied">Tokenin osoite kopioitu</string>
+    <string name="dex_token_address_label">Tokenin osoite, joka päättyy %1$s</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">%1$d pari jäi lisäämättä – seurantalistallasi voi olla enintään %2$s paria.</item>
+        <item quantity="other">%1$d paria jäi lisäämättä – seurantalistallasi voi olla enintään %2$s paria.</item>
+    </plurals>
+    <string name="bulk_add_progress">Lisätään pareja … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">Lisää %1$d uusi pari seurantalistaan</item>
+        <item quantity="other">Lisää %1$d uutta paria seurantalistaan</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">%1$d uusi, %2$d jo seurantalistalla</item>
+        <item quantity="other">%1$d uutta, %2$d jo seurantalistalla</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">Kaikki ovat jo seurantalistalla</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">Poistetaanko %1$d pari taas?</item>
+        <item quantity="other">Poistetaanko %1$d paria taas?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">Parit, joille olet sillä välin asettanut hälytyksen, jäävät.</string>
+    <string name="bulk_undo_expired">Kumoaminen ei ole enää mahdollista – parit jäävät seurantalistalle.</string>
+    <string name="explorer_section_spot">Spot</string>
+    <string name="explorer_section_futures">Futuurit</string>
+    <string name="explorer_section_forex">Forex (viitekurssi)</string>
+    <string name="explorer_market_forex">Valuutat</string>
+    <string name="explorer_recent_exchanges_title">Viimeksi käytetyt pörssit</string>
+    <string name="explorer_all_exchanges_title">Kaikki pörssit</string>
+    <string name="explorer_exchanges_title">Pörssit</string>
+    <string name="explorer_forex_hint">Euroopan keskuspankin päiväkurssi, ei reaaliaikainen – ei hälytyksiä.</string>
+    <string name="explorer_forex_live">Reaaliaikainen (pörssi)</string>
+    <string name="explorer_forex_reference">Viitekurssi</string>
+    <string name="explorer_forex_hint_bank">Keskuspankin viitekurssi, ei reaaliaikainen – ei hälytyksiä.</string>
+    <string name="explorer_source_ecb">Lähde: EKP</string>
+    <string name="explorer_source_nbu">Lähde: Ukrainan kansallispankki</string>
+    <string name="explorer_source_nbp">Lähde: Puolan kansallispankki</string>
+    <string name="explorer_source_converted">muunnettu</string>
+</resources>

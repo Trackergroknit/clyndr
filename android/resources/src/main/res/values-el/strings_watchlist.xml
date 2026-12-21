@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">Ενημερωμένο · %1$s</string>
+    <string name="watchlist_empty_title">Δεν υπάρχουν ζεύγη ακόμα</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d από %2$d χωρίς τιμή</item>
+        <item quantity="other">%1$d από %2$d χωρίς τιμή</item>
+    </plurals>
+    <string name="watchlist_live_a11y">Τιμές live ενεργές</string>
+    <string name="watchlist_offline_since">Χωρίς σύνδεση · κατάσταση %1$s</string>
+    <string name="watchlist_pull_to_refresh">Σύρε προς τα κάτω για ανανέωση</string>
+    <string name="watchlist_refresh_report">Τελευταία ανανέωση</string>
+    <string name="watchlist_symbols_legend">Επεξήγηση συμβόλων</string>
+    <string name="watchlist_symbols_legend_alarms">Ενεργοί συναγερμοί και το πλήθος τους</string>
+    <string name="watchlist_symbols_legend_warning">Παλιά τιμή ή μη προσβάσιμο ανταλλακτήριο</string>
+    <string name="watchlist_refresh_report_empty">Δεν υπάρχει ανάλυση ακόμα: δεν έχει γίνει ακόμη πλήρης ανανέωση. Πάτα ανανέωση και περίμενε να σταματήσει η ένδειξη φόρτωσης.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">%1$d από %2$d παρωχημένο</item>
+        <item quantity="other">%1$d από %2$d παρωχημένα</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">Όλα τα ζεύγη εδώ είναι απενεργοποιημένα</string>
+    <string name="watchlist_status_exchange_prices">Τιμές από τα ανταλλακτήριά σου · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">Τιμές ανταλλακτηρίων · %1$s</string>
+    <string name="watchlist_status_group_empty">Δεν υπάρχουν ζεύγη σε αυτή την ομάδα</string>
+    <string name="watchlist_status_none_traded">Κανένα ζεύγος σε διαπραγμάτευση εδώ</string>
+    <string name="watchlist_updated">Ενημέρωση: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d πέφτει</item>
+        <item quantity="other">%1$d πέφτουν</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d χωρίς τιμή 24ω</item>
+        <item quantity="other">%1$d χωρίς τιμή 24ω</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d χωρίς σημερινή τιμή</item>
+        <item quantity="other">%1$d χωρίς σημερινή τιμή</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d ανεβαίνει</item>
+        <item quantity="other">%1$d ανεβαίνουν</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · απενεργοποιημένο</string>
+    <string name="watchlist_row_outdated">%1$s · παρωχημένο</string>
+    <string name="watchlist_row_outdated_age">παρωχημένο · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">Τιμή αμετάβλητη από %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s μη προσβάσιμο</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">Στο τέλος</string>
+    <string name="watchlist_jump_start">Στην αρχή</string>
+    <string name="watchlist_search_close">Κλείσιμο αναζήτησης</string>
+    <string name="watchlist_search_empty">Κανένα αποτέλεσμα για «%1$s»</string>
+    <string name="watchlist_search_hint">Αναζήτηση ζεύγους, ονόματος ή ανταλλακτηρίου</string>
+    <string name="watchlist_search_open">Αναζήτηση</string>
+    <string name="watchlist_sort_ascending">αύξουσα</string>
+    <string name="watchlist_sort_descending">φθίνουσα</string>
+    <string name="watchlist_sort_hint">Κράτα και σύρε ένα ζεύγος ή χρησιμοποίησε τη λαβή. Τα αγαπημένα μένουν πάνω.</string>
+    <string name="watchlist_sort_name">Όνομα</string>
+    <string name="watchlist_sort_own">Δική σου σειρά</string>
+    <string name="watchlist_sort_price">Τιμή</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">Εκκαθάριση λίστας</string>
+    <string name="watchlist_clear_confirm">Να αφαιρεθούν όλα τα ζεύγη από τη λίστα παρακολούθησης; Θα διαγραφούν και οι συναγερμοί τους.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">%1$d απενεργοποιημένο</item>
+        <item quantity="other">%1$d απενεργοποιημένα</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">Αφαίρεση</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">Να αφαιρεθεί %1$d ζεύγος που δεν διαπραγματεύεται πλέον στο ανταλλακτήριό του; Θα διαγραφούν και οι συναγερμοί του.</item>
+        <item quantity="other">Να αφαιρεθούν %1$d ζεύγη που δεν διαπραγματεύονται πλέον στο ανταλλακτήριό τους; Θα διαγραφούν και οι συναγερμοί τους.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">Αφαίρεση ζευγών χωρίς διαπραγμάτευση (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">Αφαίρεση ζευγών χωρίς διαπραγμάτευση</string>
+    <string name="watchlist_removed">Το %1$s αφαιρέθηκε</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">Αφαιρέθηκε %1$d ζεύγος</item>
+        <item quantity="other">Αφαιρέθηκαν %1$d ζεύγη</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">Αφαιρέθηκε %1$d ζεύγος χωρίς διαπραγμάτευση</item>
+        <item quantity="other">Αφαιρέθηκαν %1$d ζεύγη χωρίς διαπραγμάτευση</item>
+    </plurals>
+    <string name="watchlist_select">Επιλογή</string>
+    <string name="watchlist_select_all">Επιλογή όλων</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">Επιλεγμένα: %1$d</item>
+        <item quantity="other">Επιλεγμένα: %1$d</item>
+    </plurals>
+    <string name="watchlist_show_all">Εμφάνιση όλων</string>
+    <string name="watchlist_show_only_disabled">Εμφάνιση μόνο των απενεργοποιημένων</string>
+    <string name="watchlist_show_only_stale">Εμφάνιση μόνο των παρωχημένων</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">Συναγερμός (%1$d)</item>
+        <item quantity="other">Συναγερμοί (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">Δεν υπάρχουν ακόμη αγαπημένα. Σύρε ένα ζεύγος προς τα δεξιά ή άνοιξέ το και πάτα «Αγαπημένο».</string>
+    <string name="watchlist_group_empty_hint">Πάτα παρατεταμένα μια ομάδα για να επιλέξεις τα ζεύγη της.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">Εδώ θα εμφανίζονται οι ομάδες σου</string>
+    <string name="watchlist_notification">Ειδοποίηση τιμής</string>
+    <string name="watchlist_tts">Εκφώνηση τιμής</string>
+    <string name="watchlist_tts_speech_on">Η φωνητική έξοδος είναι ενεργή. Μπορείς να την αλλάξεις στο Ρυθμίσεις › Συναγερμοί › Φωνητική έξοδος.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">Προσθήκη ως widget</string>
+    <string name="watch_action_alarm">Συναγερμός</string>
+    <string name="watch_action_favorite">Αγαπημένο</string>
+    <string name="watch_action_why">Τι κινείται μαζί;</string>
+    <string name="watch_action_change_exchange">Αλλαγή ανταλλακτηρίου</string>
+    <string name="watch_action_why_short">Τι κινείται μαζί;</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">Απενεργοποίηση</string>
+    <string name="watch_disable_hint">Χωρίς ερωτήματα, χωρίς ειδοποιήσεις</string>
+    <string name="watch_disabled">Απενεργοποιημένο</string>
+    <string name="watch_disabled_banner">Το %1$s απενεργοποιήθηκε</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">Οι συναγερμοί παραμένουν – έλεγξε τα όρια</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">Επεξεργασία ζεύγους</string>
+    <string name="watch_enable">Ενεργοποίηση</string>
+    <string name="watch_enable_hint">Οι τιμές και οι ειδοποιήσεις επανέρχονται</string>
+    <string name="watch_enabled_banner">Το %1$s ενεργοποιήθηκε</string>
+    <string name="watch_error_offline">Χωρίς σύνδεση</string>
+    <string name="watch_gesture_hint_short">Παρατεταμένο πάτημα για επιλογή · σύρε αριστερά για διαγραφή · δεξιά για αγαπημένο</string>
+    <string name="watch_hint_tap_why">Πάτα μια γραμμή για συναγερμούς και «Τι κινείται μαζί;»</string>
+    <string name="watch_not_traded">Δεν διαπραγματεύεται πλέον σε αυτό το ανταλλακτήριο</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">Δεν είναι στη λίστα</string>
+    <string name="watch_price_mid">μέση τιμή (αλλιώς mark)</string>
+    <string name="watch_row_source_both">Μεταβολή και γράφημα: %1$s</string>
+    <string name="watch_row_source_change">Μεταβολή: %1$s</string>
+    <string name="watch_row_source_chart">Γράφημα: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">Το %1$s είναι τώρα στη λίστα παρακολούθησης</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">Τα %1$s είναι τώρα στη λίστα παρακολούθησης</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">Προσθήκη στα αγαπημένα</string>
+    <string name="favorite_added">Το %1$s προστέθηκε στα αγαπημένα</string>
+    <string name="favorite_remove">Αφαίρεση από τα αγαπημένα</string>
+    <string name="favorite_removed">Το %1$s αφαιρέθηκε από τα αγαπημένα</string>
+    <string name="hint_favorites_list">Συμβουλή: σύρε μια γραμμή προς τα δεξιά για αγαπημένο – τα αγαπημένα μένουν πάνω.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">Νέα ομάδα</string>
+    <string name="group_all">Όλα</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">Alpha tokens</string>
+    <string name="group_delete">Διαγραφή ομάδας</string>
+    <string name="group_delete_confirm">Τα ζεύγη παραμένουν στη λίστα παρακολούθησης.</string>
+    <string name="group_done">Τέλος</string>
+    <string name="group_edit_title">Επεξεργασία ομάδας</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">Αγαπημένα</string>
+    <string name="group_in_other">σε %1$s</string>
+    <string name="group_name">Όνομα ομάδας</string>
+    <string name="group_new">Νέα ομάδα…</string>
+    <string name="group_next">Επόμενο</string>
+    <string name="group_none">Χωρίς ομάδα</string>
+    <string name="group_rename">Μετονομασία</string>
+    <string name="group_search_hint">Αναζήτηση ζεύγους, ονόματος ή ανταλλακτηρίου</string>
+    <string name="group_target">Στην ομάδα</string>
+    <string name="group_title">Ομάδα</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">Tokens</string>
+    <string name="group_value">Ομάδα: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">Προσθήκη σημείωσης</string>
+    <string name="note_edit">Επεξεργασία σημείωσης</string>
+    <string name="note_hint">π.χ. είσοδος στο 0,42, στόχος 0,60</string>
+    <string name="note_remove">Αφαίρεση</string>
+    <string name="note_title">Σημείωση</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">Σύρε για μετακίνηση</string>
+    <string name="sort_move_bottom">Στο τέλος</string>
+    <string name="sort_move_down">Κάτω</string>
+    <string name="sort_move_top">Στην κορυφή</string>
+    <string name="sort_move_up">Πάνω</string>
+
+    <string name="watchlist_first_alarm_title">Όρισε τον πρώτο συναγερμό</string>
+    <string name="watchlist_first_alarm_text">Λάβε ειδοποίηση όταν μια τιμή φτάσει το όριό σου – με την εφαρμογή κλειστή, το Android ελέγχει ακανόνιστα.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">τιμή mark (χωρίς μέση τιμή)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">ωριαία τιμή</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">Όρισε τον πρώτο συναγερμό – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">Ανανέωση (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · σε παύση έως %2$s</string>
+
+    <string name="watchlist_refresh_just_done">Μόλις ενημερώθηκε · πριν από %1$d δ</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">τελευταία συναλλαγή %1$s</string>
+
+    <string name="change_candle_source_hint">Υπολογίστηκε από κεριά %1$s – το ίδιο το ανταλλακτήριο δεν δίνει αυτή την τιμή.</string>
+    <string name="change_candle_source_action">Εμφάνιση πηγής μεταβολής</string>
+
+    <string name="watchlist_sort_by_coin">Ταξινόμηση ανά νόμισμα</string>
+    <string name="watchlist_sort_by_exchange">Ταξινόμηση ανά ανταλλακτήριο</string>
+    <string name="watchlist_limit_reached">Η λίστα παρακολούθησης μπορεί να έχει έως %1$s ζεύγη.</string>
+    <string name="watch_price_reference">ισοτιμία αναφοράς, ημερήσια</string>
+    <string name="watch_price_reference_weekly">ισοτιμία αναφοράς, εβδομαδιαία</string>
+    <string name="watch_price_daily">ημερήσια</string>
+    <string name="watch_price_weekly">εβδομαδιαία</string>
+    <string name="watchlist_compare">Σύγκριση</string>
+    <string name="watchlist_compare_hint">Επίλεξε 2 έως 4 ζεύγη για σύγκριση.</string>
+    <string name="compare_title">Σύγκριση</string>
+    <string name="compare_basis">Οι γραμμές δείχνουν την ποσοστιαία μεταβολή από την αρχή της περιόδου.</string>
+    <string name="compare_from_high">έναντι υψηλού 30 ημ.</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">Δεν επαναφέρθηκε %1$d ζεύγος – η λίστα παρακολούθησης είναι γεμάτη</item>
+        <item quantity="other">Δεν επαναφέρθηκαν %1$d ζεύγη – η λίστα παρακολούθησης είναι γεμάτη</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">Η λίστα μαζί με τους συναγερμούς δεν αποθηκεύεται αυτή τη στιγμή. Αυτή και οι επόμενες αλλαγές θα χαθούν όταν κλείσει η εφαρμογή. Θέλεις να αλλάξεις παρ’ όλα αυτά;</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">Αλλαγή παρ’ όλα αυτά</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">%1$d ζεύγος</item>
+        <item quantity="other">%1$d ζεύγη</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">%2$d από %1$d ζεύγος</item>
+        <item quantity="other">%2$d από %1$d ζεύγη</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">απομένει %1$d θέση</item>
+        <item quantity="other">απομένουν %1$d θέσεις</item>
+    </plurals>
+    <string name="watchlist_footer_full">Η λίστα παρακολούθησης είναι γεμάτη</string>
+    <string name="watchlist_logos_loading">Φόρτωση λογοτύπων…</string>
+    <string name="watchlist_logos_loading_percent">Φόρτωση λογοτύπων · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">%1$d νόμισμα χωρίς λογότυπο</item>
+        <item quantity="other">%1$d νομίσματα χωρίς λογότυπο</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">Κλείσιμο ειδοποίησης</string>
+    <string name="watchlist_missing_logos_explain">Δεν υπάρχει διαθέσιμο λογότυπο για αυτά τα νομίσματα. Η εφαρμογή δείχνει τα αρχικά τους.</string>
+    <string name="watchlist_missing_logos_pending">δεν φορτώθηκε ακόμη</string>
+    <string name="watchlist_missing_logos_explain_pending">Τα λογότυπα που σημειώνονται ως μη φορτωμένα ακόμη έρχονται με τον επόμενο συγχρονισμό, κάποια μόνο μέσω Wi-Fi. Για τα υπόλοιπα νομίσματα δεν υπάρχει λογότυπο. Η εφαρμογή δείχνει τα αρχικά τους.</string>
+    <string name="exchange_retiring_notice">Από τις %2$s το %1$s δεν θα παρέχει πλέον δημόσιες τιμές. Επίλεξε άλλο ανταλλακτήριο για αυτά τα νομίσματα.</string>
+    <string name="exchange_retiring_reason">Από τις %2$s το %1$s δεν θα παρέχει πλέον τιμές</string>
+    <string name="exchange_retired_since">Από τις %2$s το %1$s δεν παρέχει πλέον τιμές</string>
+    <string name="exchange_retired_alarms">Από τις %2$s το %1$s δεν παρέχει πλέον τιμές – οι συναγερμοί αυτού του ζεύγους δεν ελέγχουν πλέον τίποτα</string>
+    <string name="exchange_retired_short">Το %1$s δεν παρέχει πλέον τιμές</string>
+    <string name="exchange_retired_notice">Από τις %2$s το %1$s δεν παρέχει πλέον δημόσιες τιμές. Επίλεξε άλλο ανταλλακτήριο για αυτά τα νομίσματα.</string>
+</resources>

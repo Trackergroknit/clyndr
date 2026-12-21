@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">Add address</string>
+    <string name="portfolio_address_count">Count</string>
+    <string name="portfolio_address_error">Update failed</string>
+    <string name="portfolio_address_hint">Public address (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) or xpub</string>
+    <string name="portfolio_address_label">Label (optional)</string>
+    <string name="portfolio_address_not_since_buy">From address · not in “Since purchase”: %1$s</string>
+    <string name="portfolio_address_overlap">Also in your own transactions: %1$s – only what the address holds beyond your transactions in this wallet counts.</string>
+    <string name="portfolio_address_overlap_ask">You already record %1$s with your own transactions. Add this address\'s balance to the portfolio, or only show it?</string>
+    <string name="portfolio_address_overlap_auto">“%1$s” is now shown only, not counted – %2$s also appear in your transactions.</string>
+    <string name="portfolio_address_overlap_title">Same coins as your transactions?</string>
+    <string name="portfolio_address_period_observed">Watched addresses count from their first observed balance; later changes are inflows/outflows, not gain.</string>
+    <string name="portfolio_address_privacy">Only the public address is sent to %1$s – never keys or seed phrases. The provider sees it together with your IP address. Checked at most every 10 minutes.</string>
+    <string name="portfolio_address_remove">Remove address</string>
+    <!-- Umbuchungs-Hinweis: Knopf «Ziel ändern» und Rückfrage; %1$s = Menge mit Coin («1 BTC»), %2$s = bisheriges Ziel, %3$s = Adress-Wallet -->
+    <string name="portfolio_address_retarget">Change target</string>
+    <string name="portfolio_address_retarget_ask">Transfer %1$s: target “%2$s” → “%3$s”?</string>
+    <string name="portfolio_address_retarget_confirm">Change</string>
+    <string name="portfolio_address_show_only">Show only, don\'t add to portfolio</string>
+    <string name="portfolio_address_show_only_short">Show only</string>
+    <string name="portfolio_address_tokens">Count tokens</string>
+    <string name="portfolio_address_withdrawal_match">Same amount as your transfer to “%1$s” – set the target to this address, or it counts twice.</string>
+    <string name="portfolio_address_xpub_privacy">An xpub reveals all addresses of this wallet. They are derived on your device; only individual addresses are sent to %1$s – at least 40 requests on the first scan, later fewer. Private keys (xprv) are never accepted.</string>
+    <!-- Kein Plural nötig: Zahl ist die feste Lückengrösse (XpubScan.GAP), nie 1 -->
+    <string name="portfolio_address_xpub_gap" tools:ignore="PluralsCandidate">The search stops after %1$d unused addresses in a row (the BIP44 standard most wallets use). A used address beyond that gap is not counted – add it separately.</string>
+    <string name="portfolio_address_xpub_used">Addresses in use: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">Too many used addresses to update</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">Very many addresses – new payments to old, empty addresses may not be detected</string>
+    <string name="portfolio_addresses_title">Addresses</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">Bitcoin Cash addresses can\'t be watched: there is no free public service without an API key whose terms allow it.</string>
+    <string name="address_bep2_shutdown">BNB Beacon Chain (BEP-2) was shut down in 2024 – balances are now on BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">Checksum wrong – check for typos</string>
+    <string name="address_doge_unsupported">Dogecoin addresses can\'t be watched: there is no free public service without an API key whose terms allow it.</string>
+    <string name="address_duplicate">This address is already added</string>
+    <string name="address_ens">ENS names are not supported – enter the 0x address</string>
+    <string name="address_invalid">Not a valid address of a supported network</string>
+    <string name="address_limit">At most 20 addresses</string>
+    <string name="address_secret">This looks like a private key or seed phrase – never enter it anywhere. Only public addresses.</string>
+    <string name="address_testnet">Testnet addresses are not supported</string>
+    <string name="address_unsupported">This address type is not supported</string>
+    <string name="address_wrong_chain">Address belongs to another network</string>
+    <string name="address_xpub_multisig">Multisig keys (Ypub/Zpub) are not supported</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">Taproot account (BIP86): bc1p… addresses are derived from this key, for receiving and change.</string>
+    <string name="portfolio_address_taproot_hint">Taproot wallet? Paste the descriptor tr(…) from your wallet instead – a plain xpub is only searched as Legacy and SegWit addresses.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">Own server not reachable</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">Whoever runs %1$s sees all queried addresses of this wallet and can link them to each other and to your IP address.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">To avoid this, enter your own server under Settings › Portfolio › Own server for addresses.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="one">+%1$d unknown token (not counted)</item>
+        <item quantity="other">+%1$d unknown tokens (not counted)</item>
+    </plurals>
+</resources>

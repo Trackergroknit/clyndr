@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">コインが選択されていません</string>
+    <string name="watch_loading">読み込み中…</string>
+    <string name="watch_error">取引所に接続できません</string>
+    <string name="watch_updated">%1$s 時点</string>
+    <string name="watch_refresh">更新</string>
+    <string name="watch_choose">コインを選択</string>
+    <string name="watch_notify_channel">スマートフォンから</string>
+    <string name="watch_alarm_channel">スマートフォンからのアラート</string>
+    <string name="watch_choose_hint">コイン：最大 %1$d</string>
+    <string name="watch_complication_label">価格</string>
+    <string name="a11y_watch_row">%1$s %2$s、24時間で %3$s</string>
+    <string name="watch_list_from_phone">スマホのリスト</string>
+    <string name="watch_phone_empty">スマホにお気に入りがありません</string>
+    <string name="watch_portfolio">ポートフォリオ</string>
+    <string name="watch_portfolio_today">今日 %1$s</string>
+    <string name="a11y_watch_portfolio_hidden">金額非表示</string>
+    <string name="watch_portfolio_off">オフ</string>
+    <string name="watch_portfolio_turn_on">スマホでオンにしてください</string>
+    <string name="a11y_watch_outdated">価格が古くなっています</string>
+    <string name="a11y_watch_no_price_unreachable">価格なし、%1$s に接続できません</string>
+    <string name="a11y_watch_no_price_phone_only">価格なし、この通貨ペアはウォッチで読み込めません</string>
+    <string name="a11y_watch_no_price_via_phone">価格なし、%1$s の価格はスマートフォン経由でのみウォッチに届きます</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">価格なし、現在取引所に接続できません</string>
+    <string name="watch_no_price_phone">スマホ経由のみ</string>
+    <string name="watch_no_price_unreachable">接続できません</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="other">最終更新：%1$d分前</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="other">最終更新：%1$d時間前</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="other">最終更新：%1$d日前</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s は価格の提供を終了しました</string>
+</resources>

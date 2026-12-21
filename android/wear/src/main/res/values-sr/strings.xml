@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Није изабрана ниједна криптовалута</string>
+    <string name="watch_loading">Учитавање…</string>
+    <string name="watch_error">Берзе нису доступне</string>
+    <string name="watch_updated">Стање од %1$s</string>
+    <string name="watch_refresh">Освежи</string>
+    <string name="watch_choose">Изабери криптовалуте</string>
+    <string name="watch_notify_channel">Са телефона</string>
+    <string name="watch_alarm_channel">Упозорења са телефона</string>
+    <string name="watch_choose_hint">Криптовалуте: највише %1$d</string>
+    <string name="watch_complication_label">Цена</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s у 24 сата</string>
+    <string name="watch_list_from_phone">Списак са телефона</string>
+    <string name="watch_phone_empty">Нема фаворита на телефону</string>
+    <string name="watch_portfolio">Портфолио</string>
+    <string name="watch_portfolio_today">%1$s данас</string>
+    <string name="a11y_watch_portfolio_hidden">износ скривен</string>
+    <string name="watch_portfolio_off">искљ.</string>
+    <string name="watch_portfolio_turn_on">укључити на телефону</string>
+    <string name="a11y_watch_outdated">Цена застарела</string>
+    <string name="a11y_watch_no_price_unreachable">нема цене, %1$s није доступан</string>
+    <string name="a11y_watch_no_price_phone_only">нема цене, сат не може да учита овај пар</string>
+    <string name="a11y_watch_no_price_via_phone">нема цене, сат добија цене са %1$s само преко телефона</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">нема цене, берзе тренутно нису доступне</string>
+    <string name="watch_no_price_phone">само преко телефона</string>
+    <string name="watch_no_price_unreachable">недоступно</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="one">последње ажурирање пре %1$d минуте</item>
+        <item quantity="few">последње ажурирање пре %1$d минуте</item>
+        <item quantity="other">последње ажурирање пре %1$d минута</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="one">последње ажурирање пре %1$d сата</item>
+        <item quantity="few">последње ажурирање пре %1$d сата</item>
+        <item quantity="other">последње ажурирање пре %1$d сати</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="one">последње ажурирање пре %1$d дана</item>
+        <item quantity="few">последње ажурирање пре %1$d дана</item>
+        <item quantity="other">последње ажурирање пре %1$d дана</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s више не даје цене</string>
+</resources>

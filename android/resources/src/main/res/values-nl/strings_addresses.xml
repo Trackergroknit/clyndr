@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">Adres toevoegen</string>
+    <string name="portfolio_address_count">Meetellen</string>
+    <string name="portfolio_address_error">Bijwerken mislukt</string>
+    <string name="portfolio_address_hint">Openbaar adres (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) of xpub</string>
+    <string name="portfolio_address_label">Label (optioneel)</string>
+    <string name="portfolio_address_not_since_buy">Van adres · niet in ‘Sinds aankoop’: %1$s</string>
+    <string name="portfolio_address_overlap">Ook in je eigen transacties: %1$s – alleen wat het adres meer heeft dan je transacties in deze wallet, telt mee.</string>
+    <string name="portfolio_address_overlap_ask">Je legt %1$s al vast met eigen transacties. Het saldo van dit adres bij het portfolio optellen of alleen tonen?</string>
+    <string name="portfolio_address_overlap_auto">‘%1$s’ wordt nu alleen getoond, niet meegeteld – %2$s staan ook in je transacties.</string>
+    <string name="portfolio_address_overlap_title">Dezelfde munten als in je transacties?</string>
+    <string name="portfolio_address_period_observed">Gevolgde adressen tellen vanaf het eerst waargenomen saldo; latere wijzigingen zijn in-/uitstromen, geen winst.</string>
+    <string name="portfolio_address_privacy">Alleen het openbare adres wordt naar %1$s gestuurd – nooit sleutels of seedzinnen. De aanbieder ziet het samen met je IP-adres. Hooguit elke 10 minuten opgevraagd.</string>
+    <string name="portfolio_address_remove">Adres verwijderen</string>
+    <string name="portfolio_address_retarget">Bestemming wijzigen</string>
+    <string name="portfolio_address_retarget_ask">Overboeking %1$s: bestemming ‘%2$s’ → ‘%3$s’?</string>
+    <string name="portfolio_address_retarget_confirm">Wijzigen</string>
+    <string name="portfolio_address_show_only">Alleen tonen, niet bij portfolio optellen</string>
+    <string name="portfolio_address_show_only_short">Alleen tonen</string>
+    <string name="portfolio_address_tokens">Tokens meetellen</string>
+    <string name="portfolio_address_withdrawal_match">Zelfde hoeveelheid als je overboeking naar ‘%1$s’ – stel dit adres in als bestemming, anders telt die dubbel.</string>
+    <string name="portfolio_address_xpub_privacy">Een xpub onthult alle adressen van deze wallet. Ze worden op je apparaat afgeleid; naar %1$s gaan alleen losse adressen – bij de eerste zoektocht minstens 40 verzoeken, daarna minder. Privésleutels (xprv) worden nooit geaccepteerd.</string>
+    <string name="portfolio_address_xpub_gap">Het zoeken stopt na %1$d ongebruikte adressen op rij (de BIP44-standaard die de meeste wallets gebruiken). Een gebruikt adres voorbij dat gat wordt niet meegeteld – voeg het apart toe.</string>
+    <string name="portfolio_address_xpub_used">Gebruikte adressen: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">Te veel gebruikte adressen voor een update</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">Zeer veel adressen – nieuwe betalingen naar oude, lege adressen worden mogelijk niet herkend</string>
+    <string name="portfolio_addresses_title">Adressen</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">Bitcoin Cash-adressen kunnen niet worden gevolgd: er is geen gratis openbare dienst zonder API-sleutel waarvan de voorwaarden dat toestaan.</string>
+    <string name="address_bep2_shutdown">BNB Beacon Chain (BEP-2) is in 2024 uitgeschakeld – saldi staan nu op BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">Controlesom onjuist – typfout?</string>
+    <string name="address_doge_unsupported">Dogecoin-adressen kunnen niet worden gevolgd: er is geen gratis openbare dienst zonder API-sleutel waarvan de voorwaarden dat toestaan.</string>
+    <string name="address_duplicate">Dit adres is al toegevoegd</string>
+    <string name="address_ens">ENS-namen worden niet ondersteund – voer het 0x-adres in</string>
+    <string name="address_invalid">Geen geldig adres van een ondersteund netwerk</string>
+    <string name="address_limit">Maximaal 20 adressen</string>
+    <string name="address_secret">Dit lijkt op een privésleutel of seedzin – voer dit nergens in. Alleen openbare adressen.</string>
+    <string name="address_testnet">Testnet-adressen worden niet ondersteund</string>
+    <string name="address_unsupported">Dit adrestype wordt niet ondersteund</string>
+    <string name="address_wrong_chain">Adres hoort bij een ander netwerk</string>
+    <string name="address_xpub_multisig">Multisig-sleutels (Ypub/Zpub) worden niet ondersteund</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">Taproot-account (BIP86): uit deze sleutel worden bc1p…-adressen afgeleid, voor ontvangen en wisselgeld.</string>
+    <string name="portfolio_address_taproot_hint">Taproot-wallet? Plak in plaats daarvan de descriptor tr(…) uit je wallet – een gewone xpub wordt alleen als Legacy- en SegWit-adressen doorzocht.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">Eigen server niet bereikbaar</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">Wie %1$s beheert, ziet alle opgevraagde adressen van deze wallet en kan ze aan elkaar en aan je IP-adres koppelen.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">Om dat te voorkomen, vul je je eigen server in via Instellingen › Portfolio › Eigen server voor adressen.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="one">+%1$d onbekende token (niet meegeteld)</item>
+        <item quantity="other">+%1$d onbekende tokens (niet meegeteld)</item>
+    </plurals>
+</resources>

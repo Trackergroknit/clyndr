@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allgemeine Aktionen (Knöpfe, Menüs) -->
+    <string name="action_back">பின்செல்லவும்</string>
+    <string name="action_cancel">ரத்துசெய்யவும்</string>
+    <string name="action_clear">அழிக்கவும்</string>
+    <string name="action_close">மூடவும்</string>
+    <string name="action_keep">வைத்திருக்கவும்</string>
+    <string name="action_delete">நீக்கவும்</string>
+    <string name="action_edit">திருத்தவும்</string>
+    <string name="action_more">மேலும் விருப்பங்கள்</string>
+    <string name="action_learn_more">மேலும் அறிக</string>
+    <string name="action_refresh">புதுப்பிக்கவும்</string>
+    <string name="action_retry">மீண்டும் முயலவும்</string>
+    <string name="action_save">சேமிக்கவும்</string>
+    <string name="action_sort">வரிசைப்படுத்தவும்</string>
+    <string name="action_sort_done">முடிந்தது</string>
+    <string name="action_undo">செயல்தவிர்க்கவும்</string>
+    <string name="action_view">காட்டவும்</string>
+
+    <!-- Tabs der Hauptnavigation -->
+    <string name="tab_market_phase">சந்தை</string>
+    <string name="tab_portfolio">போர்ட்ஃபோலியோ</string>
+    <string name="tab_settings">அமைப்புகள்</string>
+    <string name="tab_watchlist">கண்காணிப்புப் பட்டியல்</string>
+
+    <!-- Allgemeine Zustände und Fehler -->
+    <string name="check_error_generic_prefix">பிழை: %1$s</string>
+    <string name="error_exchange_unreachable">எக்ஸ்சேஞ்சை இப்போது அணுக முடியவில்லை – கடைசி விலைகள் தொடர்ந்து தெரியும்.</string>
+    <string name="error_exchange_unreachable_short">எக்ஸ்சேஞ்சை இப்போது அணுக முடியவில்லை</string>
+    <!-- HTTP 451: Börse sperrt Abrufe aus der Region des Geräts (Binance TR, Tokocrypto, Binance in den USA) -->
+    <string name="error_exchange_region_blocked">இந்தப் பகுதியில் பரிமாற்றம் தடுக்கப்பட்டுள்ளது</string>
+    <string name="error_exchange_access_denied">பரிமாற்றம் அணுகலை மறுத்தது</string>
+    <string name="loading_hint">ஏற்றுகிறது…</string>
+    <string name="option_off">ஆஃப்</string>
+    <string name="something_went_wrong">ஏதோ தவறு நடந்துவிட்டது</string>
+    <string name="time_just_now">இப்போதுதான்</string>
+    <string name="try_again">மீண்டும் முயலவும்</string>
+
+    <!-- Verbindungsstatus (Status-Pille) -->
+    <string name="offline_status">இணைப்பு இல்லை</string>
+    <string name="offline_status_since">இணைப்பு இல்லை · %1$s நிலவரப்படி</string>
+    <string name="status_live">நேரலை</string>
+
+    <!-- App-Verknüpfungen (langes Tippen auf das App-Symbol) -->
+    <string name="shortcut_add">ஜோடியைச் சேர்க்கவும்</string>
+    <string name="shortcut_alarms">எல்லா விழிப்பூட்டல்களும்</string>
+    <string name="shortcut_cycle">சந்தை</string>
+    <!-- Lange Beschriftung der App-Verknüpfungen (Launcher mit Platz), höchstens 25 Zeichen -->
+    <string name="shortcut_add_long">புதிய ஜோடி சேர்க்கவும்</string>
+    <string name="shortcut_alarms_long">விழிப்பூட்டல் பட்டியல்</string>
+    <string name="shortcut_cycle_long">சந்தை மேலோட்டம்</string>
+
+    <string name="log_box_title">பதிவு</string>
+    <string name="label_value">%1$s: %2$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alarm-Übersicht: warum Portfolio-Alarme gerade nicht prüfen -->
+    <!-- %1$s = Coins, z. B. «PEPE, WIF» -->
+    <string name="portfolio_alarms_paused_price">Alarmele portofoliului sunt în pauză: niciun preț actual pentru %1$s</string>
+    <string name="portfolio_alarms_paused_price_generic">Alarmele portofoliului sunt în pauză: nu toate monedele au un preț actual</string>
+    <string name="portfolio_alarms_paused_addresses">Alarmele portofoliului sunt în pauză: soldurile adreselor urmărite nu sunt încă încărcate</string>
+    <!-- Nicht bestätigte Token-Guthaben (%1$s = Adressnamen), seit über 24 h scheiternde Adressen -->
+    <string name="portfolio_alarms_paused_tokens">Alarmele portofoliului sunt în pauză: soldurile de tokenuri ale %1$s sunt parțial învechite</string>
+    <string name="portfolio_alarms_paused_tokens_generic">Alarmele portofoliului sunt în pauză: soldurile de tokenuri ale adreselor urmărite sunt parțial învechite</string>
+    <string name="portfolio_alarms_paused_unverified">Alarmele portofoliului sunt în pauză: preț neverificat pentru %1$s</string>
+    <string name="portfolio_alarms_paused_unverified_generic">Alarmele portofoliului sunt în pauză: prețul unor monede este neverificat</string>
+    <string name="portfolio_alarms_address_failing">Alarmele portofoliului verifică fără %1$s: soldul nu s-a încărcat de peste 24 de ore</string>
+    <string name="portfolio_alarms_address_failing_generic">Alarmele portofoliului verifică fără adresele al căror sold nu se încarcă de peste 24 de ore</string>
+    <!-- Statuszeile einer Adresse und gescheitertes «Rückgängig» nach «Adresse entfernen» -->
+    <string name="portfolio_address_tokens_partly_stale">tokenuri parțial învechite</string>
+    <string name="portfolio_address_zero_unconfirmed">0 încă neconfirmat</string>
+    <string name="portfolio_address_restore_failed">Adresa nu a putut fi restabilită – adaug-o din nou dacă e nevoie</string>
+    <string name="portfolio_address_remove_failed">Adresa nu a putut fi eliminată – încearcă din nou</string>
+</resources>

@@ -1,0 +1,77 @@
+{
+  "_comment": "Zeile «Background errors» im Diagnosebericht — nur Anzahl je Bereich und Zeitpunkt des letzten Fehlers (UTC), nie Texte. Nach Anzahl absteigend, bei Gleichstand nach Code; unbekannter Code zählt als «other»; 0 und weniger fallen weg. Android: BackgroundErrorsTest.kt, iOS: BackgroundErrorsTests.swift.",
+  "areas": ["alarms", "coins", "live", "logos", "other", "refresh", "schedule", "startup", "storage", "widgets"],
+  "lines": [
+    {
+      "name": "keine Fehler",
+      "counts": {},
+      "lastAt": null,
+      "line": "Background errors: none"
+    },
+    {
+      "name": "nur Nullen",
+      "counts": {"refresh": 0, "logos": 0},
+      "lastAt": "2026-10-22T08:14:00Z",
+      "line": "Background errors: none"
+    },
+    {
+      "name": "Beispiel",
+      "counts": {"logos": 1, "refresh": 2},
+      "lastAt": "2026-10-22T08:14:59Z",
+      "line": "Background errors: refresh 2, logos 1 (last 2026-10-22 08:14 UTC)"
+    },
+    {
+      "name": "Gleichstand nach Code",
+      "counts": {"widgets": 3, "alarms": 3, "storage": 5},
+      "lastAt": "2026-01-02T23:05:00Z",
+      "line": "Background errors: storage 5, alarms 3, widgets 3 (last 2026-01-02 23:05 UTC)"
+    },
+    {
+      "name": "unbekannter Code wird other",
+      "counts": {"Mein Fehler: 0x6982508145454ce325ddbe47a25d4ec3d2311933": 2, "other": 1},
+      "lastAt": "2026-10-22T08:14:00Z",
+      "line": "Background errors: other 3 (last 2026-10-22 08:14 UTC)"
+    },
+    {
+      "name": "ohne Zeitpunkt",
+      "counts": {"refresh": 1},
+      "lastAt": null,
+      "line": "Background errors: refresh 1"
+    }
+  ],
+  "_kinds": "Fehlerart je Bereich: nur Typname der Ausnahme (Android einfacher Klassenname, iOS Typ des Fehlers), gesäubert auf A–Z, a–z, 0–9 und «_», höchstens 40 Zeichen, leer = Unknown; je Bereich höchstens maxKinds verschiedene Arten, weitere zählen als Other. Zeile «Background error kinds» nur, wenn Arten gezählt sind.",
+  "maxKinds": 5,
+  "kinds": [
+    {"raw": "SocketTimeoutException", "kind": "SocketTimeoutException"},
+    {"raw": "URLError", "kind": "URLError"},
+    {"raw": "Outer$Inner", "kind": "OuterInner"},
+    {"raw": "Fehler: 0x1f!", "kind": "Fehler0x1f"},
+    {"raw": "", "kind": "Unknown"},
+    {"raw": "äöü €", "kind": "Unknown"},
+    {"raw": "AVeryLongExceptionNameThatGoesOnAndOnForeverException", "kind": "AVeryLongExceptionNameThatGoesOnAndOnFor"}
+  ],
+  "kindSlots": [
+    {"name": "Platz frei", "known": ["A", "B"], "kind": "C", "slot": "C"},
+    {"name": "schon bekannt", "known": ["A", "B", "C", "D", "E"], "kind": "C", "slot": "C"},
+    {"name": "voll", "known": ["A", "B", "C", "D", "E"], "kind": "F", "slot": "Other"}
+  ],
+  "kindLines": [
+    {"name": "keine Arten", "kinds": {}, "line": null},
+    {"name": "nur Nullen", "kinds": {"refresh": {"IOException": 0}}, "line": null},
+    {
+      "name": "Beispiel",
+      "kinds": {"logos": {"IOException": 1}, "refresh": {"UnknownHostException": 1, "SocketTimeoutException": 2}},
+      "line": "Background error kinds: refresh SocketTimeoutException 2, UnknownHostException 1; logos IOException 1"
+    },
+    {
+      "name": "Gleichstand nach Code und Name",
+      "kinds": {"widgets": {"B": 1, "A": 1}, "alarms": {"SQLiteException": 2}},
+      "line": "Background error kinds: alarms SQLiteException 2; widgets A 1, B 1"
+    },
+    {
+      "name": "unbekannter Bereich wird other, Art gesäubert",
+      "kinds": {"frei erfunden": {"Mein Fehler!": 2}, "other": {"MeinFehler": 1}},
+      "line": "Background error kinds: other MeinFehler 3"
+    }
+  ]
+}

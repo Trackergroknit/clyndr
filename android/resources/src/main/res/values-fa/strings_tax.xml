@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">خروجی تاریخ مبنا…</string>
+    <string name="portfolio_tax_worksheet_action">برگهٔ کاری…</string>
+    <string name="portfolio_export_address_unobserved">آدرس در این تاریخ زیر نظر نبود – شامل نشده</string>
+    <string name="portfolio_export_button">خروجی CSV</string>
+    <string name="portfolio_export_col_amount">مقدار</string>
+    <string name="portfolio_export_col_coin">کوین</string>
+    <string name="portfolio_export_col_note">یادداشت</string>
+    <string name="portfolio_export_col_price">قیمت USDT</string>
+    <string name="portfolio_export_col_rate">نرخ USDT→%1$s</string>
+    <string name="portfolio_export_col_value">ارزش USDT</string>
+    <string name="portfolio_export_col_value_cur">ارزش %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># تاریخ مبنا %1$s، ارز %2$s، نرخ ارز %3$s</string>
+    <string name="portfolio_export_currency">ارز: %1$s</string>
+    <string name="portfolio_export_date">تاریخ مبنا</string>
+    <string name="portfolio_export_done">خروجی ذخیره شد</string>
+    <string name="portfolio_export_estv_note">برای مالیات بر ثروت نرخ‌های رسمی پایان سال فهرست نرخ ESTV %1$s اعمال می‌شود (در صورت وجود): %2$s</string>
+    <string name="portfolio_export_failed">خروجی ناموفق بود</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">خروجی ناموفق بود: فایل نوشته نشد – محل ذخیره دیگر وجود ندارد یا قابل نوشتن نیست</string>
+    <string name="portfolio_export_failed_prices">خروجی ناموفق بود: قیمت‌ها دریافت نشدند – اتصال برقرار نیست یا صرافی پاسخ نمی‌دهد</string>
+    <string name="portfolio_export_from_address">از آدرس – بدون قیمت خرید</string>
+    <string name="portfolio_export_hint">دارایی در پایان روز انتخاب‌شده، ارزش‌گذاری‌شده با قیمت پایانی روز (UTC) به USDT و تبدیل‌شده با نرخ مرجع بانک مرکزی اروپا در همان روز. ارز را از «تبدیل به» تغییر بده.</string>
+    <string name="portfolio_export_incomplete">ناقص</string>
+    <string name="portfolio_export_no_fx">بدون نرخ ارز</string>
+    <string name="portfolio_export_no_price">بدون قیمت</string>
+    <string name="portfolio_export_running">در حال دریافت قیمت‌های تاریخی…</string>
+    <string name="portfolio_export_title">خروجی تاریخ مبنا</string>
+    <string name="portfolio_export_today_hint">امروز هنوز تمام نشده است: به‌جای قیمت بسته شدن روزانه، قیمت فعلی استفاده می‌شود.</string>
+    <string name="portfolio_export_total">مجموع</string>
+    <string name="portfolio_export_unchecked">بررسی‌نشده (قیمت منطبق نیست)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">زیان ظاهری (superficial loss) – به مبنای بهای تعدیل‌شده (ACB) افزوده شد</string>
+    <string name="tax_export_at_wallet_note">اتریش: میانگین متحرک برای هر سکه و کیف پول (صرافی) – انتقال بین کیف پول‌ها بهای تمام‌شده را هم منتقل می‌کند – پاداش‌ها با بهای تحصیل 0 – دارایی جدید بدون کارمزد (قابل کسر نیست) – سود وام‌دهی با ارزش هنگام دریافت (درآمد با نرخ 27.5 درصد).</string>
+    <string name="tax_export_avg_cost_rates">بهای تمام‌شده با نرخ‌های تاریخ‌های خرید (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">مالیات بر ثروت محاسبه نشده – فهرست نرخ ESTV: %1$s</string>
+    <string name="tax_export_col_acquired">تاریخ خرید</string>
+    <string name="tax_export_col_adjustment">زیان غیرقابل کسر %1$s</string>
+    <string name="tax_export_col_cost">بهای تمام‌شده %1$s</string>
+    <string name="tax_export_col_date">تاریخ</string>
+    <string name="tax_export_col_days">مدت نگهداری (روز)</string>
+    <string name="tax_export_col_gain">سود %1$s</string>
+    <string name="tax_export_col_gross">قیمت پیش از کارمزد %1$s</string>
+    <string name="tax_export_col_long_term">نگهداری &gt; 1 سال</string>
+    <string name="tax_export_col_portfolio_value">ارزش سبد %1$s</string>
+    <string name="tax_export_col_proceeds">درآمد فروش %1$s</string>
+    <string name="tax_export_col_sold">تاریخ فروش</string>
+    <string name="tax_export_cost_incomplete">جمع بهای تحصیل ناقص است</string>
+    <string name="tax_export_cost_missing">قیمت خرید موجود نیست</string>
+    <string name="tax_export_fee_consumed">کارمزد کل ورودی را مصرف می‌کند</string>
+    <string name="tax_export_fee_leg">کارمزد به سکهٔ دیگر</string>
+    <string name="tax_export_fee_row">کارمزد</string>
+    <string name="tax_export_fee_value_missing">بدون ارزش کارمزد به سکهٔ سوم</string>
+    <string name="tax_export_gains">واگذاری‌های تحقق‌یافته (CSV)</string>
+    <string name="tax_export_gains_title">واگذاری‌های تحقق‌یافته %1$s</string>
+    <string name="tax_export_gift">هبه</string>
+    <string name="tax_export_holdings_cutoff">دارایی در %1$s (CSV)</string>
+    <string name="tax_export_holdings_title">دارایی در %1$s</string>
+    <string name="tax_export_income">درآمد (CSV)</string>
+    <string name="tax_export_income_title">درآمد %1$s</string>
+    <string name="tax_export_info_template">الگو: %1$s · روش: %2$s · سال مالیاتی: %3$s · ارز: %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">بهای کارمزد شبکه بدون بخش پرداخت‌شده</string>
+    <string name="tax_export_match_pool">استخر مشترک طبق Section 104 (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">همان روز (HMRC)</string>
+    <string name="tax_export_match_thirty_day">قاعدهٔ 30 روز (HMRC)</string>
+    <string name="tax_export_method_change_warning">روش یا قالب را تغییر دادی؟ سال‌های قبل هم دوباره محاسبه می‌شوند – با آنچه قبلاً اظهار کرده‌ای مقایسه کن.</string>
+    <string name="tax_export_method_overridden">الگو %1$s را محاسبه می‌کند – نه %2$s</string>
+    <string name="tax_export_new_holding">کسب‌شده از 1.3.2021</string>
+    <string name="tax_export_no">خیر</string>
+    <string name="tax_export_old_holding">کسب‌شده پیش از 1.3.2021</string>
+    <string name="tax_export_oversold">بیشتر از مقدار ثبت‌شده فروخته شد</string>
+    <string name="tax_export_payment">پرداخت با کریپتو</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">قیمت فروش موجود نیست</string>
+    <string name="tax_export_proceeds_without_cost">درآمد فروش بدون قیمت خرید</string>
+    <string name="tax_export_realized_differs">CSV مالیاتی ممکن است با «تحقق‌یافته» فرق کند (قواعد مالیاتی کشور).</string>
+    <string name="tax_export_rule">&gt; 1 سال: فروش پس از تاریخ خرید + 1 سال تقویمی. تاریخ‌ها به وقت محلی. نرخ‌ها: نرخ روزانهٔ بانک مرکزی اروپا در روز تراکنش؛ اگر نباشد، آخرین نرخ تا 7 روز پیش از آن.</string>
+    <string name="tax_export_rules_date">قواعد تا: %1$s</string>
+    <string name="tax_export_rules_stale">قواعد مربوط به %1$s است – برای %2$s ممکن است نرخ‌ها و معافیت‌ها تغییر کرده باشند. مقادیر را بررسی کن.</string>
+    <string name="tax_export_spouse_gift">به همسر/شریک – بدون سود و زیان</string>
+    <string name="tax_export_summary">خلاصهٔ سالانه %1$s (CSV)</string>
+    <string name="tax_export_swap">تبادل</string>
+    <string name="tax_export_tax_year">سال مالیاتی</string>
+    <string name="tax_export_transfer_fee_info">کارمزد انتقال به USDT/پول نقد – زیان نیست، خارج از بهای تمام‌شده، فقط برای اطلاع</string>
+    <string name="tax_export_unassigned_fee">کارمزد تخصیص نیافت – بها نامشخص</string>
+    <string name="tax_export_usdt_usd_note">USDT با قیمت پایانی روزانهٔ USDT/USD تبدیل شده؛ بدون قیمت پایانی 1 USD (در هر ردیف ذکر شده)</string>
+    <string name="tax_export_value_estimated">ارزش تخمینی (قیمت پایانی روز)</string>
+    <string name="tax_export_value_missing">ارزش هنگام دریافت موجود نیست</string>
+    <string name="tax_export_wallet">کیف پول: %1$s</string>
+    <string name="tax_export_wallet_unspecified">مشخص نشده</string>
+    <string name="tax_export_withdrawal_fee">کارمزد برداشت</string>
+    <string name="tax_export_withdrawal_fee_info">کارمزد برداشت به USDT/پول نقد – زیان نیست، فقط برای اطلاع</string>
+    <string name="tax_export_workpaper_disclaimer">برگهٔ کاری – نه اظهارنامهٔ مالیاتی و نه مشاورهٔ مالیاتی</string>
+    <string name="tax_export_workpaper_title">برگهٔ کاری</string>
+    <string name="tax_export_year_local_zone">تاریخ‌ها به وقت محلی (%1$s)</string>
+    <string name="tax_export_yes">بله</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">سود وام‌دهی (ارزش هنگام دریافت)</string>
+    <string name="tax_line_at_old_long">کسب‌شده پیش از 1.3.2021، نگهداری &gt; 1 سال: معمولاً مشمول مالیات نیست – بررسی کن</string>
+    <string name="tax_line_at_rate">نرخ ویژه 27.5 درصد: خالصِ کسب‌شده از 1.3.2021 و فروخته‌شده از 1.3.2022 + سود</string>
+    <string name="tax_line_au_discounted">سود سرمایهٔ خالص پس از زیان‌ها و تخفیف 50 درصد</string>
+    <string name="tax_line_ca_taxable">سود سرمایهٔ مشمول مالیات (نرخ شمول 1/2)</string>
+    <string name="tax_line_ch_income">پاداش‌ها فهرست شده‌اند – برای نحوهٔ برخورد برگهٔ کاری ESTV را ببین</string>
+    <string name="tax_line_ch_private">سود سرمایه در دارایی شخصی: محاسبه نشده – برای طبقه‌بندی ESTV را ببین</string>
+    <string name="tax_line_ch_wealth">مالیات بر ثروت: محاسبه نمی‌شود – CSV دارایی قیمت صرافی × USD/CHF در 31 دسامبر را به کار می‌برد – ارزش مالیاتی: فهرست نرخ ESTV</string>
+    <string name="tax_line_de_long">نگهداری &gt; 1 سال: طبق § 23 EStG معمولاً مشمول مالیات نیست – بررسی کن</string>
+    <string name="tax_line_denied_loss">زیان‌های غیرقابل کسر (زیان ظاهری / superficial loss)</string>
+    <string name="tax_line_fr_outflow">خروج بدون فروش (برداشت‌ها) – جمع بهای تحصیل به‌نسبت کاهش یافت</string>
+    <string name="tax_line_fr_rate">نرخ ثابت 12.8 درصد به‌علاوهٔ حق بیمه‌های اجتماعی (یا جدول در صورت انتخاب)</string>
+    <string name="tax_line_fr_threshold">واگذاری‌ها تا 305 € در سال: معمولاً معاف (جمع قیمت‌های فروش) – بررسی کن</string>
+    <string name="tax_line_gains">سودها</string>
+    <string name="tax_line_income">درآمد (پاداش‌ها با ارزش هنگام دریافت)</string>
+    <string name="tax_line_jp_misc">درآمد متفرقه (雑所得): سود خالص + درآمد</string>
+    <string name="tax_line_long_net">خالص، نگهداری &gt; 1 سال</string>
+    <string name="tax_line_losses">زیان‌ها</string>
+    <string name="tax_line_net">سود/زیان خالص</string>
+    <string name="tax_line_new_net">خالص، کسب‌شده از 1.3.2021، فروخته‌شده از 1.3.2022</string>
+    <string name="tax_line_old_long_net">خالص، کسب‌شده پیش از 1.3.2021، نگهداری &gt; 1 سال</string>
+    <string name="tax_line_old_short_net">خالص، معاملات سفته‌بازی (قانون قبلی): کسب‌شده پیش از 1.3.2021 و نگهداری ≤ 1 سال، یا فروخته‌شده پیش از 1.3.2022</string>
+    <string name="tax_line_proceeds">درآمدهای فروش</string>
+    <string name="tax_line_short_net">خالص، نگهداری ≤ 1 سال</string>
+    <string name="tax_line_transfer_fees">کارمزدهای انتقال (کیف پول‌های خودت)</string>
+    <string name="tax_line_uk_after_exempt">سود خالص بالاتر از مبلغ معاف (فقط رمزارز)</string>
+    <string name="tax_line_uk_exempt">مبلغ معاف سالانه (Annual Exempt Amount) – برای همهٔ واگذاری‌ها با هم است، اینجا کامل کسر شده</string>
+    <string name="tax_line_us_terms">کوتاه‌مدت (≤ 1 سال): نرخ‌های عادی؛ بلندمدت (&gt; 1 سال): نرخ‌های سود سرمایه</string>
+    <string name="tax_line_withdrawal_fees">کارمزد برداشت</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">زیر سقف</string>
+    <string name="tax_de_col_item">ردیف</string>
+    <string name="tax_de_disclaimer">برای راهنمایی – نه اظهارنامهٔ مالیاتی و نه مشاورهٔ مالیاتی.</string>
+    <string name="tax_de_explain_below">تا %1$s: زیر سقف (راهنما).</string>
+    <string name="tax_de_explain_loss">زیان خالص: بر این فروش‌ها مالیاتی نیست. زیان‌های طبق § 23 EStG فقط با سود فروش‌های شخصی تهاتر می‌شوند – در همان سال یا با انتقال به سال قبل و سال‌های بعد (§ 23 Abs. 3 / § 10d EStG). زیان را در اظهارنامهٔ مالیاتی اعلام کن تا ثبت شود.</string>
+    <string name="tax_de_explain_reached">از %1$s کل مبلغ حساب می‌شود (سقف معافیت – نه کسر معاف).</string>
+    <string name="tax_de_explain_unknown">قابل بررسی نیست: نرخ ارز یا قیمت خرید یا مدت نگهداری موجود نیست.</string>
+    <string name="tax_de_income_limit">سقف معافیت خدمات (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">سقف‌ها برای همهٔ فروش‌های شخصی یا خدمات سال روی هم اعمال می‌شوند – حتی بیرون از برنامه.</string>
+    <string name="tax_de_loading">در حال محاسبه…</string>
+    <string name="tax_de_long_gains">سودها، نگهداری &gt; 1 سال</string>
+    <string name="tax_de_long_losses">زیان‌ها، نگهداری &gt; 1 سال</string>
+    <string name="tax_de_loss">زیان خالص – فقط با سود فروش‌های شخصی قابل تهاتر (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">سقف معافیت فروش‌های شخصی (§ 23 EStG)</string>
+    <string name="tax_de_reached">سقف رسید – معمولاً کل مبلغ حساب می‌شود – بررسی کن</string>
+    <string name="tax_de_short_gains">سودها، نگهداری ≤ 1 سال</string>
+    <string name="tax_de_short_losses">زیان‌ها، نگهداری ≤ 1 سال</string>
+    <string name="tax_de_unclassified">بدون مدت نگهداری</string>
+    <string name="tax_de_unknown">قابل بررسی نیست</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">اتریش</string>
+    <string name="tax_template_au">استرالیا</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">بتا: قواعد کشور ساده شده‌اند و هنوز کارشناس مالیاتی آن‌ها را بررسی نکرده است، پیش از ارائهٔ اظهارنامهٔ مالیاتی بررسی کن. خطایی پیدا کردی؟ در %1$s گزارشش کن – به همه کمک می‌کند.</string>
+    <string name="tax_template_ca">کانادا</string>
+    <string name="tax_template_ch">سوئیس</string>
+    <string name="tax_template_confirm_text">بتا، قواعد ساده‌شده، تراکنش‌های پلتفرم‌های دیگر نیست – پیش از اظهارنامه بررسی کن.</string>
+    <string name="tax_template_confirm_title">قالب مالیاتی (بتا)</string>
+    <string name="tax_template_current">الگو: %1$s · روش: %2$s · ارز: %3$s</string>
+    <string name="tax_template_de">آلمان</string>
+    <string name="tax_template_fr">فرانسه</string>
+    <string name="tax_template_hint">فقط برای راهنمایی: روش، سال مالیاتی و خلاصهٔ برگهٔ کاری را تعیین می‌کند. کارت پرتفوی بی‌طرف می‌ماند – هدیه‌ها و کارمزدهای انتقال ممکن است با برگهٔ کاری فرق داشته باشند.</string>
+    <string name="tax_template_jp">ژاپن</string>
+    <string name="tax_template_neutral">بی‌طرف (همهٔ کشورها)</string>
+    <string name="tax_template_suggestion">پیشنهاد برای منطقهٔ تو: %1$s</string>
+    <string name="tax_template_title">الگوی مالیاتی</string>
+    <string name="tax_template_uk">بریتانیا</string>
+    <string name="tax_template_us">آمریکا</string>
+    <string name="tax_template_use">استفاده از %1$s</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">دارایی قدیم/جدید، میانگین متحرک</string>
+    <string name="tax_method_ca_acb">میانگین مبنای بهای تعدیل‌شده (ACB – قاعدهٔ زیان ظاهری / superficial loss)</string>
+    <string name="tax_method_fr_pta">بهای کل تحصیل (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">میانگین کل (総平均法)</string>
+    <string name="tax_method_uk_pool">استخر مشترک طبق Section 104 (Section 104 pool – همان روز / 30 روز)</string>
+    <string name="tax_note_at">میانگین متحرک برای هر سکه و کیف پول – نه روی همهٔ کیف پول‌ها (KryptowährungsVO § 2). پاداش‌ها با بهای تحصیل 0 وارد دارایی جدید می‌شوند (BMF: استیکینگ / ایردراپ) – فایل درآمد آن‌ها را با ارزش هنگام دریافت فهرست می‌کند. کارمزدها برای دارایی کسب‌شده از 1.3.2021 قابل کسر نیستند (§ 27a بند 4 شمارهٔ 2، § 20 بند 2 EStG): بهای تمام‌شده و عایدی بدون کارمزد. سود وام‌دهی (نوع از ورود CSV یا یادداشت) هنگام دریافت درآمد با نرخ 27.5 درصد است و همین ارزش بهای تحصیل می‌ماند.</string>
+    <string name="tax_note_at_staking">استیکینگ با کوین‌های خودت و ایردراپ‌ها: ارزش هنگام دریافت از نظر مالیاتی اهمیتی ندارد – طبق قانون بهای خرید ۰ است (§ 27b Abs. 2 EStG؛ BMF «Kryptowährungen»). مالیات فقط هنگام فروش تعلق می‌گیرد.</string>
+    <string name="tax_note_fr">فروش‌ها و کارمزدهای پرداخت‌شده به رمزارز واگذاری‌اند – تبادل‌ها به تعویق می‌افتند. کارمزد رمزارزی در فروش در قیمت پیش از کارمزد حساب می‌شود – وگرنه واگذاری جداگانه به ارزش خودش است. ارزش سبد از قیمت‌های بسته‌شدن روزانه – اگر یکی نباشد بها خالی می‌ماند.</string>
+    <string name="tax_note_network_fee">کارمزد شبکه‌ای که به رمزارز پرداخت شود (انتقال به کیف پول خودت، برداشت) واگذاری سکه‌های کارمزد به ارزش بازار است – سود یا زیان فقط روی همین سکه‌ها، نه زیان کل کارمزد (%1$s). بدون قیمت ثبت‌شده: قیمت بسته‌شدن همان روز (UTC)؛ بدون قیمت بسته‌شدن درآمد فروش خالی می‌ماند.</string>
+    <string name="tax_note_specific_id">شناسایی خاص (Specific Identification) پشتیبانی نمی‌شود – FIFO اعمال می‌شود (اول خریده‌شده – اول فروخته‌شده).</string>
+    <string name="tax_note_spouse_gift">هبه‌ای که «به همسر / شریک زندگی» علامت خورده بدون سود و زیان است: درآمد فروش = بهای تمام‌شده تو، که شریکت آن را می‌گیرد (%1$s).</string>
+    <string name="tax_note_stable_swap">فروش در برابر استیبل‌کوینی (USDT/USDC/DAI …) که نگه می‌داری اینجا رمزارز در برابر رمزارز است و مشمول مالیات نیست – آن را به‌صورت تبادل به استیبل‌کوین ثبت کن. فقط فروش در برابر یورو مشمول مالیات است – «فروش» فروش در برابر یورو حساب می‌شود.</string>
+    <string name="tax_note_transfer_fee">همین برای کارمزد USDT یا نقدی در انتقال بین کیف پول‌های خودت هم صدق می‌کند: به بهای تمام‌شده اضافه نمی‌شود و فقط برای اطلاع نشان داده می‌شود.</string>
+    <string name="tax_note_uk">تطبیق طبق HMRC: همان روز، سپس 30 روز بعد، سپس استخر مشترک طبق Section 104 (Section 104 pool).</string>
+    <string name="tax_note_us_transition">انتقال در 1.1.2025 (Rev. Proc. 2024-28، safe harbor): اگر سال‌های قبل FIFO روی همهٔ کیف‌پول‌ها حساب می‌شد، بسته‌های باقی‌مانده در 31.12.2024 به کیف‌پول‌هایی می‌روند که کوین‌ها را نگه می‌دارند – کیف‌پول با قدیمی‌ترین کوین‌ها قدیمی‌ترین بهای تمام‌شده را می‌گیرد. این تخصیص قاعدهٔ برنامه است – آن را با سوابق خودت مقایسه کن.</string>
+    <string name="tax_note_us_wallet">از سال مالیاتی 2025 IRS بهای تمام‌شده را برای هر کیف پول/صرافی می‌خواهد (Rev. Proc. 2024-28) – خروجی از 2025 FIFO برای هر کیف پول حساب می‌کند – پیش از 2025 FIFO روی همهٔ کیف پول‌ها، یا FIFO برای هر کیف پول اگر این روش محاسبهٔ بهای تمام‌شدهٔ تو باشد.</string>
+    <string name="tax_note_withdrawal_fee">کارمزد برداشت به USDT یا پول نقد زیان نیست: کارمزد نقدی کسرشدنی نیست، کارمزد USDT واگذاری به ارزش اسمی بدون سود است – فقط برای اطلاع نشان داده می‌شود (%1$s).</string>
+    <string name="tax_summary_at_interest_income">شمرده می‌شود: درآمد هنگام دریافت با نرخ ویژهٔ 27.5 درصد (§ 27b بند 2 شمارهٔ 1 EStG / BMF) – سکه‌ها همین ارزش را به‌عنوان بهای تحصیل نگه می‌دارند</string>
+    <string name="tax_summary_at_reward_info">فقط برای اطلاع – در هیچ جمعی نیست: پاداش‌ها با بهای تحصیل 0 وارد دارایی جدید می‌شوند و فقط هنگام فروش مشمول مالیات‌اند (از قبل در سودها) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">1.1.–28.2.2022: انتخاب نرخ 27.5 درصد ممکن است</string>
+    <string name="tax_summary_at_withdrawal_fee">کارمزد برداشت – با دارایی جدید تهاتر نمی‌شود (هزینه‌ها با نرخ ویژهٔ قابل کسر نیستند، § 20 بند 2 EStG)</string>
+    <string name="tax_summary_ch_fifo_info">فقط برای اطلاع – محاسبهٔ FIFO برنامه – طبقه‌بندی نشده – ESTV را ببین</string>
+    <string name="tax_summary_ch_year_end_value">ارزش در 31.12 در CSV دارایی = نرخ صرافی × USD/CHF – نه ارزش‌های مالیاتی فهرست نرخ ESTV</string>
+    <string name="tax_summary_de_withdrawal_fee">کارمزد برداشت – طبق § 23 تهاتر نمی‌شود، کسر آن به‌عنوان هزینه را بررسی کن (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">محاسبه نشده – فهرست نرخ ESTV: %1$s</string>
+    <string name="tax_summary_orientation">برای راهنمایی</string>
+    <string name="tax_summary_orientation_block">برای راهنمایی – نه مشاورهٔ مالیاتی – نه تشخیص مالیات</string>
+    <string name="tax_summary_orientation_item">برای راهنمایی: %1$s</string>
+    <string name="tax_summary_title">خلاصهٔ سالانه %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">کارمزدهای انتقال به USDT/پول نقد – نه زیان و نه جزو بهای تمام‌شده، فقط برای اطلاع</string>
+    <string name="tax_summary_withdrawal_fee_info">کارمزدهای برداشت به USDT/پول نقد – زیان حساب نمی‌شوند، فقط برای اطلاع</string>
+
+    <string name="tax_line_at_old_speculation_limit">معاملات سفته‌بازی (قانون قبلی، نگهداری ≤ 1 سال): سقف معافیت (§ 31 بند 3 EStG نسخهٔ قدیم)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">سود وام‌دهی پیش از 1.3.2022 (ارزش هنگام دریافت)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">سود پیش از 1.3.2022: قانون قدیم (نرخ پلکانی)، نه 27.5 درصد</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">پیش از 1.3.2022 – با متخصص بررسی کن</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">سود – مشمول مالیات هنگام دریافت</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">استیکینگ – فقط برای اطلاع (بهای تحصیل ۰، مالیات هنگام فروش)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">جمع سود (مشمول مالیات)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">جمع استیکینگ (برای اطلاع)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">زیان سرمایهٔ خالص (انتقال به سال‌های بعد)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">بدون انتخاب: شامل فروش‌های 1.1.–28.2.2022</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">استیکینگ پیش از 1.3.2022: بهای تمام‌شده 0 در نظر گرفته شد – با متخصص بررسی کن</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">قاعدهٔ 30 روزه هنوز ممکن است این ارقام را تغییر دهد (خریدها تا %1$s)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">عواید فروش پیش از کارمزد بیش از سقف گزارش (50,000 پوند؛ 2020/21–2022/23: 49,200 پوند): اگر در Self Assessment ثبت‌نام کرده‌ای، گزارش به HMRC لازم است، حتی بدون سود مشمول مالیات</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">ارزش دارایی در 31 دسامبر %1$s (برای راهنمایی)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">ملاک، فهرست نرخ ESTV است (ictax.admin.ch). برای کوین‌هایی که در فهرست نیستند، معمولاً قیمت پایانی صرافی ملاک است. مالیات بر ثروت محاسبه نمی‌شود.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – دارایی %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">محاسبه نشده</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">آدرس‌های زیر نظر خوانده نشدند – موجودی آن‌ها در این فایل نیست</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">دسته‌های نشانی‌های تحت نظر از تاریخ خریدشان حساب می‌شوند؛ اگر موجودی امروز نشانی کمتر باشد، کاهش می‌یابند.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">آدرس‌های زیر نظر در ارزش کل حساب می‌شوند اما بهای تمام‌شده ندارند – بنابراین سود احتمالاً بیش از حد است. بهای تمام‌شده را به‌صورت خرید ثبت کن.</string>
+    <string name="tax_summary_fr_rewards_income">این مبلغ فرض می‌کند پاداش‌ها هنگام دریافت به‌عنوان درآمد مشمول مالیات شده‌اند (ارزش هنگام دریافت در بهای تمام‌شده) – در غیر این صورت بهای تمام‌شدهٔ 0 برداشت محتاطانه‌تر است.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">ارزش‌های بازار بدون قیمت ثبت‌شده (کارمزدها، هدیه/پرداخت، مبادله، پاداش‌ها، کارمزد شبکه، ارزش سبد) با قیمت بسته‌شدن روزانه (UTC) روز تراکنش</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">فایل‌ها شامل دارایی‌ها، مبالغ، تاریخ‌ها و نشانی‌ها هستند.</string>
+</resources>

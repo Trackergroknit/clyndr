@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">قبل تغيير الجهاز أنشئ ملف نسخة احتياطية – لا يمكن فتح البيانات المشفّرة إلا على هذا الجهاز.</string>
+    <string name="backup_encryption_pending">التشفير غير مفعّل بعد – سيحاول التطبيق مجددًا عند التشغيل التالي.</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">نسخ احتياطي</string>
+    <string name="backup_exported">تم حفظ النسخة الاحتياطية.</string>
+    <string name="backup_failed">لم ينجح ذلك. هل هذه نسخة احتياطية من Crypto Checker؟</string>
+    <string name="backup_hint">يحفظ القائمة مع الملاحظات والمجموعات، والتنبيهات والمفضلة والمحفظة والإعدادات في ملف تحتفظ به بنفسك – مثلًا لهاتف جديد.</string>
+    <string name="backup_import">استعادة</string>
+    <string name="auto_backup_title">نسخ احتياطي تلقائي</string>
+    <string name="auto_backup_hint">مرة أسبوعيًا تقريبًا، مشفّرًا، في مجلد تختاره (مثلًا في السحابة). تُحفظ أحدث 4 ملفات. تبقى كلمة المرور على هذا الجهاز ليعمل النسخ الاحتياطي تلقائيًا – لذلك فإن الملفات، حتى في السحابة، آمنة فقط بقدر قفل شاشة هذا الجهاز.</string>
+    <string name="auto_backup_now">نسخ احتياطي الآن</string>
+    <string name="auto_backup_change_folder">تغيير المجلد</string>
+    <string name="auto_backup_last">آخر نسخة احتياطية: %1$s</string>
+    <string name="auto_backup_never">لم يُنسخ احتياطيًا بعد</string>
+    <string name="auto_backup_failed">فشل آخر نسخ احتياطي تلقائي – تحقّق من المجلد أو أنشئ نسخة الآن.</string>
+    <string name="auto_backup_password_hint">تُحفظ كلمة المرور على هذا الجهاز فقط ليعمل النسخ الاحتياطي تلقائيًا. ستحتاج إليها للاستعادة.</string>
+    <string name="backup_title">نسخ احتياطي واستعادة</string>
+    <string name="backup_too_large">الملف كبير جدًا أو ليس نسخة احتياطية صالحة (الحد 64 ميغابايت).</string>
+    <string name="backup_export_too_large">ستتجاوز النسخة الاحتياطية 64 ميغابايت ولن يمكن استعادتها، لذلك لم تُحفظ.</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">كلمة المرور</string>
+    <string name="backup_password_continue">متابعة</string>
+    <string name="backup_password_hide">إخفاء كلمة المرور</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">%1$d أحرف على الأقل</string>
+    <string name="backup_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="backup_password_prompt">أدخل كلمة مرور هذه النسخة الاحتياطية.</string>
+    <string name="backup_password_repeat">تكرار كلمة المرور</string>
+    <string name="backup_password_show">إظهار كلمة المرور</string>
+    <string name="backup_password_title">نسخة احتياطية محمية بكلمة مرور</string>
+    <string name="backup_password_too_weak">سهل التخمين جدًا – ليست أرقامًا فقط، ولا حرفًا واحدًا مكررًا، ولا تسلسلًا شائعًا مثل «12345678» أو «password».</string>
+    <string name="backup_password_warning">بدون كلمة المرور لا يمكن استعادة النسخة الاحتياطية.</string>
+    <string name="backup_password_wrong">كلمة مرور خاطئة أو أن الملف تالف. حاول مرة أخرى.</string>
+    <string name="backup_protect">الحماية بكلمة مرور</string>
+    <string name="backup_protect_hint">يشفّر الملف (AES-256). يُنصح به إذا كان يحتوي على بيانات المحفظة.</string>
+    <string name="backup_protect_required">مفعّل دائمًا: الملف يحتوي على بيانات المحفظة.</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">الحفظ بدون كلمة مرور</string>
+    <string name="backup_plain_confirm_text">الملف غير مشفر. يمكن لأي شخص يحصل عليه قراءة:</string>
+    <string name="backup_plain_confirm_title">الحفظ بدون كلمة مرور؟</string>
+    <string name="backup_plain_contents_base">قائمة المتابعة مع الملاحظات والمجموعات، التنبيهات، المفضلة والإعدادات</string>
+    <string name="backup_restore_app_lock_kept">يبقى قفل المحفظة مفعّلًا – لا يمكن لنسخة غير مشفرة إيقافه.</string>
+    <string name="backup_restore_confirm">الاستعادة تستبدل قائمتك (مع الملاحظات والمجموعات) وتنبيهاتك ومفضلتك ومحفظتك وإعداداتك بالنسخة الاحتياطية.</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="zero">%d إدخالات في النسخة (المحفظة أو التنبيهات) غير صالحة ولن تُستعاد.</item>
+        <item quantity="one">%d إدخال في النسخة (المحفظة أو تنبيه) غير صالح ولن يُستعاد.</item>
+        <item quantity="two">%d إدخالات في النسخة (المحفظة أو التنبيهات) غير صالحة ولن تُستعاد.</item>
+        <item quantity="few">%d إدخالات في النسخة (المحفظة أو التنبيهات) غير صالحة ولن تُستعاد.</item>
+        <item quantity="many">%d إدخالات في النسخة (المحفظة أو التنبيهات) غير صالحة ولن تُستعاد.</item>
+        <item quantity="other">%d إدخالات في النسخة (المحفظة أو التنبيهات) غير صالحة ولن تُستعاد.</item>
+    </plurals>
+    <string name="backup_restore_newer_version">هذه النسخة من إصدار أحدث من التطبيق – حدّث التطبيق أولًا. لم يُستعَد شيء.</string>
+    <string name="backup_restore_unencrypted_warning">هذه النسخة غير مشفرة – تأكد أنها منك. ستُطبَّق الإعدادات – باستثناء التغييرات التي تُضعف الحماية (قفل المحفظة، خادم خاص للعناوين، إخفاء المبالغ، المحفظة في نسخ النظام الاحتياطي).</string>
+    <string name="backup_restore_unencrypted_replaces">بدون كلمة مرور لا يمكن التحقق مما إذا كان أحد قد غيّر هذا الملف – وهو يستبدل أيضًا صفقاتك وتنبيهات المحفظة والعناوين المراقبة.</string>
+    <string name="backup_restored">تمت الاستعادة: %1$s، %2$s.</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="zero">%1$d تنبيه</item>
+        <item quantity="one">%1$d تنبيه</item>
+        <item quantity="two">%1$d تنبيه</item>
+        <item quantity="few">%1$d تنبيهات</item>
+        <item quantity="many">%1$d تنبيهًا</item>
+        <item quantity="other">%1$d تنبيه</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="zero">%1$d زوج</item>
+        <item quantity="one">%1$d زوج</item>
+        <item quantity="two">%1$d زوج</item>
+        <item quantity="few">%1$d أزواج</item>
+        <item quantity="many">%1$d زوجًا</item>
+        <item quantity="other">%1$d زوج</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">لن تتم استعادة ما يتجاوز الحدود (%3$s زوج، %4$s تنبيهات لكل زوج): %1$s، %2$s.</string>
+    <string name="backup_restored_over_limits">لم تتم استعادة ما يتجاوز الحدود (%3$s زوج، %4$s تنبيهات لكل زوج): %1$s، %2$s.</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">لم يعد هذا الجهاز يملك مفتاح البيانات المشفّرة للتطبيق، لذلك بدأ فارغًا. لم يُحذف شيء. لاستعادة قائمتك ومحفظتك، استعِد ملف نسخة احتياطية من الإعدادات ضمن «%1$s».</string>
+    <string name="storage_recovery_title">تعذّر فتح البيانات المحفوظة</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">لا توجد ذاكرة متاحة كافية لحماية النسخة الاحتياطية أو فتحها بكلمة مرور. أغلق التطبيقات الأخرى وحاول مرة أخرى.</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">استعادة نسخة احتياطية</string>
+    <string name="storage_recovery_acknowledge">فهمت</string>
+    <string name="storage_recovery_restored_title">تم فتح البيانات المحفوظة مجددًا</string>
+    <string name="storage_recovery_restored_message">فتح مفتاح سابق على هذا الجهاز البيانات المُنحّاة مجددًا، فعادت. أما ما حُفظ في هذه الأثناء فبقي دون تغيير إلى جانبها.</string>
+    <string name="settings_reset_notice_title">تمت إعادة ضبط الإعدادات</string>
+    <string name="settings_reset_notice">تعذّرت قراءة الإعدادات فأُعيد ضبطها على القيم الافتراضية. يُرجى التحقق من قفل المحفظة والفاصل الزمني للتنبيهات والعملة.</string>
+    <string name="backup_restore_interrupted_title">تمت مقاطعة الاستعادة</string>
+    <string name="backup_restore_interrupted_rolled_back">أُغلق التطبيق أثناء استعادة نسخة احتياطية. أُعيدت بياناتك السابقة، ولم يُحتفظ بأي شيء من النسخة الاحتياطية.</string>
+    <string name="backup_restore_interrupted_incomplete">أُغلق التطبيق أثناء استعادة نسخة احتياطية، وتعذّرت إعادة البيانات السابقة بالكامل. يُرجى التحقق من قائمة المتابعة والمحفظة، أو استعادة النسخة مجددًا من «%1$s» في الإعدادات.</string>
+    <string name="backup_not_verified">تعذّر التحقق من ملف النسخة الاحتياطية بعد حفظه، إذ يُقرأ بشكل مختلف. يُرجى حفظ النسخة في ملف جديد.</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">لم تتم استعادة المحفظة من نسخة النظام الاحتياطية</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">تعذّرت قراءة نسخة المحفظة من نسخة Android الاحتياطية للنظام حتى في المحاولة الثانية، وقد حُذفت. إذا كان لديك ملف نسخ احتياطي، فاستعده من «%1$s» في الإعدادات.</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">تعذّرت قراءة البيانات المحفوظة الآن، لذلك لا تُعرض المحفظة ولا يمكن تغييرها. أعد تشغيل التطبيق.</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">تعذّرت قراءة البيانات المحفوظة الآن، لذلك لا تُعرض قائمة المتابعة ولا يمكن تغييرها. أعد تشغيل التطبيق.</string>
+    <string name="watchlist_storage_locked">لا يمكن تغيير قائمة المتابعة: تعذّرت قراءة البيانات المحفوظة الآن. أعد تشغيل التطبيق.</string>
+    <string name="alarm_save_storage_locked">لا يمكن حفظ التنبيهات: تعذّرت قراءة البيانات المحفوظة الآن. أعد تشغيل التطبيق.</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">النسخ الاحتياطي والاستعادة غير ممكنين الآن: تعذّرت قراءة البيانات المحفوظة. أعد تشغيل التطبيق وحاول مرة أخرى.</string>
+    <string name="backup_restore_storage_in_memory">الاستعادة غير ممكنة الآن: التطبيق لا يحفظ البيانات حاليًا (التشفير غير مفعّل بعد)، فستضيع البيانات المستعادة عند إعادة التشغيل. أعد تشغيل التطبيق وحاول مرة أخرى.</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">الاستعادة غير ممكنة الآن: تعذّر حفظ النسخة الاحتياطية لبياناتك الحالية (المفتاح غير متاح حاليًا). لم يتغير شيء. حاول مرة أخرى لاحقًا أو أعد تشغيل التطبيق.</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">التشفير غير مفعّل بعد – لا يتم حفظ المحفظة، وتضيع التغييرات عند إغلاق التطبيق. سيحاول التطبيق مجددًا عند التشغيل التالي.</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">تعذّرت قراءة البيانات المحفوظة الآن، لذلك لا يمكن إجراء تغييرات. أعد تشغيل التطبيق.</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">هذا الجهاز لا يوفّر مفتاحًا الآن – لا يتم حفظ قائمة المتابعة، وتضيع التغييرات عند إغلاق التطبيق. التنبيهات متوقفة مؤقتًا في الخلفية. سيحاول التطبيق مجددًا عند التشغيل التالي.</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">لم يُعتمد «خادم خاص للعناوين» – لا يمكن لنسخة غير مشفرة تغييره.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">أُزيل «خادم خاص للعناوين» كما في النسخة الاحتياطية – يُستعلم عن عناوين بيتكوين من العُقد العامة مجددًا.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">استُبدل «خادم خاص للعناوين» بالخادم الموجود في النسخة الاحتياطية: %1$s – يُستعلم الآن عن عناوين بيتكوين من هناك.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">عُيّن «خادم خاص للعناوين» من النسخة الاحتياطية: %1$s – يُستعلم الآن عن عناوين بيتكوين من هناك.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">فُعّل «المحفظة في نسخ النظام الاحتياطي» بواسطة النسخة الاحتياطية.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">أُوقف «إخفاء المبالغ» بواسطة النسخة الاحتياطية.</string>
+    <string name="backup_restore_storage_unavailable">الاستعادة غير ممكنة الآن: مساحة تخزين التطبيق غير متاحة. أعد تشغيل التطبيق وحاول مرة أخرى. بياناتك الحالية لم تتغير.</string>
+    <string name="backup_restore_app_lock_off">أُوقف قفل المحفظة بواسطة النسخة الاحتياطية.</string>
+    <string name="backup_save_failed">تعذّر حفظ النسخة الاحتياطية.</string>
+</resources>

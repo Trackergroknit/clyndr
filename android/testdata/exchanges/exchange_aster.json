@@ -1,0 +1,212 @@
+{
+  "exchange": "Aster",
+  "description": "Hand-written in the documented response format (no live capture possible in the build environment); field names are exactly the ones the adapters read. Checked against recorded live responses on 19 October 2026 (workflow «Record exchange fixtures» with ExchangeContractTest); re-record with tools/record_exchange_fixtures.py. Bodies are raw response text, expectations are the parsed Ticker (-1 = Ticker.NO_DATA, change24hPercent null = must not be set). Shared by ExchangeContractTest.kt (Android) and ExchangeContractTests.swift (iOS).",
+  "endpoints": {
+    "single": "GET https://fapi.asterdex.com/fapi/v1/ticker/24hr?symbol=BTCUSDT",
+    "bulk": "GET https://fapi.asterdex.com/fapi/v1/ticker/24hr",
+    "pairs": "GET https://fapi.asterdex.com/fapi/v1/exchangeInfo"
+  },
+  "note": "needs recorded verification: written from the public (Binance-futures-compatible) API documentation without a live capture",
+  "cases": [
+    {
+      "kind": "single",
+      "name": "24hr BTCUSDT (Binance-compatible): last trade price, priceChangePercent already percent",
+      "exchangeKey": "Aster",
+      "pair": {
+        "base": "BTC",
+        "quote": "USDT",
+        "id": "BTCUSDT",
+        "contract": "PERPETUAL"
+      },
+      "requestId": 0,
+      "body": "{\"symbol\":\"BTCUSDT\",\"priceChange\":\"1499.60\",\"priceChangePercent\":\"2.479\",\"weightedAvgPrice\":\"61250.3\",\"lastPrice\":\"62000.10\",\"lastQty\":\"0.010\",\"openPrice\":\"60500.50\",\"highPrice\":\"62500.00\",\"lowPrice\":\"60000.00\",\"volume\":\"12100.523\",\"quoteVolume\":\"741160123.45\",\"openTime\":1728453600000,\"closeTime\":1728540000000,\"firstId\":1,\"lastId\":2,\"count\":2}",
+      "expect": {
+        "last": 62000.1,
+        "bid": -1.0,
+        "ask": -1.0,
+        "high": 62500.0,
+        "low": 60000.0,
+        "vol": 12100.523,
+        "volQuote": 741160123.45,
+        "change24hPercent": 2.479,
+        "exchangeTime": null,
+        "markFallback": false
+      }
+    },
+    {
+      "kind": "single",
+      "name": "error payload: invalid symbol, msg is the error text",
+      "exchangeKey": "Aster",
+      "pair": {
+        "base": "FOO",
+        "quote": "USDT",
+        "id": "FOOUSDT",
+        "contract": "PERPETUAL"
+      },
+      "requestId": 0,
+      "body": "{\"code\":-1121,\"msg\":\"Invalid symbol.\"}",
+      "expect": {
+        "error": true,
+        "message": "Invalid symbol."
+      }
+    },
+    {
+      "kind": "bulk",
+      "name": "bulk: all contracts; lastPrice 0 (inactive) skipped, non-object entry ignored",
+      "exchangeKey": "Aster",
+      "requestId": 0,
+      "body": "[{\"symbol\":\"BTCUSDT\",\"priceChange\":\"1499.60\",\"priceChangePercent\":\"2.479\",\"weightedAvgPrice\":\"61250.3\",\"lastPrice\":\"62000.10\",\"lastQty\":\"0.010\",\"openPrice\":\"60500.50\",\"highPrice\":\"62500.00\",\"lowPrice\":\"60000.00\",\"volume\":\"12100.523\",\"quoteVolume\":\"741160123.45\",\"openTime\":1728453600000,\"closeTime\":1728540000000,\"firstId\":1,\"lastId\":2,\"count\":2},{\"symbol\":\"NEWUSDT\",\"priceChange\":\"0\",\"priceChangePercent\":\"0\",\"lastPrice\":\"0\",\"openPrice\":\"0\",\"highPrice\":\"0\",\"lowPrice\":\"0\",\"volume\":\"0\",\"quoteVolume\":\"0\"},null,{\"symbol\":\"ASTERUSDT\",\"priceChange\":\"-0.0412\",\"priceChangePercent\":\"-2.150\",\"lastPrice\":\"1.8750\",\"openPrice\":\"1.9162\",\"highPrice\":\"1.9500\",\"lowPrice\":\"1.8500\",\"volume\":\"98765432.0\",\"quoteVolume\":\"185000000.5\",\"openTime\":1728453600000,\"closeTime\":1728540000000}]",
+      "expect": {
+        "count": 2,
+        "absent": [
+          "NEWUSDT"
+        ],
+        "tickers": {
+          "BTCUSDT": {
+            "last": 62000.1,
+            "change24hPercent": 2.479,
+            "exchangeTime": null
+          },
+          "ASTERUSDT": {
+            "last": 1.875,
+            "vol": 98765432.0,
+            "change24hPercent": -2.15
+          }
+        }
+      }
+    },
+    {
+      "kind": "pairs",
+      "name": "exchangeInfo: only TRADING PERPETUAL contracts",
+      "exchangeKey": "Aster",
+      "requestId": 0,
+      "body": "{\"timezone\":\"UTC\",\"serverTime\":1728540000000,\"rateLimits\":[],\"assets\":[],\"symbols\":[{\"symbol\":\"BTCUSDT\",\"pair\":\"BTCUSDT\",\"contractType\":\"PERPETUAL\",\"deliveryDate\":4133404800000,\"onboardDate\":1569398400000,\"status\":\"TRADING\",\"baseAsset\":\"BTC\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"pricePrecision\":1,\"quantityPrecision\":3,\"underlyingType\":\"COIN\"},{\"symbol\":\"ASTERUSDT\",\"pair\":\"ASTERUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"ASTER\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\"},{\"symbol\":\"OLDUSDT\",\"pair\":\"OLDUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"SETTLING\",\"baseAsset\":\"OLD\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\"},{\"symbol\":\"BTCUSDT_251226\",\"pair\":\"BTCUSDT\",\"contractType\":\"CURRENT_QUARTER\",\"status\":\"TRADING\",\"baseAsset\":\"BTC\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\"}]}",
+      "expect": {
+        "count": 2,
+        "absent": [
+          "OLDUSDT",
+          "BTCUSDT_251226"
+        ],
+        "pairs": {
+          "BTCUSDT": {
+            "base": "BTC",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "ASTERUSDT": {
+            "base": "ASTER",
+            "quote": "USDT",
+            "contract": "PERPETUAL"
+          }
+        }
+      }
+    },
+    {
+      "kind": "pairs",
+      "name": "exchangeInfo: underlyingType is always COIN; underlyingSubType STOCK/ETF/Commodities/USD1-RWA = TradFi (case-insensitive), Top/Meme/AI/AOS2/pre-launch/[] = crypto",
+      "exchangeKey": "Aster",
+      "requestId": 0,
+      "note": "Rows shortened from the live /fapi/v1/exchangeInfo of 19.10.2026 (subtype combinations as listed there).",
+      "body": "{\"timezone\":\"UTC\",\"serverTime\":1792423148000,\"rateLimits\":[],\"assets\":[],\"symbols\":[{\"symbol\":\"BTCUSDT\",\"pair\":\"BTCUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"BTC\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"Top\"]},{\"symbol\":\"DOGEUSDT\",\"pair\":\"DOGEUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"DOGE\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"Meme\"]},{\"symbol\":\"WLDUSDT\",\"pair\":\"WLDUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"WLD\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"AI\"]},{\"symbol\":\"HYPEUSDT\",\"pair\":\"HYPEUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"HYPE\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[]},{\"symbol\":\"BTCU\",\"pair\":\"BTCU\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"BTC\",\"quoteAsset\":\"U\",\"marginAsset\":\"U\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"AOS2\"]},{\"symbol\":\"NEWUSDT\",\"pair\":\"NEWUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"NEW\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"pre-launch\"]},{\"symbol\":\"AAPLUSDT\",\"pair\":\"AAPLUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"AAPL\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"STOCK\"]},{\"symbol\":\"NVDAUSDT\",\"pair\":\"NVDAUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"NVDA\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"STOCK\",\"Semiconductor\"]},{\"symbol\":\"QQQUSDT\",\"pair\":\"QQQUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"QQQ\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"STOCK\",\"ETF\"]},{\"symbol\":\"SPYUSDT\",\"pair\":\"SPYUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"SPY\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"ETF\"]},{\"symbol\":\"XAUUSDT\",\"pair\":\"XAUUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"XAU\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"Commodities\"]},{\"symbol\":\"PAXGUSDT\",\"pair\":\"PAXGUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"PAXG\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"Commodities\"]},{\"symbol\":\"NATGASUSDT\",\"pair\":\"NATGASUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"NATGAS\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"Commodities\"]},{\"symbol\":\"METAUSD1\",\"pair\":\"METAUSD1\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"META\",\"quoteAsset\":\"USD1\",\"marginAsset\":\"USD1\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"STOCK\",\"AOS2\",\"USD1-RWA\"]},{\"symbol\":\"OPENAIUSDT\",\"pair\":\"OPENAIUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"TRADING\",\"baseAsset\":\"OPENAI\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"pre-launch\",\"STOCK\"]},{\"symbol\":\"TSLAUSDT\",\"pair\":\"TSLAUSDT\",\"contractType\":\"PERPETUAL\",\"status\":\"SETTLING\",\"baseAsset\":\"TSLA\",\"quoteAsset\":\"USDT\",\"marginAsset\":\"USDT\",\"underlyingType\":\"COIN\",\"underlyingSubType\":[\"STOCK\"]}]}",
+      "expect": {
+        "count": 15,
+        "absent": [
+          "TSLAUSDT"
+        ],
+        "pairs": {
+          "BTCUSDT": {
+            "base": "BTC",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "DOGEUSDT": {
+            "base": "DOGE",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "WLDUSDT": {
+            "base": "WLD",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "HYPEUSDT": {
+            "base": "HYPE",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "BTCU": {
+            "base": "BTC",
+            "quote": "U",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "NEWUSDT": {
+            "base": "NEW",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": false
+          },
+          "AAPLUSDT": {
+            "base": "AAPL",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "NVDAUSDT": {
+            "base": "NVDA",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "QQQUSDT": {
+            "base": "QQQ",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "SPYUSDT": {
+            "base": "SPY",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "XAUUSDT": {
+            "base": "XAU",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "PAXGUSDT": {
+            "base": "PAXG",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "NATGASUSDT": {
+            "base": "NATGAS",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "METAUSD1": {
+            "base": "META",
+            "quote": "USD1",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          },
+          "OPENAIUSDT": {
+            "base": "OPENAI",
+            "quote": "USDT",
+            "contract": "PERPETUAL",
+            "tradFi": true
+          }
+        }
+      }
+    }
+  ]
+}

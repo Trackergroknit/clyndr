@@ -1,0 +1,76 @@
+package com.cryptochecker.app.data.local
+
+import android.content.Context
+import androidx.core.content.edit
+import com.cryptochecker.app.data.local.DatabaseOpenPlanner.Decision
+import com.cryptochecker.app.domain.local.StorageMemory
+import kotlinx.coroutines.flow.StateFlow
+
+/**
+ * Speichert, welche Datenbanken ohne Schlüssel nur im Arbeitsspeicher geöffnet wurden ([EncryptionPending]), damit
+ * Einstellungen › Sicherung das auch nennt, wenn eine Datenbank in diesem Prozess noch nicht geöffnet wurde (z. B. das
+ * Portfolio). Gesetzt und gelöscht von [EncryptingOpenHelperFactory] bei jeder Entscheidung.
+ *
+ * Eigene SharedPreferences-Datei [PREFS], nicht in den Sicherungsregeln: Der Zustand gehört zu diesem Gerät.
+ */
+object DatabaseEncryptionNotice {
+    const val PREFS = "database_encryption_pending"
+    private const val KEY_DATABASES = "databases"
+
+    /** Zähler der Änderungen in diesem Prozess: Die Seite prüft bei jeder Änderung erneut ([isPending]). */
+    val changes: StateFlow<Int> = StorageMemory.changes
+
+    /** Entscheidung für [database] festhalten (vor dem Öffnen, darum sofort geschrieben). */
+    @Synchronized
+    fun note(context: Context, database: String, decision: Decision) {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val before = prefs.getStringSet(KEY_DATABASES, emptySet()).orEmpty()
+        val after = EncryptionPending.updated(before, database, decision)
+        if (after == before) return
+        prefs.edit(commit = true) { putStringSet(KEY_DATABASES, after) }
+        StorageMemory.noteChanged()
+    }
+
+    /**
+     * Datenbanken, die in diesem Prozess nur im Arbeitsspeicher liegen ([Decision.Refused]: kein Schlüssel, nie
+     * unverschlüsselt angelegt; dazu [storedKept]). Nicht gespeichert: Jeder Start entscheidet neu. Das Portfolio nennt es,
+     * und was Daten aus anderen Dateien übernimmt und dort löscht (Systemsicherungs-Kopie), wartet bis dahin.
+     */
+    val inMemory: StateFlow<Set<String>> = StorageMemory.inMemory
+
+    /** Liegt [database] in diesem Prozess nur im Arbeitsspeicher? Erst nach dem ersten Öffnen verlässlich. */
+    fun isInMemory(database: String): Boolean = StorageMemory.isInMemory(database)
+
+    /**
+     * Teilmenge von [inMemory]: Die verschlüsselte Datei ist da, nur gab der Keystore ihren Schlüssel gerade nicht heraus
+     * ([DatabaseOpenPlanner.OpenPlan.KEEP_FILE_IN_MEMORY]). Der gespeicherte Stand ist jetzt nicht zu sehen und
+     * kommt nach einem Neustart zurück; was in diesem Lauf geändert wird, geht verloren. Die Datei bleibt unberührt.
+     */
+    val storedKept: StateFlow<Set<String>> = StorageMemory.storedKept
+
+    /**
+     * Liegt [database] nur im Arbeitsspeicher, obwohl die Datei mit gespeichertem Stand da ist ([storedKept])? Dann kommt
+     * mit dem nächsten Prozess der Stand der Datei zurück und verwirft, was dieser Lauf geschrieben hat: keine Alarme im
+     * Hintergrund prüfen (jeder neue Prozess meldete dieselben Alarme erneut) und gespeicherte Protokolle nicht gegen die
+     * Ids dieses Laufs kürzen. Ohne Datei ([Decision.Refused]) nicht: Dort ist mit dem Lauf auch der Alarm weg.
+     */
+    fun isStoredKept(database: String): Boolean = StorageMemory.isStoredKept(database)
+
+    /**
+     * Von [EncryptingOpenHelperFactory] bei [Decision.Refused] gesetzt, mit [storedKept] bei [Decision.KeyUnavailable] im
+     * Vordergrund. Erst die Variante, dann [inMemory]: Wer [inMemory] beobachtet, sieht die Variante schon.
+     */
+    fun markInMemory(database: String, storedKept: Boolean = false) = StorageMemory.markInMemory(database, storedKept)
+
+    /**
+     * Nur für Tests (WatchlistLockDeviceTest): Vermerke von [markInMemory] für [database] wieder entfernen,
+     * damit die Sperre der Merkliste nicht in die übrigen Tests desselben Prozesses hineinwirkt. Die App ruft es nie auf.
+     */
+    fun clearInMemoryForTest(database: String) = StorageMemory.clearInMemoryForTest(database)
+
+    /** Liegt mindestens eine Datenbank ohne Schlüssel nur im Arbeitsspeicher ([EncryptionPending])? Nicht auf dem Hauptthread. */
+    fun isPending(context: Context): Boolean {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        return EncryptionPending.showNotice(prefs.getStringSet(KEY_DATABASES, emptySet()).orEmpty())
+    }
+}

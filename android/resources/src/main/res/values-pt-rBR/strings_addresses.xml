@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Portfolio: beobachtete Adressen (Wallets) -->
+    <string name="portfolio_address_add">Adicionar endereço</string>
+    <string name="portfolio_address_count">Contar</string>
+    <string name="portfolio_address_error">Falha na atualização</string>
+    <string name="portfolio_address_hint">Endereço público (BTC, ETH &amp; EVM, SOL, TRX, XRP, LTC, TON, ADA) ou xpub</string>
+    <string name="portfolio_address_label">Rótulo (opcional)</string>
+    <string name="portfolio_address_not_since_buy">Do endereço · fora de “Desde a compra”: %1$s</string>
+    <string name="portfolio_address_overlap">Também nas suas próprias transações: %1$s – só conta o que o endereço tem a mais do que suas transações nesta carteira.</string>
+    <string name="portfolio_address_overlap_ask">Você já registra %1$s com suas próprias transações. Somar o saldo deste endereço ao portfólio ou só mostrá-lo?</string>
+    <string name="portfolio_address_overlap_auto">“%1$s” agora só é mostrado, não somado – %2$s também aparecem nas suas transações.</string>
+    <string name="portfolio_address_overlap_title">As mesmas moedas das suas transações?</string>
+    <string name="portfolio_address_period_observed">Os endereços monitorados contam a partir do primeiro saldo observado; mudanças posteriores são entradas/saídas, não ganho.</string>
+    <string name="portfolio_address_privacy">Só o endereço público é enviado para %1$s – nunca chaves nem frases seed. O provedor o vê junto com seu endereço IP. Consultado no máximo a cada 10 minutos.</string>
+    <string name="portfolio_address_remove">Remover endereço</string>
+    <string name="portfolio_address_retarget">Mudar destino</string>
+    <string name="portfolio_address_retarget_ask">Transferência de %1$s: destino “%2$s” → “%3$s”?</string>
+    <string name="portfolio_address_retarget_confirm">Mudar</string>
+    <string name="portfolio_address_show_only">Só mostrar, sem somar ao portfólio</string>
+    <string name="portfolio_address_show_only_short">Só mostrar</string>
+    <string name="portfolio_address_tokens">Contar tokens</string>
+    <string name="portfolio_address_withdrawal_match">A mesma quantidade da sua transferência para “%1$s” – defina este endereço como destino, senão ela conta duas vezes.</string>
+    <string name="portfolio_address_xpub_privacy">Uma xpub revela todos os endereços desta carteira. Eles são derivados no seu dispositivo; para %1$s vão só endereços individuais – pelo menos 40 solicitações na primeira busca, depois menos. Chaves privadas (xprv) nunca são aceitas.</string>
+    <string name="portfolio_address_xpub_gap">A busca para depois de %1$d endereços não usados em sequência (o padrão BIP44 usado pela maioria das carteiras). Um endereço usado além desse intervalo não é contado – adicione-o separadamente.</string>
+    <string name="portfolio_address_xpub_used">Endereços em uso: %1$d</string>
+    <!-- xpub mit mehr benutzten Adressen, als eine Aktualisierung abfragen darf (statt «Aktualisierung fehlgeschlagen») -->
+    <string name="portfolio_address_xpub_too_many">Endereços usados demais para atualizar</string>
+    <!-- xpub: tägliche vollständige Suche zu gross, nur schnell gesucht – neue Zahlungen auf alte, leere Adressen evtl. unerkannt -->
+    <string name="portfolio_address_xpub_limited">Endereços demais – pagamentos novos para endereços antigos e vazios podem não ser detectados</string>
+    <string name="portfolio_addresses_title">Endereços</string>
+
+    <!-- Prüfung einer eingegebenen Adresse -->
+    <string name="address_bch_unsupported">Endereços Bitcoin Cash não podem ser monitorados: não há serviço público gratuito sem chave de API cujos termos permitam isso.</string>
+    <string name="address_bep2_shutdown">A BNB Beacon Chain (BEP-2) foi desativada em 2024 – os saldos agora estão na BNB Smart Chain (0x…)</string>
+    <string name="address_checksum">Checksum incorreto – erro de digitação?</string>
+    <string name="address_doge_unsupported">Endereços Dogecoin não podem ser monitorados: não há serviço público gratuito sem chave de API cujos termos permitam isso.</string>
+    <string name="address_duplicate">Este endereço já foi adicionado</string>
+    <string name="address_ens">Nomes ENS não são compatíveis – digite o endereço 0x</string>
+    <string name="address_invalid">Não é um endereço válido de uma rede compatível</string>
+    <string name="address_limit">No máximo 20 endereços</string>
+    <string name="address_secret">Parece uma chave privada ou uma frase seed – nunca digite isso em lugar nenhum. Só endereços públicos.</string>
+    <string name="address_testnet">Endereços de Testnet não são compatíveis</string>
+    <string name="address_unsupported">Este tipo de endereço não é compatível</string>
+    <string name="address_wrong_chain">O endereço pertence a outra rede</string>
+    <string name="address_xpub_multisig">Chaves multisig (Ypub/Zpub) não são compatíveis</string>
+
+    <!-- Adresse beobachten: Taproot-Konto (BIP86) als Deskriptor tr(…) -->
+    <string name="portfolio_address_taproot_account">Conta Taproot (BIP86): desta chave são derivados endereços bc1p…, para recebimento e troco.</string>
+    <string name="portfolio_address_taproot_hint">Carteira Taproot? Cole em vez disso o descritor tr(…) da sua carteira – uma xpub simples só é buscada como endereços Legacy e SegWit.</string>
+
+    <!-- Portfolio › Adressen: Status einer Bitcoin-Adresse, wenn der eigene Server nicht liefert (statt «Aktualisierung fehlgeschlagen»; kein Rückfall auf öffentliche Knoten) -->
+    <string name="portfolio_address_server_failed">Servidor próprio inacessível</string>
+    <!-- Datenschutz-Hinweis zu xpub/Deskriptor (auch Zustimmung vor dem ersten xpub): der Betreiber des Knotens sieht alle abgefragten Adressen der Wallet und kann sie verknüpfen; %1$s = Host(s) -->
+    <string name="portfolio_address_xpub_operator">Quem opera %1$s vê todos os endereços consultados desta wallet e pode ligá-los entre si e ao seu endereço IP.</string>
+    <!-- Folgesatz zu portfolio_address_xpub_operator, nur ohne eigenen Server: Verweis auf die Einstellung (Pfad Einstellungen › Portfolio › Titel der Karte) -->
+    <string name="portfolio_address_xpub_own_server_hint">Para evitar isso, informe seu próprio servidor em Configurações › Portfólio › Servidor próprio para endereços.</string>
+
+    <!-- Portfolio-Adresse: Anzahl Token ohne bekannten Kurs, nicht im Wert enthalten (%1$d = Anzahl) -->
+    <plurals name="portfolio_address_unknown_tokens">
+        <item quantity="one">+%1$d token desconhecido (não contado)</item>
+        <item quantity="many">+%1$d de tokens desconhecidos (não contados)</item>
+        <item quantity="other">+%1$d tokens desconhecidos (não contados)</item>
+    </plurals>
+</resources>

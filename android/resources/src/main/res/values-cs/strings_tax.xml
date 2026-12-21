@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bestand an einem Stichtag (CSV, Vermögenssteuer) -->
+    <!-- Portfolio-Menü: Stichtag-Export (Dialog) und Arbeitsunterlage (eigene Seite); kein «Steuer» im Menü (Store-Screenshots) -->
+    <string name="portfolio_cutoff_export_action">Export k rozhodnému dni…</string>
+    <string name="portfolio_tax_worksheet_action">Pracovní podklad…</string>
+    <string name="portfolio_export_address_unobserved">adresa v tento den nesledována – nezahrnuto</string>
+    <string name="portfolio_export_button">Exportovat CSV</string>
+    <string name="portfolio_export_col_amount">Množství</string>
+    <string name="portfolio_export_col_coin">Mince</string>
+    <string name="portfolio_export_col_note">Poznámka</string>
+    <string name="portfolio_export_col_price">Cena USDT</string>
+    <string name="portfolio_export_col_rate">Kurz USDT→%1$s</string>
+    <string name="portfolio_export_col_value">Hodnota USDT</string>
+    <string name="portfolio_export_col_value_cur">Hodnota %1$s</string>
+    <!-- Inhalt der CSV-Datei -->
+    <string name="portfolio_export_comment"># Rozhodný den %1$s, měna %2$s, kurz z %3$s</string>
+    <string name="portfolio_export_currency">Měna: %1$s</string>
+    <string name="portfolio_export_date">Rozhodný den</string>
+    <string name="portfolio_export_done">Export uložen</string>
+    <string name="portfolio_export_estv_note">Pro daň z majetku platí oficiální kurzy ke konci roku z kurzovního lístku ESTV %1$s (pokud jsou uvedeny): %2$s</string>
+    <string name="portfolio_export_failed">Export se nezdařil</string>
+    <!-- Export-Fehler nach Art (ExportFailureKind): Datei nicht schreibbar, Kurse fehlen; sonst portfolio_export_failed -->
+    <string name="portfolio_export_failed_file">Export se nezdařil: soubor nelze zapsat – úložiště už neexistuje nebo je jen pro čtení</string>
+    <string name="portfolio_export_failed_prices">Export se nezdařil: chybí ceny – bez připojení nebo burza neodpovídá</string>
+    <string name="portfolio_export_from_address">z adresy – bez nákupní ceny</string>
+    <string name="portfolio_export_hint">Držba na konci zvoleného dne, oceněná denní uzavírací cenou (UTC) v USDT a přepočtená referenčním kurzem ECB z tohoto dne. Měnu změníš v „Přepočítat na“.</string>
+    <string name="portfolio_export_incomplete">neúplné</string>
+    <string name="portfolio_export_no_fx">bez kurzu</string>
+    <string name="portfolio_export_no_price">bez ceny</string>
+    <string name="portfolio_export_running">Načítání historických cen…</string>
+    <string name="portfolio_export_title">Export k rozhodnému dni</string>
+    <string name="portfolio_export_today_hint">Dnešní den ještě neskončil: místo denní závěrečné ceny se použije aktuální kurz.</string>
+    <string name="portfolio_export_total">Celkem</string>
+    <string name="portfolio_export_unchecked">neověřeno (žádná odpovídající cena)</string>
+
+    <!-- Steuer-Export (Arbeitspapier) -->
+    <string name="tax_export_adjustment">zdánlivá ztráta (superficial loss) – přičtena k upravené pořizovací ceně (ACB)</string>
+    <string name="tax_export_at_wallet_note">Rakousko: klouzavý průměr na minci a peněženku (burzu) – převody mezi peněženkami přenášejí pořizovací cenu – odměny s pořizovací cenou 0 – nový stav bez poplatků (neodečitatelné) – úroky z lendingu v hodnotě při přijetí (příjem se sazbou 27,5 procenta).</string>
+    <string name="tax_export_avg_cost_rates">pořizovací cena v kurzech dnů nákupu (Ø)</string>
+    <string name="tax_export_ch_wealth_not_calculated">Daň z majetku nepočítána – kurzovní lístek ESTV: %1$s</string>
+    <string name="tax_export_col_acquired">Datum nákupu</string>
+    <string name="tax_export_col_adjustment">Neodečitatelná ztráta %1$s</string>
+    <string name="tax_export_col_cost">Pořizovací cena %1$s</string>
+    <string name="tax_export_col_date">Datum</string>
+    <string name="tax_export_col_days">Doba držení (dny)</string>
+    <string name="tax_export_col_gain">Zisk %1$s</string>
+    <string name="tax_export_col_gross">Cena před poplatky %1$s</string>
+    <string name="tax_export_col_long_term">drženo &gt; 1 rok</string>
+    <string name="tax_export_col_portfolio_value">Hodnota portfolia %1$s</string>
+    <string name="tax_export_col_proceeds">Výnos %1$s</string>
+    <string name="tax_export_col_sold">Datum prodeje</string>
+    <string name="tax_export_cost_incomplete">celková pořizovací cena neúplná</string>
+    <string name="tax_export_cost_missing">chybí nákupní cena</string>
+    <string name="tax_export_fee_consumed">Poplatek spotřebuje celý příjem</string>
+    <string name="tax_export_fee_leg">poplatek v jiné minci</string>
+    <string name="tax_export_fee_row">Poplatek</string>
+    <string name="tax_export_fee_value_missing">bez hodnoty poplatku ve třetí minci</string>
+    <string name="tax_export_gains">Realizované prodeje (CSV)</string>
+    <string name="tax_export_gains_title">Realizované prodeje %1$s</string>
+    <string name="tax_export_gift">Dar</string>
+    <string name="tax_export_holdings_cutoff">Stav k %1$s (CSV)</string>
+    <string name="tax_export_holdings_title">Stav k %1$s</string>
+    <string name="tax_export_income">Příjmy (CSV)</string>
+    <string name="tax_export_income_title">Příjmy %1$s</string>
+    <string name="tax_export_info_template">Šablona: %1$s · Metoda: %2$s · Zdaňovací období: %3$s · Měna: %4$s · Crypto Checker %5$s</string>
+    <string name="tax_export_lost_fee_cost">pořizovací cena síťového poplatku bez zaplaceného lotu</string>
+    <string name="tax_export_match_pool">společný soubor dle Section 104 (Section 104 pool)</string>
+    <string name="tax_export_match_same_day">stejný den (HMRC)</string>
+    <string name="tax_export_match_thirty_day">pravidlo 30 dnů (HMRC)</string>
+    <string name="tax_export_method_change_warning">Změnila se metoda nebo šablona? Přepočítají se i dřívější roky – porovnej s tím, co jsi už podal.</string>
+    <string name="tax_export_method_overridden">Šablona počítá %1$s – ne %2$s</string>
+    <string name="tax_export_new_holding">nabyto od 1. 3. 2021</string>
+    <string name="tax_export_no">ne</string>
+    <string name="tax_export_old_holding">nabyto před 1. 3. 2021</string>
+    <string name="tax_export_oversold">prodáno víc než zaznamenáno</string>
+    <string name="tax_export_payment">Platba kryptem</string>
+    <string name="tax_export_period">%1$s – %2$s</string>
+    <string name="tax_export_proceeds_missing">chybí prodejní cena</string>
+    <string name="tax_export_proceeds_without_cost">Výnos bez nákupní ceny</string>
+    <string name="tax_export_realized_differs">Daňové CSV se může lišit od „realizováno“ (daňová pravidla země).</string>
+    <string name="tax_export_rule">&gt; 1 rok: prodáno po datu nákupu + 1 kalendářní rok. Data v místním čase. Kurzy: denní kurz ECB ze dne transakce; pokud chybí, poslední kurz nejvýše 7 dní předtím.</string>
+    <string name="tax_export_rules_date">Stav pravidel: %1$s</string>
+    <string name="tax_export_rules_stale">Stav pravidel: %1$s – pro období %2$s se mohly změnit sazby a osvobozené částky. Zkontroluj hodnoty.</string>
+    <string name="tax_export_spouse_gift">manželovi/partnerovi – bez zisku a ztráty</string>
+    <string name="tax_export_summary">Roční přehled %1$s (CSV)</string>
+    <string name="tax_export_swap">směna</string>
+    <string name="tax_export_tax_year">Zdaňovací období</string>
+    <string name="tax_export_transfer_fee_info">Poplatek za převod v USDT/hotovosti – není ztráta, mimo pořizovací cenu, jen pro informaci</string>
+    <string name="tax_export_unassigned_fee">poplatek nepřiřazen – pořizovací cena neznámá</string>
+    <string name="tax_export_usdt_usd_note">USDT přepočteno denní uzavírací cenou USDT/USD; bez ní 1 USD (označeno u řádku)</string>
+    <string name="tax_export_value_estimated">Hodnota odhadnuta (závěrečný kurz)</string>
+    <string name="tax_export_value_missing">chybí hodnota při přijetí</string>
+    <string name="tax_export_wallet">Peněženka: %1$s</string>
+    <string name="tax_export_wallet_unspecified">neuvedeno</string>
+    <string name="tax_export_withdrawal_fee">Poplatek za výběr</string>
+    <string name="tax_export_withdrawal_fee_info">Poplatek za výběr v USDT/hotovosti – není ztráta, jen pro informaci</string>
+    <string name="tax_export_workpaper_disclaimer">Pracovní podklad – nejde o daňové přiznání ani daňové poradenství</string>
+    <string name="tax_export_workpaper_title">Pracovní podklad</string>
+    <string name="tax_export_year_local_zone">Data v místním čase (%1$s)</string>
+    <string name="tax_export_yes">ano</string>
+
+    <!-- Steuer-Export: Zeilen und Spalten -->
+    <string name="tax_line_at_interest">Úroky z lendingu (hodnota při přijetí)</string>
+    <string name="tax_line_at_old_long">Nabyto před 1. 3. 2021 – drženo &gt; 1 rok: zpravidla nezdanitelné – ověř</string>
+    <string name="tax_line_at_rate">Zvláštní sazba 27,5 procenta: netto z nabytého od 1. 3. 2021 a prodaného od 1. 3. 2022 + úroky</string>
+    <string name="tax_line_au_discounted">Čistý kapitálový zisk po ztrátách a 50procentní slevě</string>
+    <string name="tax_line_ca_taxable">Zdanitelný kapitálový zisk (míra zahrnutí 1/2)</string>
+    <string name="tax_line_ch_income">Odměny uvedeny – zacházení viz pracovní dokument ESTV</string>
+    <string name="tax_line_ch_private">Kapitálové zisky v soukromém majetku: nepočítáno – zařazení viz ESTV</string>
+    <string name="tax_line_ch_wealth">Daň z majetku: nepočítá se – CSV stavu používá kurz burzy × USD/CHF k 31. 12. – daňové hodnoty: kurzovní lístek ESTV</string>
+    <string name="tax_line_de_long">Drženo &gt; 1 rok: podle § 23 EStG zpravidla nezdanitelné – ověř</string>
+    <string name="tax_line_denied_loss">Neodečitatelné ztráty (zdánlivá ztráta / superficial loss)</string>
+    <string name="tax_line_fr_outflow">Odchody bez prodeje (výběry) – celková pořizovací cena poměrně snížena</string>
+    <string name="tax_line_fr_rate">Paušálně 12,8 procenta plus sociální odvody (nebo sazebník na žádost)</string>
+    <string name="tax_line_fr_threshold">Úplaty do 305 € ročně: zpravidla osvobozeny (součet prodejních cen) – ověř</string>
+    <string name="tax_line_gains">Zisky</string>
+    <string name="tax_line_income">Příjmy (odměny v hodnotě při přijetí)</string>
+    <string name="tax_line_jp_misc">Ostatní příjmy (雑所得): čistý zisk + příjmy</string>
+    <string name="tax_line_long_net">Netto – drženo &gt; 1 rok</string>
+    <string name="tax_line_losses">Ztráty</string>
+    <string name="tax_line_net">Čistý zisk/ztráta</string>
+    <string name="tax_line_new_net">Netto – nabyto od 1. 3. 2021, prodáno od 1. 3. 2022</string>
+    <string name="tax_line_old_long_net">Netto – nabyto před 1. 3. 2021 – drženo &gt; 1 rok</string>
+    <string name="tax_line_old_short_net">Netto – spekulační obchody (dřívější úprava): nabyto před 1. 3. 2021 a drženo ≤ 1 rok, nebo prodáno před 1. 3. 2022</string>
+    <string name="tax_line_proceeds">Výnosy</string>
+    <string name="tax_line_short_net">Netto – drženo ≤ 1 rok</string>
+    <string name="tax_line_transfer_fees">Poplatky za převod (vlastní peněženky)</string>
+    <string name="tax_line_uk_after_exempt">Čistý zisk nad osvobozenou částkou (jen kryptoměny)</string>
+    <string name="tax_line_uk_exempt">Roční osvobozená částka (Annual Exempt Amount) – platí pro všechny úplaty dohromady, zde započtena celá</string>
+    <string name="tax_line_us_terms">Krátkodobé (≤ 1 rok): běžné sazby – dlouhodobé (&gt; 1 rok): sazby pro kapitálové zisky</string>
+    <string name="tax_line_withdrawal_fees">Poplatky za výběr</string>
+
+    <!-- Steuer Deutschland -->
+    <string name="tax_de_below">pod hranicí</string>
+    <string name="tax_de_col_item">Položka</string>
+    <string name="tax_de_disclaimer">Orientační – nejde o daňové přiznání ani daňové poradenství.</string>
+    <string name="tax_de_explain_below">Do %1$s: pod hranicí (orientačně).</string>
+    <string name="tax_de_explain_loss">Čistá ztráta: z těchto prodejů žádná daň. Ztráty podle § 23 EStG lze započíst jen se zisky ze soukromých prodejů – ve stejném roce nebo převodem do předchozího roku a do dalších let (§ 23 Abs. 3 / § 10d EStG). Uveď ztrátu v daňovém přiznání aby byla stanovena.</string>
+    <string name="tax_de_explain_reached">Od %1$s se počítá celá částka (hranice osvobození – ne nezdanitelná částka).</string>
+    <string name="tax_de_explain_unknown">Nelze ověřit: chybí směnné kurzy / nákupní ceny nebo doby držení.</string>
+    <string name="tax_de_income_limit">Hranice osvobození služby (§ 22 Nr. 3 EStG)</string>
+    <string name="tax_de_limit_scope">Hranice platí pro všechny soukromé prodeje nebo služby za rok dohromady – i mimo aplikaci.</string>
+    <string name="tax_de_loading">Počítám…</string>
+    <string name="tax_de_long_gains">Zisky – drženo &gt; 1 rok</string>
+    <string name="tax_de_long_losses">Ztráty – drženo &gt; 1 rok</string>
+    <string name="tax_de_loss">čistá ztráta – započitatelná jen se zisky ze soukromých prodejů (§ 23 EStG)</string>
+    <string name="tax_de_private_limit">Hranice osvobození soukromé prodeje (§ 23 EStG)</string>
+    <string name="tax_de_reached">hranice dosažena – zpravidla se počítá celá částka – ověř</string>
+    <string name="tax_de_short_gains">Zisky – drženo ≤ 1 rok</string>
+    <string name="tax_de_short_losses">Ztráty – drženo ≤ 1 rok</string>
+    <string name="tax_de_unclassified">Bez doby držení</string>
+    <string name="tax_de_unknown">nelze ověřit</string>
+
+    <!-- Steuer-Vorlagen je Land -->
+    <string name="tax_template_at">Rakousko</string>
+    <string name="tax_template_au">Austrálie</string>
+    <string name="tax_template_beta">Beta</string>
+    <string name="tax_template_beta_note">Beta: pravidla země zjednodušena, zatím je neověřil daňový odborník, ověř je před podáním daňového přiznání. Vidíš chybu? Nahlas ji na %1$s – pomůže to všem.</string>
+    <string name="tax_template_ca">Kanada</string>
+    <string name="tax_template_ch">Švýcarsko</string>
+    <string name="tax_template_confirm_text">Beta, zjednodušená pravidla, chybí transakce z jiných platforem – ověř před podáním přiznání.</string>
+    <string name="tax_template_confirm_title">Daňová šablona (beta)</string>
+    <string name="tax_template_current">Šablona: %1$s · Metoda: %2$s · Měna: %3$s</string>
+    <string name="tax_template_de">Německo</string>
+    <string name="tax_template_fr">Francie</string>
+    <string name="tax_template_hint">Jen orientačně: určuje metodu / zdaňovací období a přehled pracovního podkladu. Karta Portfolio zůstává neutrální – dary a poplatky za převody se mohou od pracovního podkladu lišit.</string>
+    <string name="tax_template_jp">Japonsko</string>
+    <string name="tax_template_neutral">Neutrální (všechny země)</string>
+    <string name="tax_template_suggestion">Návrh pro tvůj region: %1$s</string>
+    <string name="tax_template_title">Daňová šablona</string>
+    <string name="tax_template_uk">Spojené království</string>
+    <string name="tax_template_us">USA</string>
+    <string name="tax_template_use">Použít %1$s</string>
+
+    <!-- Steuer: Zusammenfassung, Hinweise, Methode -->
+    <string name="tax_method_at">Starý/nový stav – klouzavý průměr</string>
+    <string name="tax_method_ca_acb">Průměrná upravená pořizovací cena (ACB – pravidlo zdánlivé ztráty / superficial loss)</string>
+    <string name="tax_method_fr_pta">Celková pořizovací cena (art. 150 VH bis)</string>
+    <string name="tax_method_jp_total">Celkový průměr (総平均法)</string>
+    <string name="tax_method_uk_pool">Společný soubor dle Section 104 (Section 104 pool – stejný den / 30 dnů)</string>
+    <string name="tax_note_at">Klouzavý průměr na minci a peněženku – ne přes všechny peněženky (KryptowährungsVO § 2). Odměny vstupují do nového stavu s pořizovací cenou 0 (BMF: staking / airdropy) – soubor příjmů je uvádí v hodnotě při přijetí. Poplatky nejsou odečitatelné u stavu nabytého od 1. 3. 2021 (§ 27a odst. 4 bod 2, § 20 odst. 2 EStG): pořizovací cena a výnos bez poplatků. Úroky z lendingu (typ z importu CSV nebo poznámka) jsou příjmem při přijetí se sazbou 27,5 procenta a ponechávají si tuto hodnotu jako pořizovací cenu.</string>
+    <string name="tax_note_at_staking">Staking vlastních coinů a airdropy: hodnota při přijetí nemá daňový význam – pořizovací cena je ze zákona 0 (§ 27b Abs. 2 EStG; BMF „Kryptowährungen“). Daň vzniká až při prodeji.</string>
+    <string name="tax_note_fr">Prodeje a poplatky placené v kryptu jsou úplaty – směny se odkládají. Poplatek v kryptu při prodeji se započítá do ceny před poplatky – jinak je samostatnou úplatou ve své hodnotě. Hodnota portfolia z denních závěrečných kurzů – chybí-li jeden zůstane pořizovací cena prázdná.</string>
+    <string name="tax_note_network_fee">Síťový poplatek zaplacený v kryptu (převod do vlastní peněženky, výběr) je prodej mincí poplatku za tržní hodnotu – zisk nebo ztráta jen z těchto mincí, ne ztráta celého poplatku (%1$s). Bez zadané ceny: závěrečný kurz téhož dne (UTC); bez závěrečného kurzu zůstává výnos prázdný.</string>
+    <string name="tax_note_specific_id">Specifická identifikace (Specific Identification) není podporována – platí FIFO (první nakoupeno – první prodáno).</string>
+    <string name="tax_note_spouse_gift">Dar označený „manželovi / partnerovi“ je bez zisku i ztráty: výnos = tvoje pořizovací cena, kterou partner převezme (%1$s).</string>
+    <string name="tax_note_stable_swap">Prodej za stablecoin (USDT/USDC/DAI …), který si ponecháš, je zde krypto za krypto a nedaní se – zapiš ho jako směnu do stablecoinu. Daní se až prodej za eura – „Prodej“ se počítá jako prodej za eura.</string>
+    <string name="tax_note_transfer_fee">Totéž platí pro poplatek v USDT nebo hotovosti při převodu mezi vlastními peněženkami: nepřičítá se k pořizovací ceně a uvádí se jen pro informaci.</string>
+    <string name="tax_note_uk">Párování podle HMRC: stejný den → pak následujících 30 dnů → pak společný soubor dle Section 104 (Section 104 pool).</string>
+    <string name="tax_note_us_transition">Přechod 1. 1. 2025 (Rev. Proc. 2024-28, safe harbor): pokud se v dřívějších letech počítalo FIFO přes všechny peněženky, zbývající položky k 31. 12. 2024 připadnou peněženkám, v nichž coiny jsou – peněženka s nejstaršími coiny dostane nejstarší pořizovací cenu. Toto přiřazení je pravidlo aplikace – porovnej je s vlastními záznamy.</string>
+    <string name="tax_note_us_wallet">Od zdaňovacího roku 2025 vyžaduje IRS pořizovací cenu zvlášť pro peněženku/burzu (Rev. Proc. 2024-28) – export počítá od roku 2025 FIFO zvlášť pro peněženku – předtím FIFO přes všechny peněženky, nebo FIFO zvlášť pro peněženku, pokud je to tvá metoda pořizovací ceny.</string>
+    <string name="tax_note_withdrawal_fee">Poplatek za výběr v USDT nebo hotovosti není ztráta: poplatek v hotovosti není odčitatelný, poplatek v USDT je prodej za nominální hodnotu bez zisku – uvádí se jen pro informaci (%1$s).</string>
+    <string name="tax_summary_at_interest_income">počítá se: příjem při přijetí se zvláštní sazbou 27,5 procenta (§ 27b odst. 2 bod 1 EStG / BMF) – mince si tuto hodnotu ponechají jako pořizovací cenu</string>
+    <string name="tax_summary_at_reward_info">jen pro informaci – v žádném součtu: odměny vstupují do nového stavu s pořizovací cenou 0 a daní se až při prodeji (již v ziscích) – § 27b Abs. 2 EStG / BMF</string>
+    <string name="tax_summary_at_transition_2021">1. 1.–28. 2. 2022: možnost 27,5 procenta</string>
+    <string name="tax_summary_at_withdrawal_fee">Poplatek za výběr – nezapočten s novou držbou (výdaje neodečitatelné při zvláštní sazbě, § 20 odst. 2 EStG)</string>
+    <string name="tax_summary_ch_fifo_info">jen pro informaci – výpočet FIFO aplikace – nezařazeno – viz ESTV</string>
+    <string name="tax_summary_ch_year_end_value">hodnota k 31. 12. v CSV stavu = burzovní kurz × USD/CHF – ne daňové hodnoty z kurzovního lístku ESTV</string>
+    <string name="tax_summary_de_withdrawal_fee">Poplatek za výběr – nezapočten podle § 23, ověř odpočet jako výdaj (Werbungskosten)</string>
+    <string name="tax_summary_not_calculated_estv">nepočítáno – kurzovní lístek ESTV: %1$s</string>
+    <string name="tax_summary_orientation">Orientační</string>
+    <string name="tax_summary_orientation_block">Orientační – nejde o daňové poradenství – nejde o vyměření</string>
+    <string name="tax_summary_orientation_item">Orientačně: %1$s</string>
+    <string name="tax_summary_title">Roční přehled %1$s %2$s</string>
+    <string name="tax_summary_transfer_fee_info">Poplatky za převod v USDT/hotovosti – ani ztráta, ani pořizovací cena, jen pro informaci</string>
+    <string name="tax_summary_withdrawal_fee_info">Poplatky za výběr v USDT/hotovosti – nepočítají se jako ztráta, jen pro informaci</string>
+
+    <string name="tax_line_at_old_speculation_limit">Spekulační obchody (dřívější úprava, drženo ≤ 1 rok): hranice osvobození (§ 31 odst. 3 EStG ve starém znění)</string>
+
+    <!-- Jahresübersicht AT: Zinsen aus Lending mit Zufluss vor dem 1.3.2022 (alte Rechtslage, nicht im Sondersteuersatz) -->
+    <string name="tax_line_at_interest_old">Úroky z lendingu před 1. 3. 2022 (hodnota při přijetí)</string>
+    <!-- Vermerk am Posten Zinsen vor dem 1.3.2022: alte Rechtslage (Tarif), nicht 27,5 Prozent -->
+    <string name="tax_summary_at_interest_old_law">Úroky před 1. 3. 2022: původní právní úprava (sazba daně z příjmů), ne 27,5 procenta</string>
+    <!-- Einkünfte-CSV AT: Vermerk für Belohnungen (Zins und Staking) mit Zufluss vor dem 1.3.2022 -->
+    <string name="tax_export_at_income_before_new_law">před 1. 3. 2022 – ověř s odborníkem</string>
+
+    <!-- Einkünfte-CSV AT: Vermerk einer Zins-Zeile -->
+    <string name="tax_export_at_income_interest">Úroky – zdanitelné při přijetí</string>
+    <!-- Einkünfte-CSV AT: Vermerk einer übrigen Belohnung (Neubestand) -->
+    <string name="tax_export_at_income_staking">Staking – pouze pro informaci (pořizovací cena 0, zdaněno při prodeji)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der Zinsen -->
+    <string name="tax_export_at_total_interest">Úroky celkem (zdanitelné)</string>
+    <!-- Einkünfte-CSV AT: Summenzeile der übrigen Belohnungen -->
+    <string name="tax_export_at_total_staking">Staking celkem (informace)</string>
+
+    <!-- Jahresübersicht CA/AU: netto ein Kapitalverlust, vorzutragen (CA abziehbarer Teil × 1/2, AU ganzer Verlust) -->
+    <string name="tax_line_net_capital_loss">Čistá kapitálová ztráta (převod do dalších let)</string>
+    <!-- AT Freigrenze Spekulationsgeschäfte: geprüft ohne Option auf 27,5 Prozent, Verkäufe 1.1.–28.2.2022 zählen mit -->
+    <string name="tax_summary_at_without_option">bez opce: včetně prodejů 1. 1.–28. 2. 2022</string>
+    <!-- AT Sondersteuersatz: Belohnungen 1.3.2021–28.2.2022 mit Anschaffungskosten 0 angesetzt (Rechtslage nicht ausdrücklich geklärt) -->
+    <string name="tax_summary_at_staking_zero_cost">Staking před 1. 3. 2022: pořizovací cena stanovena na 0 – ověř s odborníkem</string>
+    <!-- UK/CA netto: 30-Tage-Fenster nach dem Steuerjahr noch offen; %1$s = letzter Tag des Fensters (ISO-Datum) -->
+    <string name="tax_summary_window_open">Pravidlo 30 dnů může tato čísla ještě změnit (nákupy do %1$s)</string>
+    <!-- UK Erlöse vor Gebühren über der Meldegrenze (50 000 GBP, 2020/21–2022/23 49 200 GBP): Meldung an HMRC, falls für Self Assessment registriert -->
+    <string name="tax_summary_uk_hmrc_report">Příjmy z prodeje před poplatky nad hranicí pro hlášení (50 000 £; 2020/21–2022/23: 49 200 £): hlášení HMRC, pokud máš registraci pro Self Assessment, i bez zdanitelného zisku</string>
+
+    <!-- Jahresübersicht CH: Vermögenswert per 31.12. als Orientierung (TaxLine.CH_WEALTH_VALUE), %1$s = Steuerjahr -->
+    <string name="tax_line_ch_wealth_value">Hodnota majetku k 31. 12. %1$s (orientační)</string>
+    <!-- Jahresübersicht CH: Vermerk zum Vermögenswert (TaxSummaryNote.CH_WEALTH_ORIENTATION) -->
+    <string name="tax_summary_ch_wealth_orientation">Rozhodující je kurzovní lístek ESTV (ictax.admin.ch). Pro coiny bez záznamu v lístku platí zpravidla závěrečný kurz burzy. Daň z majetku se nepočítá.</string>
+    <!-- Jahresübersicht CH: Zeile je Coin im Vermögenswert, %1$s = Coin, %2$s = Bestand -->
+    <string name="tax_ch_wealth_coin">%1$s – stav %2$s</string>
+    <!-- Jahresübersicht CH: Coin ohne Wert (kein Schlusskurs 31.12., ungeprüft, Guthaben unbekannt) -->
+    <string name="tax_ch_wealth_not_calculated">nepočítáno</string>
+
+    <!-- Stichtag-Export: Speicher der beobachteten Adressen nicht lesbar (CutoffCsvTexts.addressesUnreadable), Zeile in der CSV -->
+    <string name="portfolio_export_addresses_unreadable">Sledované adresy nelze načíst – jejich zůstatky v tomto souboru chybí</string>
+    <!-- Stichtag-CSV / CH-Vermögen (Datei und Karte), nur bei Posten nach der letzten Guthabenabfrage vor dem Stichtag (AddressCutoff.lateLots): Posten zählen ab Kaufdatum, gekürzt bei tieferem heutigem Guthaben -->
+    <string name="portfolio_export_address_lots_note">Položky sledovaných adres se počítají od data nákupu; je-li dnešní zůstatek adresy nižší, sníží se.</string>
+
+    <!-- FR Jahresübersicht netto: Gesamtwert enthielt Guthaben beobachteter Adressen ohne Einstand (Gewinn eher zu hoch) -->
+    <string name="tax_summary_fr_address_no_cost">Sledované adresy se započítávají do celkové hodnoty, ale nemají pořizovací cenu – zisk je proto spíše nadhodnocený. Zadej pořizovací cenu jako nákup.</string>
+    <string name="tax_summary_fr_rewards_income">Částka předpokládá, že odměny byly zdaněny jako příjem při obdržení (hodnota při obdržení v pořizovací ceně) – jinak by opatrnější výklad byl pořizovací cena 0.</string>
+
+    <!-- Kopfzeile jeder Steuer-CSV: eine Tageskurs-Regel für geschätzte Marktwerte (TaxDayClose) -->
+    <string name="tax_export_day_close_rule">Tržní hodnoty bez zadané ceny (poplatky, darováno/zaplaceno, směna, odměny, síťové poplatky, hodnota portfolia) podle denního závěrečného kurzu (UTC) dne transakce</string>
+    <!-- Arbeitsunterlage: was in den Dateien steht (vor dem Export) -->
+    <string name="tax_export_file_contents">Soubory obsahují stavy, částky, data a adresy.</string>
+</resources>

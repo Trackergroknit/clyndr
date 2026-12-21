@@ -1,0 +1,385 @@
+// Änderungen an der Merkliste (Teil von `WatchlistViewModel`): Gruppen, Notiz, Hinzufügen aus der Vorschau, Löschen mit
+// Rückgängig, Favorit, Deaktivieren, Kursmitteilung, Vorlesen, Reihenfolge. Eigene Klasse (die schreibenden Aktionen) mit
+// privatem Zustand (Rückgängig-Speicher, umbenannte Gruppen); läuft im viewModelScope, den das ViewModel als [scope] mitgibt.
+package com.cryptochecker.app.ui.features.watchlist
+
+import com.cryptochecker.app.domain.WatchMove
+import com.cryptochecker.app.domain.WatchSnapshot
+import com.cryptochecker.app.domain.local.StorageMemory
+import com.cryptochecker.app.domain.model.ExchangeInfo
+import com.cryptochecker.app.domain.model.WatchEntity
+import com.cryptochecker.app.domain.notification.PriceNotificationRule
+import com.cryptochecker.app.domain.refresh.PriceRefresher
+import com.cryptochecker.app.domain.settings.SettingsRepository
+import com.cryptochecker.app.domain.starter.AddMomentStore
+import com.cryptochecker.app.domain.watch.AddWatchOutcome
+import com.cryptochecker.app.domain.watch.AssetKind
+import com.cryptochecker.app.domain.watch.RestoreOutcome
+import com.cryptochecker.app.domain.watch.UndoSlot
+import com.cryptochecker.app.domain.watch.WatchStore
+import com.cryptochecker.app.domain.watch.isNotTraded
+import com.cryptochecker.app.notification.AppNotifier
+import com.cryptochecker.app.widget.WidgetPrefs
+import com.cryptochecker.app.widget.WidgetUpdater
+import com.cryptochecker.marketdata.model.ExchangePair
+import dagger.assisted.Assisted
+import dagger.assisted.AssistedFactory
+import dagger.assisted.AssistedInject
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+
+internal class WatchlistEditController @AssistedInject constructor(
+    @Assisted private val scope: CoroutineScope,
+    internal val watchRepository: WatchStore,
+    private val settingsRepository: SettingsRepository,
+    private val priceRefresher: PriceRefresher,
+    internal val notifier: AppNotifier,
+    internal val widgetUpdater: WidgetUpdater,
+    private val widgetPrefs: WidgetPrefs,
+    private val addMoments: AddMomentStore,
+    /** Aktuelle Gruppen-Auswahl ([WatchlistContentFlows.groupFilter]); null bis geladen. */
+    @Assisted("groupFilter") private val groupFilter: () -> GroupFilter?,
+    /** Ganzer Durchlauf ohne 15-s-Sperre ([WatchlistRefreshController.refreshAll]). */
+    @Assisted("refreshAll") private val refreshAll: () -> Unit,
+) {
+    /** Erzeugt den Controller für ein ViewModel; die übrigen Abhängigkeiten setzt Hilt ein. */
+    @AssistedFactory
+    interface Factory {
+        fun create(
+            scope: CoroutineScope,
+            @Assisted("groupFilter") groupFilter: () -> GroupFilter?,
+            @Assisted("refreshAll") refreshAll: () -> Unit
+        ): WatchlistEditController
+    }
+
+    /** Umbenannte Gruppen (alt → neu): Verschwindet die gewählte Gruppe durch Umbenennen, folgt die Auswahl dem neuen Namen. */
+    private val renamedGroups = java.util.concurrent.ConcurrentHashMap<String, String>()
+
+    /** Neuer Name der umbenannten Gruppe [oldName]; null, wenn sie nicht umbenannt wurde. */
+    fun renamedGroup(oldName: String): String? = renamedGroups[oldName]
+
+    internal val undoMutex = Mutex()
+
+    /**
+     * Zuletzt Gelöschtes: ein Paar (Schlüssel = seine Id), alle nicht gehandelten
+     * ([NOT_TRADED_UNDO_KEY]), die Mehrfachauswahl ([SELECTION_UNDO_KEY]) oder die ganze Merkliste ([CLEAR_ALL_UNDO_KEY]).
+     */
+    internal val undo = UndoSlot<Long, List<WatchSnapshot>>()
+
+    /**
+     * Rückfrage «nicht gespeichert» EINMAL je Aktion vorher ([confirmUserWrite], vor [undoMutex]); «Abbrechen» = nichts
+     * ausser [cancelled] (Rückmeldung «nicht geschrieben» an den Bildschirm).
+     */
+    internal fun launchWrite(cancelled: () -> Unit = {}, block: suspend () -> Unit) =
+        scope.launch { if (watchRepository.confirmUserWrite()) block() else cancelled() }
+
+    fun selectGroup(group: String?) {
+        scope.launch { settingsRepository.guarded { setWatchlistGroup(group) } }
+    }
+
+    /** Notiz bzw. Gruppe eines Paars; [onProceed]: nach bestätigter Rückfrage (Dialog zu). */
+    fun setNote(watch: WatchEntity, note: String?, onProceed: () -> Unit = {}, cancelled: () -> Unit = {}) {
+        launchWrite(cancelled) {
+            onProceed()
+            watchRepository.setNote(watch.id, note)
+        }
+    }
+
+    fun setGroup(watch: WatchEntity, group: String?, onProceed: () -> Unit = {}, cancelled: () -> Unit = {}) {
+        launchWrite(cancelled) {
+            onProceed()
+            watchRepository.setGroup(watch.id, group)
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /**
+     * «Gruppe bearbeiten» übernehmen (ein Vorgang): [oldName] = bisheriger Name, null für eine neue Gruppe. Eine neue Gruppe
+     * ohne Paare entsteht gar nicht; eine bestehende ohne Paare verschwindet. [onDone] erst nach der Rückfrage
+     * «nicht gespeichert» und dem Schreiben (Haptik, Blatt zu; wie iOS), nicht bei «Abbrechen».
+     */
+    fun saveGroup(oldName: String?, newName: String, memberIds: Set<Long>, onDone: () -> Unit = {}, cancelled: () -> Unit = {}) {
+        val name = newName.trim()
+        if (name.isEmpty() || (oldName == null && memberIds.isEmpty())) return onDone()
+        launchWrite(cancelled) {
+            val renamed = oldName != null && oldName != name
+            if (renamed && memberIds.isNotEmpty()) renamedGroups[oldName] = name
+            watchRepository.applyGroupEdit(oldName, name, memberIds)
+            onDone()
+            if (renamed) widgetPrefs.replaceGroup(oldName, name.takeIf { memberIds.isNotEmpty() })
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /** Gruppe löschen: Paare bleiben in der Merkliste; die Ansicht springt auf «Alle». [onDone] wie bei [saveGroup]. */
+    fun deleteGroup(name: String, onDone: () -> Unit = {}, cancelled: () -> Unit = {}) {
+        launchWrite(cancelled) {
+            renamedGroups.remove(name)
+            // Speicher voll: Hinweis statt Absturz; die Gruppe wird trotzdem aufgelöst (eigener Schutz)
+            if (groupFilter()?.selected == name) settingsRepository.guarded { setWatchlistGroup(null) }
+            watchRepository.clearGroup(name)
+            onDone()
+            widgetPrefs.replaceGroup(name, null)
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /**
+     * Vorschau-Paar (Aktionsblatt aus «Heute auffällig», nur im Speicher) in die Merkliste: wie «Hinzufügen» im
+     * Hinzufügen-Tab — Dublettenprüfung in [WatchStore.addWatch] (gleiche Standardwerte, Kurs-Benachrichtigung an,
+     * Gruppe nach [com.cryptochecker.app.domain.watch.AutoGroup]), Erst-Moment beim allerersten Paar
+     * ([AddMomentStore.afterExplorerAdd]), danach gleich den Kurs holen (nach [onDone]). [onDone]: Id
+     * des neuen bzw. schon vorhandenen Eintrags; null, wenn nichts zu finden ist — auch bei «Abbrechen» bzw.
+     * gesperrt. Die Erlaubnis für Mitteilungen fragt die Oberfläche (wie der Hinzufügen-Tab nach «ADDED»). Merkliste voll
+     * ([com.cryptochecker.app.domain.watch.WatchlistLimits]): nichts angelegt, nur [onFull] (Hinweis).
+     */
+    fun addPreview(watch: WatchEntity, onFull: () -> Unit, onDone: (id: Long?, added: Boolean) -> Unit) {
+        launchWrite(cancelled = { onDone(null, false) }) {
+            val outcome = watchRepository.tryAddWatch(
+                ExchangeInfo(key = watch.exchangeKey, name = watch.exchangeName),
+                ExchangePair(watch.baseAsset, watch.quoteAsset, watch.pairId, watch.contractType),
+            )
+            if (outcome == AddWatchOutcome.Full) {
+                onFull()
+                return@launchWrite
+            }
+            // Merkliste gesperrt: nichts angelegt, den kurzen Hinweis zeigt WatchlistLockedHint
+            if (outcome == AddWatchOutcome.Locked) return@launchWrite onDone(null, false)
+            val id = (outcome as? AddWatchOutcome.Added)?.id
+            if (id != null) {
+                addMoments.afterExplorerAdd(id)
+                onDone(id, true)
+                priceRefresher.refreshOne(id)
+            } else {
+                val existing = watchRepository.getWatches().firstOrNull {
+                    it.exchangeKey == watch.exchangeKey && it.contractType == watch.contractType &&
+                        it.baseAsset.equals(watch.baseAsset, ignoreCase = true) &&
+                        it.quoteAsset.equals(watch.quoteAsset, ignoreCase = true)
+                }
+                onDone(existing?.id, false)
+            }
+        }
+    }
+
+    /**
+     * Löschen per Wischen bzw. Aktionen-Blatt (ohne Rückfrage), mit «Rückgängig»: Das Paar wird sofort wirklich gelöscht
+     * (Alarme, Meldungen und Widgets sehen es nicht mehr), vorher aber vollständig festgehalten ([WatchSnapshot]).
+     * [undoDelete] legt es mit derselben Id und denselben Alarm-Ids wieder an. Nur die letzte Löschung lässt sich
+     * zurückholen; Löschen und Zurückholen laufen nacheinander ([undoMutex]).
+     * Erst nach dem Löschen ruft es [onDeleted] (Banner, Haptik; liefert den Rückgängig-Schlüssel — liegt
+     * dort schon etwas, Sammlung solange der Banner steht, [RemovedBatch], kommt das Paar dazu), danach Rückgängig-Eintrag
+     * und Mitteilungen. «Abbrechen» in der Rückfrage bzw. abgelehnt: nichts davon. Der Job endet nach allem (Tests warten darauf).
+     */
+    fun deleteWithUndo(watch: WatchEntity, onDeleted: () -> Long = { watch.id }): Job =
+        launchWrite {
+            undoMutex.withLock {
+                val snapshot = watchRepository.snapshot(watch.id) ?: return@withLock
+                if (!watchRepository.deleteWatch(watch.id)) return@withLock
+                undo.merge(onDeleted(), listOf(snapshot)) { held, added -> held + added }
+                notifier.cancelPrice(watch.id)
+                notifier.cancelActivity(watch.id)
+                // Alte Alarm-Mitteilungen weg: ihr «Anpassen» zeigte sonst auf ein Paar, das es nicht mehr gibt
+                notifier.cancelAlarms(snapshot.alarms.map { it.id })
+                widgetUpdater.updateAll()
+            }
+        }
+
+    /**
+     * «Nicht gehandelte Paare entfernen» (Überlaufmenü, nach Rückfrage): alle Paare, die ihre Börse nicht mehr führt, samt
+     * Alarmen löschen — wie [deleteWithUndo] festgehalten, damit «Rückgängig» ([undoDelete] mit [NOT_TRADED_UNDO_KEY]) alle
+     * zurückholt. [onDone] bekommt die Zahl der gelöschten Paare (0 = nichts geschehen).
+     */
+    fun deleteNotTradedWithUndo(onDone: (Int) -> Unit) {
+        scope.launch {
+            // Rückfrage vor der Sperre; «Abbrechen» bzw. abgelehnt = 0 (kein Banner, nichts weggeräumt)
+            val count = if (!watchRepository.confirmUserWrite()) {
+                0
+            } else {
+                undoMutex.withLock {
+                    val ids = watchRepository.getWatches().filter { it.isNotTraded }.map { it.id }
+                    deleteSnapshots(NOT_TRADED_UNDO_KEY, ids.mapNotNull { watchRepository.snapshot(it) })
+                }
+            }
+            onDone(count)
+        }
+    }
+
+    /**
+     * Mehrfachauswahl › «Löschen»: alle [ids] samt Alarmen löschen — festgehalten wie [deleteNotTradedWithUndo],
+     * «Rückgängig» ([undoDelete] mit [SELECTION_UNDO_KEY]) holt alle zurück. [onDone]: Zahl der gelöschten Paare.
+     */
+    fun deleteSelectedWithUndo(ids: Collection<Long>, onDone: (Int) -> Unit) {
+        scope.launch {
+            val count = if (!watchRepository.confirmUserWrite()) {
+                0
+            } else {
+                undoMutex.withLock {
+                    deleteSnapshots(SELECTION_UNDO_KEY, ids.mapNotNull { watchRepository.snapshot(it) })
+                }
+            }
+            onDone(count)
+        }
+    }
+
+    /**
+     * Festgehaltene Paare löschen (unter [undoMutex]); erst NACH dem Löschen Rückgängig-Eintrag unter [key] und Kurs-,
+     * Aktivitäts- und Alarm-Mitteilungen weg. Rückgabe: Zahl der gelöschten Paare, 0 = nichts geschehen.
+     */
+    private suspend fun deleteSnapshots(key: Long, snapshots: List<WatchSnapshot>): Int {
+        if (snapshots.isEmpty() || !watchRepository.deleteWatches(snapshots.map { it.watch.id })) return 0
+        undo.put(key, snapshots)
+        // Kurs-Meldungen in einem Schritt (Sammelmeldung nur einmal neu)
+        notifier.cancelAllPrices(snapshots.map { it.watch.id })
+        snapshots.forEach { notifier.cancelActivity(it.watch.id) }
+        notifier.cancelAlarms(snapshots.flatMap { it.alarms }.map { it.id })
+        widgetUpdater.updateAll()
+        return snapshots.size
+    }
+
+    /**
+     * Mehrfachauswahl › «Favorit»: alle [ids] zu Favoriten machen bzw. ([favorite] = false) entfernen.
+     * [onDone] erst nach dem Schreiben — true = geschrieben (Haptik, Auswahl zu), false = «Abbrechen» bzw. abgelehnt.
+     */
+    fun setFavorite(ids: Collection<Long>, favorite: Boolean, onDone: (Boolean) -> Unit = {}) {
+        launchWrite(cancelled = { onDone(false) }) {
+            onDone(ids.count { watchRepository.setFavorite(it, favorite) } > 0)
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /** Mehrfachauswahl › «Gruppe»: alle [ids] in [group] (null = keine Gruppe); [onDone] wie bei [setFavorite]. */
+    fun setGroup(ids: Collection<Long>, group: String?, onDone: (Boolean) -> Unit = {}) {
+        launchWrite(cancelled = { onDone(false) }) {
+            onDone(ids.count { watchRepository.setGroup(it, group) } > 0)
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /**
+     * Aktionsblatt bzw. Mehrfachauswahl › «Deaktivieren»/«Aktivieren». Deaktiviert: Kurs- und
+     * Aktivitäts-Meldungen weg, keine Abfragen und Alarme mehr (Alarme bleiben gespeichert).
+     * Wieder aktiviert: Melde-Bezug leeren und sofort den Kurs holen — die Aktualisierung zeigt
+     * die Kurs-Meldung dann wieder nach den Einstellungen (wie nach dem Einschalten). [onDone] wie bei [setFavorite] (Banner).
+     */
+    fun setDisabled(ids: Collection<Long>, disabled: Boolean, onDone: (Boolean) -> Unit = {}) {
+        if (ids.isEmpty()) return onDone(false)
+        launchWrite(cancelled = { onDone(false) }) {
+            // Abgelehnt: keine Mitteilungen weg, keine Abfragen
+            if (!watchRepository.setDisabled(ids, disabled)) return@launchWrite onDone(false)
+            onDone(true)
+            if (disabled) {
+                notifier.cancelAllPrices(ids)
+                ids.forEach { notifier.cancelActivity(it) }
+            } else {
+                ids.forEach { watchRepository.setNotifiedPrice(it, null) }
+            }
+            widgetUpdater.updateAll()
+            // Einzelne Paare gezielt, viele auf einmal mit einem Durchlauf (gesammelte Abfragen je Börse)
+            if (!disabled) {
+                if (ids.size <= ENABLE_SINGLE_REFRESH_MAX) ids.forEach { priceRefresher.refreshOne(it) } else refreshAll()
+            }
+        }
+    }
+
+    /**
+     * «Merkliste leeren» (nach Rückfrage): alle Paare samt Alarmen löschen — wie [deleteNotTradedWithUndo]
+     * vorher vollständig festgehalten (Paar mit Id, Platz, Gruppe, Notiz und Alarmen), damit «Rückgängig» ([undoDelete] mit
+     * [CLEAR_ALL_UNDO_KEY]) alles mit denselben Ids zurückholt. [onDone]: Zahl der gelöschten Paare (0 = nichts geschehen).
+     */
+    fun deleteAllWithUndo(onDone: (Int) -> Unit = {}) {
+        scope.launch {
+            val count = if (!watchRepository.confirmUserWrite()) {
+                0
+            } else {
+                undoMutex.withLock {
+                    val snapshots = watchRepository.getWatches().mapNotNull { watchRepository.snapshot(it.id) }
+                    // Ids vorher festhalten; die Mitteilungen gehen erst nach dem Löschen weg (abgelehnt: bleiben)
+                    val ids = snapshots.map { it.watch.id }
+                    val alarmIds = watchRepository.getAllAlarmIds()
+                    if (!watchRepository.deleteAllWatches()) return@withLock 0
+                    notifier.cancelAllPrices(ids)
+                    // Aktivitäts-Meldungen ebenso (wie beim Löschen einzelner Paare): sonst blieben sie zu gelöschten Paaren stehen
+                    ids.forEach { notifier.cancelActivity(it) }
+                    notifier.cancelAlarms(alarmIds)
+                    if (snapshots.isNotEmpty()) undo.put(CLEAR_ALL_UNDO_KEY, snapshots)
+                    widgetUpdater.updateAll()
+                    snapshots.size
+                }
+            }
+            onDone(count)
+        }
+    }
+
+    /** Kursmitteilung an/aus; [onDone] wie bei [setFavorite] (erst dann die Erlaubnis fragen). */
+    fun setNotificationEnabled(watch: WatchEntity, enabled: Boolean, onDone: (Boolean) -> Unit = {}) {
+        launchWrite(cancelled = { onDone(false) }) {
+            // Abgelehnt (Merkliste gesperrt): nichts zeigen bzw. entfernen, das Paar meldet wie bisher
+            if (!watchRepository.setNotificationEnabled(watch.id, enabled)) return@launchWrite onDone(false)
+            onDone(true)
+            if (enabled) {
+                // Einschalten ist eine bewusste Handlung: einmal zeigen und den
+                // Bezugspunkt für die Melde-Schwelle auf den aktuellen Kurs setzen.
+                // Deaktiviertes Paar: nur merken, gemeldet wird erst nach dem Aktivieren
+                // Nur nach den Einstellungen (PriceNotificationRule); nicht gezeigt: Bezug leer, die nächste
+                // Aktualisierung meldet
+                watchRepository.getWatch(watch.id)?.takeIf { !it.disabled }?.let { updated ->
+                    val shown = notifier.showPriceNow(updated)
+                    watchRepository.setNotifiedPrice(updated.id, PriceNotificationRule.referenceAfterEnable(shown, updated.lastPrice))
+                }
+            } else {
+                notifier.cancelPrice(watch.id)
+                watchRepository.setNotifiedPrice(watch.id, null)
+            }
+        }
+    }
+
+    /** Paar im Sortiermodus verschieben. */
+    fun move(watch: WatchEntity, move: WatchMove) {
+        launchWrite {
+            // In einer gefilterten Ansicht nur unter den Paaren der Gruppe
+            val filter = groupFilter()
+            watchRepository.move(watch.id, move, filter?.selected) { filter?.kinds?.get(it.id) == AssetKind.ALPHA }
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /** Neue Reihenfolge nach dem Ziehen einer Karte. */
+    fun reorder(orderedIds: List<Long>) {
+        launchWrite {
+            watchRepository.reorder(orderedIds)
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /** Stern, Aktionen-Menü bzw. nach rechts wischen: Favorit an/aus; [onDone] wie bei [setFavorite] (Banner, Haptik). */
+    fun toggleFavorite(watch: WatchEntity, onDone: (Boolean) -> Unit = {}) {
+        launchWrite(cancelled = { onDone(false) }) {
+            onDone(watchRepository.setFavorite(watch.id, !watch.favorite))
+            widgetUpdater.updateAll()
+        }
+    }
+
+    /**
+     * «Kurs vorlesen» für ein Paar. Einschalten, während die Sprachausgabe aus ist oder «Nur Alarme»
+     * gilt: beides passend umstellen, sonst bliebe der Schalter wirkungslos ([com.cryptochecker.app.domain.settings.AppSettings.speaksPairPrices]).
+     * @return true, wenn die Sprachausgabe dafür eingeschaltet wurde (kurzer Hinweis im Blatt).
+     */
+    fun setTtsEnabled(watch: WatchEntity, enabled: Boolean): Boolean {
+        // Merkliste gesperrt: kein Hinweis «Sprachausgabe an» (die Rückgabe gilt sofort, das Schreiben folgt erst)
+        val blocked = com.cryptochecker.app.domain.local.WatchlistStorageLock
+            .blocksWrites(StorageMemory.storedKept.value)
+        val turnOnSpeech = enabled && !blocked && !settingsRepository.cached.speaksPairPrices
+        // Kommt erst die Rückfrage «nicht gespeichert», keinen Hinweis vorwegnehmen; auch ohne sichtbare Oberfläche
+        val asksFirst = com.cryptochecker.app.domain.local.WatchlistNotSavedGate.mayAsk()
+        launchWrite {
+            // Abgelehnt (Merkliste gesperrt): die Sprachausgabe bleibt, wie sie ist
+            if (watchRepository.setTtsEnabled(watch.id, enabled) && turnOnSpeech) {
+                if (settingsRepository.guarded { setTtsEnabled(true) }) settingsRepository.guarded { setTtsAlarmsOnly(false) }
+            }
+        }
+        return turnOnSpeech && !asksFirst
+    }
+}

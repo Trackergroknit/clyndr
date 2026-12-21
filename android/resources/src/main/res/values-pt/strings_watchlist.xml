@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">Atual · %1$s</string>
+    <string name="watchlist_empty_title">Ainda sem pares</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d de %2$d sem preço</item>
+        <item quantity="many">%1$d de %2$d sem preço</item>
+        <item quantity="other">%1$d de %2$d sem preço</item>
+    </plurals>
+    <string name="watchlist_live_a11y">Cotações ao vivo ativas</string>
+    <string name="watchlist_offline_since">Sem ligação · dados de %1$s</string>
+    <string name="watchlist_pull_to_refresh">Puxa para baixo para atualizar</string>
+    <string name="watchlist_refresh_report">Última atualização</string>
+    <string name="watchlist_symbols_legend">Explicação dos símbolos</string>
+    <string name="watchlist_symbols_legend_alarms">Alarmes ativos, com o respetivo número</string>
+    <string name="watchlist_symbols_legend_warning">Cotação desatualizada ou bolsa inacessível</string>
+    <string name="watchlist_refresh_report_empty">Ainda sem detalhe: ainda não houve uma atualização completa. Toca em Atualizar e aguarda até o indicador parar.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">%1$d de %2$d desatualizado</item>
+        <item quantity="many">%1$d de %2$d desatualizados</item>
+        <item quantity="other">%1$d de %2$d desatualizados</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">Todos os pares aqui estão desativados</string>
+    <string name="watchlist_status_exchange_prices">Preços das tuas corretoras · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">Cotações das corretoras · %1$s</string>
+    <string name="watchlist_status_group_empty">Nenhum par neste grupo</string>
+    <string name="watchlist_status_none_traded">Nenhum par negociado aqui</string>
+    <string name="watchlist_updated">Atualizado: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d desce</item>
+        <item quantity="many">%1$d descem</item>
+        <item quantity="other">%1$d descem</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d sem valor 24h</item>
+        <item quantity="many">%1$d sem valor 24h</item>
+        <item quantity="other">%1$d sem valor 24h</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d sem valor de hoje</item>
+        <item quantity="many">%1$d sem valor de hoje</item>
+        <item quantity="other">%1$d sem valor de hoje</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d sobe</item>
+        <item quantity="many">%1$d sobem</item>
+        <item quantity="other">%1$d sobem</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · desativado</string>
+    <string name="watchlist_row_outdated">%1$s · desatualizado</string>
+    <string name="watchlist_row_outdated_age">desatualizado · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">Preço inalterado desde %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s inacessível</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">Para o fim</string>
+    <string name="watchlist_jump_start">Para o início</string>
+    <string name="watchlist_search_close">Fechar pesquisa</string>
+    <string name="watchlist_search_empty">Nenhum resultado para “%1$s”</string>
+    <string name="watchlist_search_hint">Pesquisar par, nome ou exchange</string>
+    <string name="watchlist_search_open">Pesquisar</string>
+    <string name="watchlist_sort_ascending">crescente</string>
+    <string name="watchlist_sort_descending">decrescente</string>
+    <string name="watchlist_sort_hint">Mantém premido e arrasta um par, ou usa a pega. Os favoritos ficam no topo.</string>
+    <string name="watchlist_sort_name">Nome</string>
+    <string name="watchlist_sort_own">Ordem própria</string>
+    <string name="watchlist_sort_price">Preço</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">Limpar lista de acompanhamento</string>
+    <string name="watchlist_clear_confirm">Remover todos os pares da lista de acompanhamento? Os respetivos alarmes também serão removidos.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">%1$d desativado</item>
+        <item quantity="many">%1$d desativados</item>
+        <item quantity="other">%1$d desativados</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">Remover</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">Remover %1$d par que já não é negociado na sua exchange? Os respetivos alarmes também serão removidos.</item>
+        <item quantity="many">Remover %1$d pares que já não são negociados na sua exchange? Os respetivos alarmes também serão removidos.</item>
+        <item quantity="other">Remover %1$d pares que já não são negociados na sua exchange? Os respetivos alarmes também serão removidos.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">Remover pares sem negociação (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">Remover pares sem negociação</string>
+    <string name="watchlist_removed">%1$s removido</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">%1$d par removido</item>
+        <item quantity="many">%1$d pares removidos</item>
+        <item quantity="other">%1$d pares removidos</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">%1$d par sem negociação removido</item>
+        <item quantity="many">%1$d pares sem negociação removidos</item>
+        <item quantity="other">%1$d pares sem negociação removidos</item>
+    </plurals>
+    <string name="watchlist_select">Selecionar</string>
+    <string name="watchlist_select_all">Selecionar tudo</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">%1$d selecionado</item>
+        <item quantity="many">%1$d selecionados</item>
+        <item quantity="other">%1$d selecionados</item>
+    </plurals>
+    <string name="watchlist_show_all">Mostrar todos</string>
+    <string name="watchlist_show_only_disabled">Mostrar só os desativados</string>
+    <string name="watchlist_show_only_stale">Mostrar só os desatualizados</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">Alarme (%1$d)</item>
+        <item quantity="many">Alarmes (%1$d)</item>
+        <item quantity="other">Alarmes (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">Ainda não há favoritos. Desliza um par para a direita, ou abre-o e toca em «Favorito».</string>
+    <string name="watchlist_group_empty_hint">Mantém premido um grupo para escolher os pares.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">Os teus grupos aparecerão aqui</string>
+    <string name="watchlist_notification">Notificação de preço</string>
+    <string name="watchlist_tts">Falar preço</string>
+    <string name="watchlist_tts_speech_on">A saída de voz está ativa. Podes alterá-la em Definições › Alarmes › Saída de voz.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">Adicionar como widget</string>
+    <string name="watch_action_alarm">Alarme</string>
+    <string name="watch_action_favorite">Favorito</string>
+    <string name="watch_action_why">O que se mexe com ele?</string>
+    <string name="watch_action_change_exchange">Mudar de plataforma</string>
+    <string name="watch_action_why_short">O que mexe com ele?</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">Desativar</string>
+    <string name="watch_disable_hint">Sem pedidos, sem notificações</string>
+    <string name="watch_disabled">Desativado</string>
+    <string name="watch_disabled_banner">%1$s desativado</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">Os alarmes mantêm-se – verifica os limites</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">Editar par</string>
+    <string name="watch_enable">Ativar</string>
+    <string name="watch_enable_hint">Cotações e notificações retomadas</string>
+    <string name="watch_enabled_banner">%1$s ativado</string>
+    <string name="watch_error_offline">Sem ligação</string>
+    <string name="watch_gesture_hint_short">Toque longo para selecionar · desliza para a esquerda para eliminar · para a direita para favorito</string>
+    <string name="watch_hint_tap_why">Toque numa linha para alarmes e «O que se mexe com ele?»</string>
+    <string name="watch_not_traded">Já não é negociado nesta exchange</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">Não está na lista de acompanhamento</string>
+    <string name="watch_price_mid">preço médio (senão mark)</string>
+    <string name="watch_row_source_both">Variação e gráfico: %1$s</string>
+    <string name="watch_row_source_change">Variação: %1$s</string>
+    <string name="watch_row_source_chart">Gráfico: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s está agora na tua lista de acompanhamento</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s estão agora na tua lista de acompanhamento</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">Adicionar aos favoritos</string>
+    <string name="favorite_added">%1$s adicionado aos favoritos</string>
+    <string name="favorite_remove">Remover dos favoritos</string>
+    <string name="favorite_removed">%1$s removido dos favoritos</string>
+    <string name="hint_favorites_list">Dica: desliza uma linha para a direita para a tornar favorita – os favoritos ficam no topo.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">Novo grupo</string>
+    <string name="group_all">Todos</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">Tokens Alpha</string>
+    <string name="group_delete">Eliminar grupo</string>
+    <string name="group_delete_confirm">Os pares permanecem na tua lista de acompanhamento.</string>
+    <string name="group_done">Concluído</string>
+    <string name="group_edit_title">Editar grupo</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">Favoritos</string>
+    <string name="group_in_other">em %1$s</string>
+    <string name="group_name">Nome do grupo</string>
+    <string name="group_new">Novo grupo…</string>
+    <string name="group_next">Avançar</string>
+    <string name="group_none">Sem grupo</string>
+    <string name="group_rename">Renomear</string>
+    <string name="group_search_hint">Pesquisar par, nome ou exchange</string>
+    <string name="group_target">No grupo</string>
+    <string name="group_title">Grupo</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">Tokens</string>
+    <string name="group_value">Grupo: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">Adicionar nota</string>
+    <string name="note_edit">Editar nota</string>
+    <string name="note_hint">ex. entrada a 0,42, objetivo 0,60</string>
+    <string name="note_remove">Remover</string>
+    <string name="note_title">Nota</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">Arrastar para mover</string>
+    <string name="sort_move_bottom">Para o fim</string>
+    <string name="sort_move_down">Descer</string>
+    <string name="sort_move_top">Para o topo</string>
+    <string name="sort_move_up">Subir</string>
+
+    <string name="watchlist_first_alarm_title">Define o teu primeiro alarme</string>
+    <string name="watchlist_first_alarm_text">Recebe um aviso quando um preço atingir o teu limite – com a app fechada, o Android verifica de forma irregular.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">preço mark (sem preço médio)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">preço horário</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">Define o teu primeiro alarme – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">Atualizar (%1$d)</string>
+
+    <string name="watchlist_row_exchange_paused">%1$s · em pausa até às %2$s</string>
+
+    <string name="watchlist_refresh_just_done">Acabado de atualizar · há %1$d s</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">última negociação %1$s</string>
+
+    <string name="change_candle_source_hint">Calculado com base nas velas da %1$s – a própria corretora não fornece este valor.</string>
+    <string name="change_candle_source_action">Mostrar origem da variação</string>
+
+    <string name="watchlist_sort_by_coin">Ordenar por moeda</string>
+    <string name="watchlist_sort_by_exchange">Ordenar por corretora</string>
+    <string name="watchlist_limit_reached">A tua lista de acompanhamento pode ter no máximo %1$s pares.</string>
+    <string name="watch_price_reference">taxa de referência, diária</string>
+    <string name="watch_price_reference_weekly">taxa de referência, semanal</string>
+    <string name="watch_price_daily">diária</string>
+    <string name="watch_price_weekly">semanal</string>
+    <string name="watchlist_compare">Comparar</string>
+    <string name="watchlist_compare_hint">Seleciona 2 a 4 pares para comparar.</string>
+    <string name="compare_title">Comparação</string>
+    <string name="compare_basis">As linhas mostram a variação percentual desde o início do período.</string>
+    <string name="compare_from_high">vs. máx. 30 d</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">%1$d par não reposto – lista de acompanhamento cheia</item>
+        <item quantity="many">%1$d pares não repostos – lista de acompanhamento cheia</item>
+        <item quantity="other">%1$d pares não repostos – lista de acompanhamento cheia</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">A lista e os respetivos alarmes não estão a ser guardados neste momento. Esta e outras alterações perdem-se ao fechar a app. Queres alterar mesmo assim?</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">Alterar mesmo assim</string>
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">%1$d par</item>
+        <item quantity="many">%1$d pares</item>
+        <item quantity="other">%1$d pares</item>
+    </plurals>
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">%2$d de %1$d par</item>
+        <item quantity="many">%2$d de %1$d pares</item>
+        <item quantity="other">%2$d de %1$d pares</item>
+    </plurals>
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">resta %1$d lugar</item>
+        <item quantity="many">restam %1$d lugares</item>
+        <item quantity="other">restam %1$d lugares</item>
+    </plurals>
+    <string name="watchlist_footer_full">Lista de acompanhamento cheia</string>
+    <string name="watchlist_logos_loading">A carregar os logótipos…</string>
+    <string name="watchlist_logos_loading_percent">A carregar os logótipos · %1$s</string>
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">%1$d moeda sem logótipo</item>
+        <item quantity="many">%1$d de moedas sem logótipo</item>
+        <item quantity="other">%1$d moedas sem logótipo</item>
+    </plurals>
+    <string name="watchlist_missing_logos_dismiss">Fechar aviso</string>
+    <string name="watchlist_missing_logos_explain">Não existe logótipo disponível para estas moedas. A app mostra as iniciais.</string>
+    <string name="watchlist_missing_logos_pending">ainda não carregado</string>
+    <string name="watchlist_missing_logos_explain_pending">Os logótipos marcados como ainda não carregados chegam com a próxima sincronização, alguns só em Wi-Fi. Para as restantes moedas não há logótipo. A app mostra as iniciais.</string>
+    <string name="exchange_retiring_notice">A partir de %2$s, a %1$s deixa de fornecer preços públicos. Escolhe outra exchange para estas moedas.</string>
+    <string name="exchange_retiring_reason">A partir de %2$s, a %1$s deixa de fornecer preços</string>
+    <string name="exchange_retired_since">Desde %2$s, a %1$s já não fornece preços</string>
+    <string name="exchange_retired_alarms">Desde %2$s, a %1$s já não fornece preços – os alarmes deste par já não verificam nada</string>
+    <string name="exchange_retired_short">A %1$s já não fornece preços</string>
+    <string name="exchange_retired_notice">Desde %2$s, a %1$s já não fornece preços públicos. Escolhe outra exchange para estas moedas.</string>
+</resources>

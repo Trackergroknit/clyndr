@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_device_bound">Před výměnou zařízení si vytvoř soubor zálohy – šifrovaná data lze otevřít jen na tomto zařízení.</string>
+    <string name="backup_encryption_pending">Šifrování ještě není aktivní – aplikace to zkusí znovu při příštím spuštění.</string>
+    <!-- Sicherung exportieren und wiederherstellen -->
+    <string name="backup_export">Zálohovat</string>
+    <string name="backup_exported">Záloha uložena.</string>
+    <string name="backup_failed">Nepovedlo se. Je to záloha Crypto Checker?</string>
+    <string name="backup_hint">Uloží seznam s poznámkami a skupinami, alarmy, oblíbené, portfolio a nastavení do souboru, který si uschováš – např. pro nový telefon.</string>
+    <string name="backup_import">Obnovit</string>
+    <string name="auto_backup_title">Automatické zálohování</string>
+    <string name="auto_backup_hint">Zhruba jednou týdně šifrovaně do složky dle vašeho výběru (např. v cloudu). Zůstávají 4 nejnovější soubory. Heslo zůstává v tomto zařízení, aby se záloha prováděla sama – soubory jsou proto, i v cloudu, chráněny jen tak dobře jako zámek obrazovky tohoto zařízení.</string>
+    <string name="auto_backup_now">Zálohovat nyní</string>
+    <string name="auto_backup_change_folder">Změnit složku</string>
+    <string name="auto_backup_last">Poslední záloha: %1$s</string>
+    <string name="auto_backup_never">Zatím nezálohováno</string>
+    <string name="auto_backup_failed">Poslední automatická záloha selhala – zkontrolujte složku nebo zálohujte nyní.</string>
+    <string name="auto_backup_password_hint">Heslo se ukládá jen v tomto zařízení, aby záloha mohla běžet sama. Pro obnovení ho budete potřebovat.</string>
+    <string name="backup_title">Záloha a obnovení</string>
+    <string name="backup_too_large">Soubor je příliš velký nebo není platnou zálohou (max. 64 MB).</string>
+    <string name="backup_export_too_large">Záloha by byla větší než 64 MB a nešla by obnovit, proto nebyla uložena.</string>
+
+    <!-- Passwort der Sicherungsdatei -->
+    <string name="backup_password">Heslo</string>
+    <string name="backup_password_continue">Pokračovat</string>
+    <string name="backup_password_hide">Skrýt heslo</string>
+    <!-- %1$d = Mindestlänge des Passworts (8) -->
+    <string name="backup_password_min">Alespoň %1$d znaků</string>
+    <string name="backup_password_mismatch">Hesla se neshodují</string>
+    <string name="backup_password_prompt">Zadej heslo k této záloze.</string>
+    <string name="backup_password_repeat">Zopakovat heslo</string>
+    <string name="backup_password_show">Zobrazit heslo</string>
+    <string name="backup_password_title">Záloha chráněná heslem</string>
+    <string name="backup_password_too_weak">Příliš snadné uhodnout – ne jen číslice, ne jeden opakovaný znak, žádná běžná řada jako „12345678“ nebo „heslo“.</string>
+    <string name="backup_password_warning">Bez hesla nelze zálohu obnovit.</string>
+    <string name="backup_password_wrong">Špatné heslo, nebo je soubor poškozený. Zkus to znovu.</string>
+    <string name="backup_protect">Chránit heslem</string>
+    <string name="backup_protect_hint">Zašifruje soubor (AES-256). Doporučeno, pokud obsahuje data portfolia.</string>
+    <string name="backup_protect_required">Vždy zapnuto: soubor obsahuje data portfolia.</string>
+
+    <!-- Sicherung ohne Passwort, Wiederherstellen -->
+    <string name="backup_plain_confirm">Uložit bez hesla</string>
+    <string name="backup_plain_confirm_text">Soubor není šifrovaný. Kdo ho získá, může číst:</string>
+    <string name="backup_plain_confirm_title">Uložit bez hesla?</string>
+    <string name="backup_plain_contents_base">Sledovaný seznam s poznámkami a skupinami, alarmy, oblíbené a nastavení</string>
+    <string name="backup_restore_app_lock_kept">Zámek portfolia zůstává zapnutý – nešifrovaná záloha ho nemůže vypnout.</string>
+    <string name="backup_restore_confirm">Obnovení nahradí tvůj seznam (s poznámkami a skupinami), alarmy, oblíbené, portfolio a nastavení zálohou.</string>
+    <plurals name="backup_restore_invalid">
+        <item quantity="one">%d položka zálohy (portfolio nebo alarm) je neplatná a nebude obnovena.</item>
+        <item quantity="few">%d položek zálohy (portfolio nebo alarmy) je neplatných a nebudou obnoveny.</item>
+        <item quantity="many">%d položek zálohy (portfolio nebo alarmy) je neplatných a nebudou obnoveny.</item>
+        <item quantity="other">%d položek zálohy (portfolio nebo alarmy) je neplatných a nebudou obnoveny.</item>
+    </plurals>
+    <string name="backup_restore_newer_version">Tato záloha je z novější verze aplikace – nejdřív aplikaci aktualizuj. Nic se neobnovilo.</string>
+    <string name="backup_restore_unencrypted_warning">Tato záloha není šifrovaná – ověř, že je tvoje. Nastavení se převezmou – kromě změn, které snižují ochranu (Zámek portfolia, Vlastní server pro adresy, Skrýt částky, Portfolio v systémové záloze).</string>
+    <string name="backup_restore_unencrypted_replaces">Bez hesla nelze ověřit, zda soubor někdo nezměnil – nahradí také tvé obchody, upozornění portfolia a sledované adresy.</string>
+    <string name="backup_restored">Obnoveno: %1$s, %2$s.</string>
+    <plurals name="backup_restored_alarms">
+        <item quantity="one">%1$d alarm</item>
+        <item quantity="few">%1$d alarmy</item>
+        <item quantity="many">%1$d alarmů</item>
+        <item quantity="other">%1$d alarmů</item>
+    </plurals>
+    <plurals name="backup_restored_pairs">
+        <item quantity="one">%1$d pár</item>
+        <item quantity="few">%1$d páry</item>
+        <item quantity="many">%1$d párů</item>
+        <item quantity="other">%1$d párů</item>
+    </plurals>
+    <!-- Paare/Alarme über den Grenzen (WatchlistLimits): %1$s/%2$s = backup_restored_pairs/-alarms, %3$s/%4$s = Grenzen -->
+    <string name="backup_restore_over_limits">Nad limity (%3$s párů, %4$s alarmů na pár), nebude obnoveno: %1$s, %2$s.</string>
+    <string name="backup_restored_over_limits">Nad limity (%3$s párů, %4$s alarmů na pár), neobnoveno: %1$s, %2$s.</string>
+
+    <!-- Verschlüsselter Speicher: Schlüssel verloren -->
+    <string name="storage_recovery_message">Tomuto zařízení chybí klíč k šifrovaným datům aplikace, proto se spustila prázdná. Nic nebylo smazáno. Seznam a portfolio získáš zpět obnovením ze souboru zálohy v nastavení v části „%1$s“.</string>
+    <string name="storage_recovery_title">Uložená data nelze odemknout</string>
+
+    <!-- Sicherung mit Passwort (Argon2id, 64 MiB): zu wenig Arbeitsspeicher -->
+    <string name="backup_not_enough_memory">Nedostatek volné paměti k ochraně nebo otevření zálohy heslem. Zavři jiné aplikace a zkus to znovu.</string>
+
+    <!-- Portfolio-Speicher, Sicherung, Steuer-Export, Sperre -->
+    <string name="storage_recovery_restore_action">Obnovit zálohu</string>
+    <string name="storage_recovery_acknowledge">Rozumím</string>
+    <string name="storage_recovery_restored_title">Uložená data jsou opět odemčena</string>
+    <string name="storage_recovery_restored_message">Dřívější klíč tohoto zařízení odložená data znovu otevřel, takže jsou zpět. Co se mezitím uložilo, zůstalo beze změny vedle nich.</string>
+    <string name="settings_reset_notice_title">Nastavení bylo obnoveno</string>
+    <string name="settings_reset_notice">Nastavení se nepodařilo načíst a bylo obnoveno na výchozí hodnoty. Zkontroluj prosím zámek portfolia, interval alarmů a měnu.</string>
+    <string name="backup_restore_interrupted_title">Obnovení bylo přerušeno</string>
+    <string name="backup_restore_interrupted_rolled_back">Aplikace byla ukončena během obnovy zálohy. Předchozí data byla vrácena; ze zálohy se nic nepřevzalo.</string>
+    <string name="backup_restore_interrupted_incomplete">Aplikace byla ukončena během obnovy zálohy a předchozí data se nepodařilo vrátit úplně. Zkontroluj prosím sledované a portfolio, nebo zálohu obnov znovu v Nastavení pod „%1$s“.</string>
+    <string name="backup_not_verified">Soubor zálohy se po uložení nepodařilo ověřit – při zpětném čtení se liší. Ulož prosím zálohu do nového souboru.</string>
+
+    <!-- Hinweis (nur Android): Portfolio-Kopie aus der Systemsicherung auch beim zweiten Versuch unlesbar und gelöscht -->
+    <string name="system_backup_not_imported_title">Portfolio nebylo obnoveno ze systémové zálohy</string>
+    <!-- %1$s = Name des Bereichs «Sichern &amp; Wiederherstellen» in den Einstellungen -->
+    <string name="system_backup_not_imported_message">Kopii portfolia ze systémové zálohy Androidu se nepodařilo přečíst ani na druhý pokus a byla smazána. Pokud máš soubor zálohy, obnov ho v Nastavení pod „%1$s“.</string>
+
+    <!-- Verschlüsselte Datei da, Schlüssel gerade nicht lesbar: Portfolio für diesen Lauf nur im Arbeitsspeicher (EncryptingOpenHelperFactory, OpenPlan.KEEP_FILE_IN_MEMORY); Banner im Portfolio statt portfolio_storage_in_memory -->
+    <string name="portfolio_storage_kept_in_memory">Uložená data teď nelze přečíst, proto se portfolio nezobrazuje a nelze ho měnit. Restartuj aplikaci.</string>
+    <!-- Dasselbe für die Merkliste (Hauptdatenbank): Banner in der Merkliste -->
+    <string name="watchlist_storage_kept_in_memory">Uložená data teď nelze přečíst, proto se seznam nezobrazuje a nelze ho měnit. Restartuj aplikaci.</string>
+    <string name="watchlist_storage_locked">Seznam nelze měnit: uložená data teď nelze přečíst. Restartuj aplikaci.</string>
+    <string name="alarm_save_storage_locked">Alarmy nelze uložit: uložená data teď nelze přečíst. Restartuj aplikaci.</string>
+    <!-- Sichern/Einspielen abgelehnt, solange ein gespeicherter Stand nur leer im Arbeitsspeicher steht (BackupStorageKeptException) -->
+    <string name="backup_storage_kept">Zálohování ani obnovení teď není možné: uložená data nelze přečíst. Restartuj aplikaci a zkus to znovu.</string>
+    <string name="backup_restore_storage_in_memory">Obnovení teď není možné: aplikace nyní nic neukládá (šifrování ještě není aktivní), obnovená data by se po restartu ztratila. Restartuj aplikaci a zkus to znovu.</string>
+    <!-- Einspielen abgelehnt, bevor etwas ersetzt wird: Journal (Sicherheitskopie des bisherigen Stands) nicht geschrieben, Schlüssel gerade nicht verfügbar (BackupJournalUnavailableException, iOS Failure.journalUnavailable) -->
+    <string name="backup_restore_journal_unavailable">Obnovení teď není možné: bezpečnostní kopii tvých současných dat se nepodařilo uložit (klíč momentálně není k dispozici). Nic se nezměnilo. Zkus to později nebo aplikaci restartuj.</string>
+
+    <!-- Portfolio ohne Schlüssel nur im Arbeitsspeicher (EncryptingOpenHelperFactory, Decision.Refused): Banner im Portfolio -->
+    <string name="portfolio_storage_in_memory">Šifrování ještě není aktivní – portfolio se neukládá a změny se po zavření aplikace ztratí. Aplikace to zkusí znovu při příštím spuštění.</string>
+
+    <!-- Schreibweg des Nutzers abgelehnt, solange das gespeicherte Portfolio gesperrt ist (PortfolioStorageLock: Transaktion, Löschen, Adressen, Einstandsposten) -->
+    <string name="portfolio_storage_locked">Uložená data teď nelze přečíst, proto změny nejsou možné. Restartuj aplikaci.</string>
+    <!-- Merkliste ohne Schlüssel nur im Arbeitsspeicher (Android: Decision.Refused, iOS: watchlistSavePending): Dauerhinweis in der Merkliste -->
+    <string name="watchlist_storage_in_memory">Zařízení teď neposkytuje klíč – seznam se neukládá a změny se po zavření aplikace ztratí. Alarmy na pozadí jsou pozastaveny. Aplikace to zkusí znovu při příštím spuštění.</string>
+
+    <!-- Wiederherstellen: Sicherung ohne Passwort wollte den eigenen Bitcoin-Server setzen, ersetzen oder löschen; er blieb (BackupRestorePolicy.addressServerNote KEPT) -->
+    <string name="backup_restore_server_kept">„Vlastní server pro adresy“ nebyl převzat – nešifrovaná záloha ho nemůže změnit.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort ohne eigenen Bitcoin-Server hat den bisherigen entfernt (PUBLIC) -->
+    <string name="backup_restore_server_public">„Vlastní server pro adresy“ byl odebrán jako v záloze – bitcoinové adresy se opět dotazují u veřejných uzlů.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat den bisherigen eigenen Bitcoin-Server ersetzt (CHANGED) -->
+    <string name="backup_restore_server_changed">„Vlastní server pro adresy“ byl nahrazen serverem ze zálohy: %1$s – bitcoinové adresy se nyní dotazují tam.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat einen eigenen Bitcoin-Server gesetzt, wo keiner war (SET); %1$s = Hostname -->
+    <string name="backup_restore_server_set">„Vlastní server pro adresy“ byl nastaven ze zálohy: %1$s – bitcoinové adresy se nyní dotazují tam.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Portfolio in Systemsicherung» eingeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_system_backup_on">„Portfolio v systémové záloze“ bylo zapnuto zálohou.</string>
+    <!-- Wiederherstellen: Sicherung mit Passwort hat «Beträge verbergen» ausgeschaltet (BackupRestorePolicy.loweredProtection) -->
+    <string name="backup_restore_amounts_shown">„Skrýt částky“ bylo vypnuto zálohou.</string>
+    <string name="backup_restore_storage_unavailable">Obnovení teď není možné: úložiště aplikace není dostupné. Restartuj aplikaci a zkus to znovu. Tvoje dosavadní data zůstala beze změny.</string>
+    <string name="backup_restore_app_lock_off">Zámek portfolia byl vypnut zálohou.</string>
+    <string name="backup_save_failed">Zálohu se nepodařilo uložit.</string>
+</resources>

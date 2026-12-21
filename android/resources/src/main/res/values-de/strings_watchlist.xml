@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Merkliste: leere Ansicht, Statuszeile, Frische -->
+    <string name="watchlist_all_fresh">Aktuell · %1$s</string>
+    <string name="watchlist_empty_title">Noch keine Paare</string>
+    <plurals name="watchlist_failed_count">
+        <item quantity="one">%1$d von %2$d ohne Kurs</item>
+        <item quantity="other">%1$d von %2$d ohne Kurs</item>
+    </plurals>
+    <string name="watchlist_live_a11y">Live-Kurse aktiv</string>
+    <string name="watchlist_offline_since">Keine Verbindung · Stand %1$s</string>
+    <string name="watchlist_pull_to_refresh">Zum Aktualisieren nach unten ziehen</string>
+    <string name="watchlist_refresh_report">Letzte Aktualisierung</string>
+    <string name="watchlist_symbols_legend">Symbole erklärt</string>
+    <string name="watchlist_symbols_legend_alarms">Aktive Alarme mit Anzahl</string>
+    <string name="watchlist_symbols_legend_warning">Kurs veraltet oder Börse nicht erreichbar</string>
+    <string name="watchlist_refresh_report_empty">Noch keine Aufschlüsselung – es gab noch keinen vollständigen Abruf. Tippe auf Aktualisieren und warte, bis der Kreis stoppt.</string>
+    <plurals name="watchlist_stale_count">
+        <item quantity="one">%1$d von %2$d veraltet</item>
+        <item quantity="other">%1$d von %2$d veraltet</item>
+    </plurals>
+    <string name="watchlist_status_all_disabled">Alle Paare hier sind deaktiviert</string>
+    <string name="watchlist_status_exchange_prices">Kurse der gewählten Börsen · %1$s</string>
+    <string name="watchlist_status_exchange_prices_short">Börsenkurse · %1$s</string>
+    <string name="watchlist_status_group_empty">Keine Paare in dieser Gruppe</string>
+    <string name="watchlist_status_none_traded">Hier keine gehandelten Paare</string>
+    <string name="watchlist_updated">Aktualisiert: %1$s</string>
+
+    <!-- Merkliste: Puls-Zeile (Paare im Plus/Minus, ohne 24-h-Wert) -->
+    <string name="watchlist_pulse_avg">Ø %1$s</string>
+    <plurals name="watchlist_pulse_down">
+        <item quantity="one">%1$d fällt</item>
+        <item quantity="other">%1$d fallen</item>
+    </plurals>
+    <!-- Paare mit Kurs, aber ohne 24-h-Wert («· 510 ohne 24h-Wert») -->
+    <plurals name="watchlist_pulse_missing">
+        <item quantity="one">%1$d ohne 24h-Wert</item>
+        <item quantity="other">%1$d ohne 24h-Wert</item>
+    </plurals>
+    <plurals name="watchlist_pulse_missing_day">
+        <item quantity="one">%1$d ohne Wert heute</item>
+        <item quantity="other">%1$d ohne Wert heute</item>
+    </plurals>
+    <plurals name="watchlist_pulse_up">
+        <item quantity="one">%1$d steigt</item>
+        <item quantity="other">%1$d steigen</item>
+    </plurals>
+
+    <!-- Merkliste: Zeile eines Paars -->
+    <string name="watchlist_row_disabled">%1$s · deaktiviert</string>
+    <string name="watchlist_row_outdated">%1$s · veraltet</string>
+    <string name="watchlist_row_outdated_age">veraltet · %1$s</string>
+    <string name="watchlist_row_price_unchanged_since">Kurs unverändert seit %1$s</string>
+    <string name="watchlist_row_unreachable">%1$s · %2$s nicht erreichbar</string>
+
+    <!-- Merkliste: Suche, Sprungknopf, Sortieren nach Spalte -->
+    <string name="watchlist_jump_end">Zum Ende</string>
+    <string name="watchlist_jump_start">Zum Anfang</string>
+    <string name="watchlist_search_close">Suche schliessen</string>
+    <string name="watchlist_search_empty">Keine Treffer für «%1$s»</string>
+    <string name="watchlist_search_hint">Paar, Name oder Börse suchen</string>
+    <string name="watchlist_search_open">Suchen</string>
+    <string name="watchlist_sort_ascending">aufsteigend</string>
+    <string name="watchlist_sort_descending">absteigend</string>
+    <string name="watchlist_sort_hint">Paar halten und ziehen oder den Griff benutzen. Favoriten bleiben oben.</string>
+    <string name="watchlist_sort_name">Name</string>
+    <string name="watchlist_sort_own">Eigene Reihenfolge</string>
+    <string name="watchlist_sort_price">Kurs</string>
+
+    <!-- Merkliste: Mehrfachauswahl, Ansichten, Entfernen -->
+    <string name="watchlist_clear">Merkliste leeren</string>
+    <string name="watchlist_clear_confirm">Alle Paare aus der Merkliste entfernen? Die Alarme der Paare werden ebenfalls gelöscht.</string>
+    <plurals name="watchlist_disabled_count">
+        <item quantity="one">%1$d deaktiviert</item>
+        <item quantity="other">%1$d deaktiviert</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_action">Entfernen</string>
+    <plurals name="watchlist_remove_not_traded_confirm">
+        <item quantity="one">%1$d Paar entfernen, das an seiner Börse nicht mehr gehandelt wird? Die Alarme des Paars werden ebenfalls gelöscht.</item>
+        <item quantity="other">%1$d Paare entfernen, die an ihrer Börse nicht mehr gehandelt werden? Die Alarme dieser Paare werden ebenfalls gelöscht.</item>
+    </plurals>
+    <string name="watchlist_remove_not_traded_menu">Nicht gehandelte Paare entfernen (%1$d)</string>
+    <string name="watchlist_remove_not_traded_title">Nicht gehandelte Paare entfernen</string>
+    <string name="watchlist_removed">%1$s entfernt</string>
+    <plurals name="watchlist_removed_count">
+        <item quantity="one">%1$d Paar entfernt</item>
+        <item quantity="other">%1$d Paare entfernt</item>
+    </plurals>
+    <plurals name="watchlist_removed_not_traded">
+        <item quantity="one">%1$d nicht gehandeltes Paar entfernt</item>
+        <item quantity="other">%1$d nicht gehandelte Paare entfernt</item>
+    </plurals>
+    <string name="watchlist_select">Auswählen</string>
+    <string name="watchlist_select_all">Alle auswählen</string>
+    <plurals name="watchlist_selected_count">
+        <item quantity="one">%1$d ausgewählt</item>
+        <item quantity="other">%1$d ausgewählt</item>
+    </plurals>
+    <string name="watchlist_show_all">Alle zeigen</string>
+    <string name="watchlist_show_only_disabled">Nur deaktivierte zeigen</string>
+    <string name="watchlist_show_only_stale">Nur veraltete zeigen</string>
+
+    <!-- Merkliste: weitere Texte (Gruppen, Alarme, Mitteilung, Sprachausgabe) -->
+    <plurals name="watchlist_alarms_count">
+        <item quantity="one">Alarm (%1$d)</item>
+        <item quantity="other">Alarme (%1$d)</item>
+    </plurals>
+    <string name="watchlist_favorites_empty_hint">Noch keine Favoriten. Ein Paar nach rechts wischen oder das Paar öffnen und auf «Favorit» tippen.</string>
+    <string name="watchlist_group_empty_hint">Lange auf eine Gruppe drücken, um ihre Paare zu wählen.</string>
+    <!-- Hinweis in der leeren Chip-Zeile (noch keine Gruppen, Favoriten o. Ä.) -->
+    <string name="watchlist_groups_empty_hint">Hier erscheinen deine Gruppen</string>
+    <string name="watchlist_notification">Kursbenachrichtigung</string>
+    <string name="watchlist_tts">Kurs vorlesen</string>
+    <string name="watchlist_tts_speech_on">Die Sprachausgabe ist an. Ändern kannst du das unter Einstellungen › Alarme › Sprachausgabe.</string>
+
+    <!-- Paar in der Merkliste: Aktionen, Bearbeiten, Deaktivieren, Vorschau -->
+    <string name="watch_action_add_widget">Als Widget hinzufügen</string>
+    <string name="watch_action_alarm">Alarm</string>
+    <string name="watch_action_favorite">Favorit</string>
+    <string name="watch_action_why">Was bewegt sich mit?</string>
+    <string name="watch_action_change_exchange">Börse wechseln</string>
+    <string name="watch_action_why_short">Was bewegt sich mit?</string>
+    <string name="watch_change_mark">Mark</string>
+    <string name="watch_disable">Deaktivieren</string>
+    <string name="watch_disable_hint">Keine Abfragen, keine Benachrichtigungen</string>
+    <string name="watch_disabled">Deaktiviert</string>
+    <string name="watch_disabled_banner">%1$s deaktiviert</string>
+    <!-- Einzeiliger Hinweis, wenn ein anderes Paar gewählt ist und es Alarme gibt -->
+    <string name="watch_edit_alarms_warning">Alarme bleiben bestehen – Schwellen prüfen</string>
+    <!-- Titel des Formulars und Screenreader-Name des Stifts neben dem Paar -->
+    <string name="watch_edit_title">Paar bearbeiten</string>
+    <string name="watch_enable">Aktivieren</string>
+    <string name="watch_enable_hint">Kurse und Benachrichtigungen wieder an</string>
+    <string name="watch_enabled_banner">%1$s aktiviert</string>
+    <string name="watch_error_offline">Keine Verbindung</string>
+    <string name="watch_gesture_hint_short">Lange drücken wählt aus · links wischen löscht · rechts wischen = Favorit</string>
+    <string name="watch_hint_tap_why">Tippe auf eine Zeile für Alarm und «Was bewegt sich mit?»</string>
+    <string name="watch_not_traded">Wird an der Börse nicht mehr gehandelt</string>
+    <!-- Aktionsblatt als Vorschau (Paar nicht in der Merkliste), neben dem Börsennamen -->
+    <string name="watch_preview_not_watched">Nicht in der Merkliste</string>
+    <string name="watch_price_mid">Mittelkurs (sonst Mark)</string>
+    <string name="watch_row_source_both">Änderung &amp; Chart: %1$s</string>
+    <string name="watch_row_source_change">Änderung: %1$s</string>
+    <string name="watch_row_source_chart">Chart: %1$s</string>
+
+    <!-- Meldung nach dem Hinzufügen (ein Paar / mehrere Paare) -->
+    <string name="pair_added_watching">%1$s ist jetzt in deiner Merkliste</string>
+    <!-- Ein Paar: pair_added_watching -->
+    <string name="pairs_added_watching">%1$s sind jetzt in deiner Merkliste</string>
+
+    <!-- Favoriten -->
+    <string name="favorite_add">Zu Favoriten hinzufügen</string>
+    <string name="favorite_added">%1$s zu den Favoriten hinzugefügt</string>
+    <string name="favorite_remove">Aus Favoriten entfernen</string>
+    <string name="favorite_removed">%1$s aus den Favoriten entfernt</string>
+    <string name="hint_favorites_list">Tipp: Zeile nach rechts wischen = Favorit – Favoriten stehen oben.</string>
+
+    <!-- Gruppen und Chips der Merkliste -->
+    <string name="group_add">Neue Gruppe</string>
+    <string name="group_all">Alle</string>
+    <!-- Alpha-Tokens: Chip «α», Art vor der Glocke, «inkl. Alpha-Tokens» -->
+    <string name="group_alpha">Alpha-Tokens</string>
+    <string name="group_delete">Gruppe löschen</string>
+    <string name="group_delete_confirm">Die Paare bleiben in der Merkliste.</string>
+    <string name="group_done">Fertig</string>
+    <string name="group_edit_title">Gruppe bearbeiten</string>
+    <!-- Chip «FAV» (Beschriftung «FAV» in allen Sprachen gleich; group_favorites wird vorgelesen) -->
+    <string name="group_favorites">Favoriten</string>
+    <string name="group_in_other">in %1$s</string>
+    <string name="group_name">Name der Gruppe</string>
+    <string name="group_new">Neue Gruppe…</string>
+    <string name="group_next">Weiter</string>
+    <string name="group_none">Keine Gruppe</string>
+    <string name="group_rename">Umbenennen</string>
+    <string name="group_search_hint">Paar, Name oder Börse suchen</string>
+    <string name="group_target">In Gruppe</string>
+    <string name="group_title">Gruppe</string>
+    <!-- Gruppen-Chip «Token» (alle Paare ausser der Gruppe «TradFi»), Screenreader und Widget-Einrichtung -->
+    <string name="group_tokens">Token</string>
+    <string name="group_value">Gruppe: %1$s</string>
+
+    <!-- Notiz zum Paar -->
+    <string name="note_add">Notiz hinzufügen</string>
+    <string name="note_edit">Notiz bearbeiten</string>
+    <string name="note_hint">z. B. Einstieg bei 0.42, Ziel 0.60</string>
+    <string name="note_remove">Entfernen</string>
+    <string name="note_title">Notiz</string>
+
+    <!-- Reihenfolge ändern (Sortiermodus, Screenreader-Aktionen) -->
+    <string name="sort_drag_handle">Zum Verschieben ziehen</string>
+    <string name="sort_move_bottom">Ganz nach unten</string>
+    <string name="sort_move_down">Nach unten</string>
+    <string name="sort_move_top">Ganz nach oben</string>
+    <string name="sort_move_up">Nach oben</string>
+
+    <string name="watchlist_first_alarm_title">Ersten Alarm setzen</string>
+    <string name="watchlist_first_alarm_text">Lass dich benachrichtigen, wenn ein Kurs deine Marke erreicht – bei geschlossener App prüft Android unregelmässig.</string>
+
+    <!-- Aktionsblatt: Kurs ist der Mark-Preis, weil kein Mittelkurs kam (Hyperliquid bei dünnem Orderbuch); Alarme lösen darauf nicht aus -->
+    <string name="watch_price_mark_fallback">Mark-Preis (kein Mittelkurs)</string>
+    <!-- Aktionsblatt: Kurs ist der Schluss der jüngsten Stundenkerze (WOO X Spot, kein Ticker) -->
+    <string name="watch_price_hourly">Stundenkurs</string>
+    <!-- Karte über der Merkliste; %1$s = Paar, dessen Alarme sie öffnet, z. B. «BTC/USDT» -->
+    <string name="watchlist_first_alarm_title_pair">Ersten Alarm setzen – %1$s</string>
+
+    <!-- Merkliste: «Aktualisieren» während der 15-s-Sperre mit Countdown (RefreshDebounce.remainingSeconds) -->
+    <string name="watchlist_refresh_countdown">Aktualisieren (%1$d)</string>
+
+    <!-- Zeile der Merkliste: Börse pausiert (zu viele Anfragen / Zeitüberschreitungen) bis zu einer Uhrzeit, ersetzt die Zeitzeile, z. B. «Binance · pausiert bis 19:45» -->
+    <string name="watchlist_row_exchange_paused">%1$s · pausiert bis %2$s</string>
+
+    <string name="watchlist_refresh_just_done">Gerade aktualisiert · vor %1$d s</string>
+
+    <!-- Merklisten-Zeile: Abruf frisch, letzter Handel laut Börse älter als 2 h (Regel der Alarmsperre); %1$s = Alter, z. B. «vor 3 Std.» -->
+    <string name="watchlist_row_last_trade_age">letzter Handel %1$s</string>
+
+    <string name="change_candle_source_hint">Aus %1$s-Kerzen berechnet – die Börse liefert diesen Wert nicht selbst.</string>
+    <string name="change_candle_source_action">Quelle der Veränderung zeigen</string>
+
+    <string name="watchlist_sort_by_coin">Nach Coin ordnen</string>
+    <string name="watchlist_sort_by_exchange">Nach Börse ordnen</string>
+    <string name="watchlist_limit_reached">Deine Merkliste kann höchstens %1$s Paare enthalten.</string>
+    <string name="watch_price_reference">Referenzkurs, täglich</string>
+    <string name="watch_price_reference_weekly">Referenzkurs, wöchentlich</string>
+    <string name="watch_price_daily">täglich</string>
+    <string name="watch_price_weekly">wöchentlich</string>
+    <string name="watchlist_compare">Vergleichen</string>
+    <string name="watchlist_compare_hint">Zum Vergleichen 2 bis 4 Paare markieren.</string>
+    <string name="compare_title">Vergleich</string>
+    <string name="compare_basis">Linien zeigen die Änderung in Prozent seit Beginn des Zeitraums.</string>
+    <string name="compare_from_high">zum 30-T-Hoch</string>
+
+    <!-- Merkliste: «Rückgängig» nach dem Löschen – so viele Paare passten nicht mehr (Obergrenze) -->
+    <plurals name="watchlist_undo_full">
+        <item quantity="one">%1$d Paar nicht zurückgeholt – Merkliste voll</item>
+        <item quantity="other">%1$d Paare nicht zurückgeholt – Merkliste voll</item>
+    </plurals>
+
+    <!-- Merkliste nur im Arbeitsspeicher ohne gespeicherten Stand (kein Schlüssel oder unverschlüsselte Kopie): Frage vor der ersten Änderung je App-Lauf (WatchlistNotSavedGate) – nennt Gegenstand (Merkliste samt Alarmen) und dass auch weitere Änderungen verloren gehen; ohne Grund (passt so auch zur unverschlüsselten Kopie) -->
+    <string name="watchlist_not_saved_confirm_message">Die Merkliste samt Alarmen wird gerade nicht gespeichert. Diese und weitere Änderungen gehen beim Schliessen der App verloren. Trotzdem ändern?</string>
+    <!-- Knopf der Frage oben: Änderung trotzdem ausführen (danach in diesem Lauf nicht mehr fragen); daneben «Abbrechen» (action_cancel) -->
+    <string name="watchlist_not_saved_confirm_action">Trotzdem ändern</string>
+    <!-- Fusszeile am Ende der Merkliste (nach der letzten Zeile, scrollt mit): Anzahl Paare, wenn die Ansicht alle Paare zeigt -->
+    <plurals name="watchlist_footer_count">
+        <item quantity="one">%1$d Paar</item>
+        <item quantity="other">%1$d Paare</item>
+    </plurals>
+    <!-- Wie oben, wenn eine Gruppe, ein Filter, ⚡ oder die Suche Paare ausblendet: %2$d gezeigt von %1$d auf der Merkliste; Plural nach der Gesamtzahl %1$d -->
+    <plurals name="watchlist_footer_of">
+        <item quantity="one">%2$d von %1$d Paar</item>
+        <item quantity="other">%2$d von %1$d Paaren</item>
+    </plurals>
+    <!-- Nahe der Obergrenze der Merkliste, hinter « · »: so viele Paare passen noch dazu -->
+    <plurals name="watchlist_footer_remaining">
+        <item quantity="one">noch %1$d frei</item>
+        <item quantity="other">noch %1$d frei</item>
+    </plurals>
+    <!-- Statt der freien Plätze, wenn die Merkliste die Obergrenze erreicht hat (hinter « · ») -->
+    <string name="watchlist_footer_full">Merkliste voll</string>
+    <!-- Unter dem Kopf der Merkliste, solange nach der Installation bzw. nach dem Leeren des Zwischenspeichers Logos laden -->
+    <string name="watchlist_logos_loading">Logos werden geladen …</string>
+    <!-- Derselbe Hinweis mit Fortschritt, sobald bekannt ist, wie viele Logos laden; %1$s = Prozent in der Schreibweise der Sprache («40 %») -->
+    <string name="watchlist_logos_loading_percent">Logos werden geladen · %1$s</string>
+    <!-- Nach dem ersten Laden: Coins der Merkliste ohne Logo (Initialen); Zeile an der Stelle von watchlist_logos_loading und Titel der Liste -->
+    <plurals name="watchlist_missing_logos">
+        <item quantity="one">%1$d Coin ohne Logo</item>
+        <item quantity="other">%1$d Coins ohne Logo</item>
+    </plurals>
+    <!-- Bedienhilfe des ✕ an dieser Zeile -->
+    <string name="watchlist_missing_logos_dismiss">Hinweis schliessen</string>
+    <!-- Eine Zeile Erklärung in der Liste der Coins ohne Logo -->
+    <string name="watchlist_missing_logos_explain">Für diese Coins ist kein Logo verfügbar. Die App zeigt die Anfangsbuchstaben.</string>
+    <string name="watchlist_missing_logos_pending">noch nicht geladen</string>
+    <string name="watchlist_missing_logos_explain_pending">Logos mit «noch nicht geladen» kommen mit dem nächsten Abgleich, manche nur im WLAN. Für die übrigen Coins ist kein Logo verfügbar. Die App zeigt die Anfangsbuchstaben.</string>
+    <string name="exchange_retiring_notice">%1$s liefert ab %2$s keine öffentlichen Kurse mehr. Wähle für diese Coins eine andere Börse.</string>
+    <string name="exchange_retiring_reason">%1$s liefert ab %2$s keine Kurse mehr</string>
+    <string name="exchange_retired_since">%1$s liefert seit %2$s keine Kurse mehr</string>
+    <string name="exchange_retired_alarms">%1$s liefert seit %2$s keine Kurse mehr – Alarme dieses Paars prüfen nichts mehr</string>
+    <string name="exchange_retired_short">%1$s liefert keine Kurse mehr</string>
+    <string name="exchange_retired_notice">%1$s liefert seit %2$s keine öffentlichen Kurse mehr. Wähle für diese Coins eine andere Börse.</string>
+</resources>

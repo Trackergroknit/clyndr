@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Einstellungen: Aufbau (Gruppen, Zeilen, Abschnitte, Suche, Kurzwerte) -->
+    <string name="settings_custom_value">Outro</string>
+    <string name="settings_group_general">Geral</string>
+    <string name="settings_group_more">Mais</string>
+    <string name="settings_minutes">%1$d min</string>
+    <string name="settings_row_about">Sobre a app</string>
+    <string name="settings_row_alarms">Alarmes</string>
+    <string name="settings_row_currency">Moeda</string>
+    <string name="settings_row_dated_futures">Futuros com vencimento</string>
+    <string name="settings_row_updates">Atualização de cotações</string>
+    <string name="settings_row_watchlist">Lista</string>
+    <string name="settings_search_hint">Pesquisar nas definições</string>
+    <string name="settings_seconds">%1$d s</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_section_appearance">Aparência</string>
+    <string name="settings_section_developer">Programador</string>
+    <string name="settings_section_language">Idioma</string>
+    <!-- Kurzwert «eingeschaltet» (Gegenstück zu option_off) -->
+    <string name="settings_summary_on">Sim</string>
+    <string name="settings_title">Definições</string>
+
+    <!-- Einstellungen › Alarme (Ton, Signal, Ruhezeit, App-Symbol, exakte Prüfungen) -->
+    <string name="settings_alarm_cooldown">Pausa antes de um alarme voltar a disparar</string>
+    <!-- Ton/Vibration der Kursalarme, je Signal ein Mitteilungskanal -->
+    <string name="settings_alarm_signal">Sinal do alarme</string>
+    <string name="settings_alarm_signal_open_system">Ajustar nas definições do sistema</string>
+    <string name="settings_alarm_signal_system_hint">Segue as definições de notificações do telemóvel.</string>
+    <string name="settings_alarm_sound">Som do alarme</string>
+    <string name="settings_alarm_sound_custom">Som personalizado</string>
+    <string name="settings_alarm_sound_default">Som predefinido</string>
+    <string name="settings_alarm_sound_error">Não foi possível usar o som.</string>
+    <string name="settings_alarm_sound_file">Ficheiro de áudio próprio…</string>
+    <string name="settings_alarm_sound_reset">Usar som predefinido</string>
+    <string name="settings_alarm_sound_system">Escolher som do sistema…</string>
+    <!-- Zahl am App-Symbol (iOS: Kennzeichen-Zähler, Android: Startbildschirm entscheidet) -->
+    <string name="settings_app_badge">Número no ícone da app</string>
+    <string name="settings_app_badge_hint">Conta as notificações de alarme abertas. O ecrã inicial decide se aparece um número ou um ponto (p. ex. Samsung: «Com número»).</string>
+    <string name="settings_exact_checks">Verificação pontual</string>
+    <string name="settings_exact_checks_grant">Permitir «Alarmes e lembretes»</string>
+    <plurals name="settings_exact_checks_hint">
+        <item quantity="one">O Android verifica aproximadamente a cada %d minutos, mesmo com o dispositivo inativo. Gasta um pouco mais de bateria.</item>
+        <item quantity="many">O Android verifica aproximadamente a cada %d minutos, mesmo com o dispositivo inativo. Gasta um pouco mais de bateria.</item>
+        <item quantity="other">O Android verifica aproximadamente a cada %d minutos, mesmo com o dispositivo inativo. Gasta um pouco mais de bateria.</item>
+    </plurals>
+    <string name="settings_exact_checks_nothing">Sem pares ativos – nada a verificar.</string>
+    <string name="settings_exact_checks_permission_missing">Falta a permissão – com o dispositivo em repouso, o Android verifica de forma irregular, por vezes só após horas.</string>
+    <string name="settings_notification_change">Notificar só se o preço mudar</string>
+    <string name="settings_notification_change_always">Sempre</string>
+    <string name="settings_percent_invalid">Introduz um valor de 0 a 100.</string>
+    <string name="settings_notification_change_hint">Só aparece uma notificação quando o preço variou pelo menos este valor desde a última. Nada é mostrado enquanto faltarem dados. Os alarmes não são afetados.</string>
+    <string name="settings_ongoing_notifications">Não podem ser dispensadas</string>
+    <string name="settings_ongoing_notifications_hint">Mantém as notificações de preço fixas.</string>
+    <string name="settings_watch_notifications">Mostrar no relógio</string>
+    <string name="settings_watch_notifications_hint">Os alertas vibram no relógio; as notificações de preço e de mercado aparecem em silêncio. Se o relógio estiver fora de alcance, o telemóvel reencaminha-as como de costume. Requer o Crypto Checker no relógio – abre-o lá uma vez e permite as notificações.</string>
+    <string name="settings_price_notifications">Notificações de preço</string>
+    <string name="settings_price_notifications_hint">Mostra o preço atual dos pares ativados na barra de estado.</string>
+    <string name="settings_price_pairs">Pares</string>
+    <string name="settings_price_pairs_all_off">Todos desativados</string>
+    <string name="settings_price_pairs_all_on">Todos ativados</string>
+    <string name="settings_price_pairs_count">%1$d de %2$d</string>
+    <string name="settings_price_pairs_empty">Ainda não há pares na lista de observação.</string>
+    <string name="settings_price_pairs_hint">Escolhe os pares cujo preço aparece na barra de notificações.</string>
+    <string name="settings_quiet_hours">Horas de silêncio</string>
+    <string name="settings_quiet_hours_from">De</string>
+    <string name="settings_quiet_hours_hint">Entre %1$s e %2$s, os alarmes esperam até ao fim das horas de silêncio e depois tocam com som, se a condição ainda se verificar. Os outros avisos chegam em silêncio, sem voz.</string>
+    <string name="settings_quiet_hours_to">Até</string>
+
+    <!-- Einstellungen › Kurs-Aktualisierung (Hintergrund, Akku, Live, Prüfprotokoll) -->
+    <string name="settings_background_interval">Intervalo</string>
+    <string name="settings_background_updates">Atualização em segundo plano</string>
+    <string name="settings_battery_hint">Restrito significa que o Android pode adiar as atualizações em segundo plano por horas.</string>
+    <string name="settings_battery_ok">Uso da bateria: sem restrições</string>
+    <string name="settings_battery_restricted">Uso da bateria: restrito</string>
+    <string name="settings_check_runs_empty">Ainda não há verificações registadas.</string>
+    <string name="settings_check_runs_honest_android">O Android decide quando verificar – aqui vês quando aconteceu realmente.</string>
+    <string name="settings_check_runs_honest_ios">O iOS decide quando verificar – aqui vês quando aconteceu realmente.</string>
+    <string name="settings_check_runs_title">Verificações recentes</string>
+    <string name="settings_http_log">Mostrar registo HTTP</string>
+    <string name="settings_http_log_hint">Mostra no fundo da página «Adicionar par» os pedidos às exchanges – para diagnóstico.</string>
+    <string name="settings_retirement_preview">Antecipar a data de encerramento</string>
+    <string name="settings_retirement_preview_hint">Move apenas o relógio da regra de encerramento, não o do dispositivo.</string>
+    <string name="settings_live_service">Atualizar com frequência</string>
+    <string name="settings_live_websocket">Cotações ao vivo</string>
+
+    <!-- Einstellungen › Merkliste (Namen, Sparkline, Aktivität) -->
+    <string name="settings_activity_alerts">Em destaque: avisar</string>
+    <string name="settings_activity_alerts_hint">No máximo uma vez por hora por par: movimentos de preço invulgares, picos de volume e extremos nos futuros (dados da Binance).</string>
+    <string name="settings_activity_sensitivity">Sensibilidade</string>
+    <string name="settings_activity_sensitivity_hint">Com que facilidade uma moeda é considerada invulgar – igual para o cartão da lista e as notificações. Com «Menos», o cartão mostra apenas as 3 mais fortes.</string>
+    <string name="settings_watchlist_activity_card">Em destaque: mostrar na lista</string>
+    <string name="settings_watchlist_activity_card_hint">Mostra o chip ⚡ junto aos grupos: toca para ver só os pares em que algo está a acontecer agora. Os alertas definem-se em Avisos de mercado.</string>
+    <string name="settings_watchlist_names">Mostrar nomes</string>
+    <string name="settings_watchlist_names_hint">Nome por baixo do par, p. ex. Bitcoin ou NVIDIA. Vem com as listas de logótipos, carregado uma vez para todas as moedas.</string>
+    <string name="settings_watchlist_sparkline">Minigráfico na lista</string>
+    <string name="settings_watchlist_sparkline_hint">Tendência de 24 horas junto ao preço</string>
+    <string name="settings_watchlist_value_names">Nomes</string>
+    <string name="settings_watchlist_value_price_only">Só preço</string>
+    <string name="settings_watchlist_value_sparkline">Minigráfico</string>
+
+    <!-- Einstellungen › Token & TradFi -->
+    <string name="settings_asset_scope_alpha">Incl. tokens Alpha (α)</string>
+    <string name="settings_asset_scope_alpha_hint">Tokens Alpha: projetos iniciais, quase sempre pequenos, da lista Binance Alpha – muitas vezes pouco negociados e muito voláteis.</string>
+    <string name="settings_asset_scope_alpha_tradfi_hint">Faz parte dos tokens. Bloqueado com «Só TradFi»; os tokens Alpha já na lista mantêm-se.</string>
+    <string name="settings_asset_scope_both">Tokens e TradFi</string>
+    <string name="settings_asset_scope_both_hint">Tudo – cripto e TradFi</string>
+    <string name="settings_asset_scope_hint">Define que pares a seleção e a pesquisa mostram ao adicionar. Os pares que já estão na lista ficam sempre.</string>
+    <string name="settings_asset_scope_title">Tokens &amp; TradFi</string>
+    <string name="settings_asset_scope_tokens">Só tokens</string>
+    <string name="settings_asset_scope_tokens_hint">Cripto: spot e perpétuos</string>
+    <string name="settings_asset_scope_tradfi">Só TradFi</string>
+    <string name="settings_asset_scope_tradfi_hint">Futuros sobre ações, matérias-primas, divisas – contratos, não tokens</string>
+    <string name="settings_rolling_futures">Incl. futuros trimestrais &amp; com vencimento</string>
+    <string name="settings_rolling_futures_hint">Desligado: os futuros com vencimento ausentes da lista da exchange são marcados como «já não é negociado» em vez de serem verificados um a um. Poupa tempo em cada atualização.</string>
+    <string name="settings_rolling_futures_qtly">Incl. futuros trimestrais &amp; com vencimento (QTLY)</string>
+    <string name="settings_rolling_futures_tradfi_hint">Faz parte dos tokens. Bloqueado com «Só TradFi»; continua a aplicar-se aos futuros com vencimento já na lista.</string>
+    <string name="settings_tradfi_futures">Ações, matérias-primas e divisas (TradFi)</string>
+    <string name="settings_tradfi_futures_hint">Ao escolher um par, mostra também futuros sobre ações, ouro e outras matérias-primas, divisas e empresas antes da entrada em bolsa. São contratos, não tokens.</string>
+
+    <!-- Einstellungen › Darstellung (Theme, Akzent, Kontrast, Kursfarben, Coin-Logos, Sprache) -->
+    <string name="settings_accent">Cor de destaque</string>
+    <string name="settings_accent_hint">Cor da app, dos widgets e do ícone da app. Alguns ecrãs principais removem o ícone na troca – adiciona-o de novo. Nas notificações o ícone continua laranja.</string>
+    <!-- Schalter für App, Portfolio und Widgets. Kurzwert «Portfolio»/«Widgets» = portfolio_title/settings_widgets, «Aus» = option_off -->
+    <string name="settings_coin_logos">Logótipos das moedas</string>
+    <string name="settings_coin_logos_app">Na app</string>
+    <string name="settings_coin_logos_app_hint">Lista, par aberto e cartões do mercado</string>
+    <string name="settings_coin_logos_footer">Os logótipos vêm do CoinGecko e, para o que o CoinGecko não inclui (p. ex. ouro, prata, ações), da Binance. A app transfere todos os logótipos de uma só vez e guarda-os neste dispositivo, por isso nenhum dos dois sabe que moedas segues. Moedas sem logótipo mostram as iniciais. Os favoritos têm uma pequena estrela no logótipo. Onde um interruptor está desativado, não aparecem logótipos nem iniciais; com tudo desativado, nada é carregado.</string>
+    <string name="settings_coin_logos_portfolio">No portfólio</string>
+    <string name="settings_coin_logos_portfolio_hint">Posições, detalhes e análises</string>
+    <string name="settings_coin_logos_value_app">App</string>
+    <string name="settings_coin_logos_widgets">Nos widgets</string>
+    <string name="settings_coin_logos_widgets_hint">Widgets de lista e de uma moeda</string>
+    <string name="settings_high_contrast">Alto contraste</string>
+    <string name="settings_high_contrast_hint">Cores de preço mais fortes e textos secundários mais escuros. Também ativo quando o sistema pede mais contraste.</string>
+    <string name="settings_language_choose">Escolher idioma</string>
+    <string name="settings_language_system">Idioma do sistema</string>
+    <string name="settings_price_colors">Cores dos preços</string>
+    <string name="settings_price_colors_hint">Azul / laranja é fácil de distinguir com qualquer deficiência na visão das cores (vermelho-verde e azul-amarelo). A direção também é sempre indicada com + / −.</string>
+    <string name="settings_theme_mode">Claro / Escuro</string>
+    <string name="settings_widgets">Widgets</string>
+
+    <!-- Einstellungen › %-Änderung -->
+    <!-- Einstellungszeile und Seitentitel «%-Änderung»; %1$s ist das Prozentzeichen «%» -->
+    <string name="settings_change_basis">Variação em %1$s e fuso do gráfico</string>
+    <string name="settings_change_basis_hint_1">O fuso horário escolhido define a partir de quando conta a variação percentual (lista de acompanhamento, linha de pulso, par aberto, widgets) e as horas mostradas nos gráficos.</string>
+    <string name="settings_change_basis_hint_2">«%1$s» compara com o preço de há exatamente 24 horas. «00:00» compara com o preço de abertura à meia-noite nesse fuso horário.</string>
+    <string name="settings_change_basis_hint_3">Os alarmes não são afetados.</string>
+    <string name="settings_change_basis_hint_since_last">«%1$s» compara com o preço da atualização anterior. Com preços em direto, mantém-se perto de 0%%.</string>
+
+    <!-- Einstellungen › Portfolio (Währung, Kostenmethode, Sperre, Systemsicherung) -->
+    <string name="settings_conversion_currency">Moeda de conversão</string>
+    <string name="settings_conversion_currency_hint">Também usada para o portfólio, alarmes na tua moeda, o cartão Mercado cripto e o widget Portfólio.</string>
+    <string name="settings_cost_method">Método do custo de aquisição</string>
+    <string name="settings_cost_method_average">Média (Ø)</string>
+    <string name="settings_cost_method_average_hint">As vendas são avaliadas ao preço médio ponderado de compra.</string>
+    <string name="settings_cost_method_fifo">FIFO (predefinido)</string>
+    <string name="settings_cost_method_fifo_hint">As moedas mais antigas são vendidas primeiro, em todas as corretoras e carteiras.</string>
+    <string name="settings_cost_method_fifo_wallet">FIFO por carteira/corretora</string>
+    <string name="settings_cost_method_fifo_wallet_hint">Primeiro as moedas mais antigas em cada corretora ou carteira; as transferências movem os lotes com a data de compra.</string>
+    <string name="settings_portfolio_lock">Bloqueio do portfólio</string>
+    <string name="settings_portfolio_lock_footer">O bloqueio oculta o que é mostrado. Os dados ficam neste dispositivo e estão protegidos pela encriptação do dispositivo. Podes proteger as cópias de segurança com uma palavra-passe. Enquanto está ativado, os widgets, o relógio e as notificações também não mostram valores; em segundo plano a app continua a ler o portefólio (p. ex. para os alertas do portefólio).</string>
+    <string name="settings_portfolio_lock_hint">Oculta apenas o portfólio: desbloqueia com impressão digital, rosto ou PIN do dispositivo. Volta a bloquear após mais de um minuto em segundo plano. A lista de acompanhamento, os alarmes e os outros widgets continuam acessíveis.</string>
+    <string name="settings_portfolio_lock_no_device_lock">Sem PIN ou código do dispositivo, o bloqueio não oculta nada – configura um bloqueio de ecrã.</string>
+    <!-- «Portfolio in Systemsicherung» (eigene Portfolio-Datenbank, PortfolioBackupMirror) -->
+    <string name="settings_portfolio_system_backup">Portfólio na cópia do sistema</string>
+    <string name="settings_portfolio_system_backup_hint">Desligado: as tuas transações não são incluídas na cópia do sistema do dispositivo nem na transferência para um novo telemóvel. Para as mudar, usa a cópia de segurança da app com palavra-passe.</string>
+    <string name="settings_portfolio_system_backup_unavailable">Requer Android 9 ou posterior – versões anteriores guardariam o portfólio sem encriptação na cópia da Google.</string>
+    <string name="settings_portfolio_tab">Mostrar separador Portfólio</string>
+    <string name="settings_portfolio_value_locked">Sim, com bloqueio</string>
+    <string name="settings_show_converted">Preços convertidos</string>
+    <string name="settings_show_converted_hint">Mostra os preços da lista de acompanhamento também em %1$s</string>
+
+    <!-- Einstellungen › Markt-Meldungen -->
+    <string name="settings_depeg_alarm">Avisar depeg do USDT</string>
+    <string name="settings_depeg_alarm_hint">Avisa uma vez quando o USDT se afasta de 1 USD pelo limite (Kraken USDT/USD, Coinbase USDT/USD, Binance USDC/USDT).</string>
+    <string name="settings_depeg_threshold">Limite de depeg</string>
+    <string name="settings_depeg_watched">Em monitorização: %1$s</string>
+    <string name="settings_fng_above">Fear &amp; Greed: avisar acima de</string>
+    <string name="settings_fng_below">Fear &amp; Greed: avisar abaixo de</string>
+    <string name="settings_gas_alert_hint">Avisa uma vez quando a taxa normal desce abaixo do limite. Verificado na atualização das cotações, no máximo a cada 10 minutos.</string>
+    <string name="settings_gas_btc_below">Taxa Bitcoin abaixo de (sat/vB)</string>
+    <string name="settings_gas_eth_below">Gas Ethereum abaixo de (gwei)</string>
+    <string name="settings_ind_ath_within">Queda desde o máximo histórico no máximo</string>
+    <string name="settings_ind_mayer_above">Mayer Multiple acima de</string>
+    <string name="settings_ind_mayer_below">Mayer Multiple abaixo de</string>
+    <string name="settings_ind_mvrv_above">MVRV acima de</string>
+    <string name="settings_ind_mvrv_below">MVRV abaixo de</string>
+    <string name="settings_indicator_alerts_hint">Indicadores de Bitcoin, verificados duas vezes por dia. Os limites escolhes tu – a app não avalia os valores.</string>
+    <string name="settings_macro_notifications">Calendário económico</string>
+    <string name="settings_macro_notifications_hint">Às 08:00 nos dias com dados económicos importantes dos EUA (inflação, emprego, decisão da Fed). O calendário vem do site da app e é carregado uma vez por dia.</string>
+    <string name="settings_macro_notifications_us_hint">Nos EUA, a notificação chega o mais tardar às 08:00, hora de Nova Iorque, antes dos primeiros dados.</string>
+    <string name="settings_market_alerts">Avisos de mercado</string>
+    <!-- Kurzwert rechts in der Zeile: Anzahl eingeschalteter Themen (0 = «Off») -->
+    <plurals name="settings_market_alerts_active">
+        <item quantity="one">%1$d ativo</item>
+        <item quantity="many">%1$d ativos</item>
+        <item quantity="other">%1$d ativos</item>
+    </plurals>
+
+    <!-- Einstellungen › Sprachausgabe -->
+    <string name="settings_speech_rate">Velocidade da voz: %1$.1f×</string>
+    <string name="settings_tts">Saída de voz</string>
+    <string name="settings_tts_alarms_only">Só alarmes</string>
+    <string name="settings_tts_alarms_only_hint">Desligado: cada atualização de um par marcado com «Falar preço» é lida.</string>
+    <!-- Sprachausgabe schweigt im Lautlos-/Vibrationsmodus -->
+    <string name="settings_tts_hint_silent">Lê em voz alta preços e alarmes. Fica em silêncio enquanto o dispositivo estiver em modo silencioso ou de vibração.</string>
+    <string name="settings_tts_test">Testar voz</string>
+
+    <!-- Einstellungen › Daten: App zurücksetzen -->
+    <!-- «App zurücksetzen»: alles löschen wie nach der Installation -->
+    <string name="settings_reset_app">Repor app</string>
+    <string name="settings_reset_app_action">Eliminar tudo</string>
+    <string name="settings_reset_app_confirm">Elimina lista, alarmes, portfólio, definições e todos os dados guardados, como após a instalação. Não pode ser anulado. Dica: faz antes uma cópia de segurança. As cópias de segurança do dispositivo (cópia Google ou cópia iCloud/computador) mantêm os dados anteriores até à próxima cópia.</string>
+    <string name="settings_reset_app_title">Repor a app?</string>
+
+    <!-- Suchfelder der Auswahllisten (Währung, Sprache) -->
+    <!-- Suchfeld der Währungsseite -->
+    <string name="currency_search">Pesquisar moeda</string>
+    <string name="language_search">Procurar idioma</string>
+
+    <!-- Theme -->
+    <string name="theme_dark">Escuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_system">Sistema</string>
+    <!-- Widget-Hintergrund «System»: folgt der Darstellung der App (Hell, Dunkel, Nach Uhrzeit, wie das Gerät) -->
+    <string name="widget_theme_app">Como a app</string>
+    <string name="theme_scheduled">Por hora</string>
+    <string name="theme_dark_from">Escuro a partir das</string>
+    <string name="theme_light_from">Claro a partir das</string>
+    <string name="theme_scheduled_hint">Escuro das %1$s às %2$s; no resto do tempo, claro.</string>
+
+    <!-- Akzentfarben -->
+    <string name="accent_blue">Azul</string>
+    <string name="accent_dark_gray">Cinzento-escuro</string>
+    <string name="accent_green">Verde</string>
+    <!-- Eigenname, in allen Sprachen gleich -->
+    <string name="accent_marrs_green">Marrs Green</string>
+    <string name="accent_orange">Laranja</string>
+    <string name="accent_red">Vermelho</string>
+    <string name="accent_violet">Violeta</string>
+
+    <!-- Kursfarben -->
+    <string name="price_colors_red_up_hint">Habitual na China, no Japão, na Coreia e em Taiwan</string>
+    <string name="price_colors_swap">Trocar cores (sobe ↔ desce)</string>
+    <string name="price_style_calm">Sereno</string>
+    <string name="price_style_calm_color_vision">Sereno · Deficiência na visão das cores</string>
+    <string name="price_style_color_vision">Deficiência na visão das cores</string>
+    <string name="price_style_fresh">Vibrante</string>
+    <string name="price_style_traditional">Tradicional</string>
+
+    <!-- Über die App -->
+    <string name="about_exchanges_verified">Ligações às corretoras verificadas pela última vez com respostas reais: %1$s</string>
+    <string name="about_license">Os preços vêm diretamente das exchanges; sem conta e sem rastreio.</string>
+    <!-- Texte der Lizenzen liegen in assets/licenses -->
+    <string name="about_licenses">Licenças</string>
+    <string name="about_privacy_policy">Política de privacidade</string>
+    <string name="about_terms">Termos de utilização</string>
+    <!-- GitHub-Vorlage exchange_request.md -->
+    <string name="about_request_exchange">Pedir uma exchange</string>
+    <string name="about_source_code">Código-fonte no GitHub</string>
+    <string name="about_version">Crypto Checker %1$s</string>
+    <string name="about_why">O Crypto Checker é um projeto independente de r1AD: uma visão tranquila dos preços sem conta, anúncios nem rastreio. Perguntas e sugestões: %1$s</string>
+
+    <!-- Lizenzhinweise -->
+    <string name="licenses_app_intro">O Crypto Checker é de código aberto (licença MIT).</string>
+    <string name="licenses_font_title">Tipo de letra Rubik</string>
+    <string name="licenses_logos_trademarks">Os nomes e logótipos são marcas dos respetivos titulares.</string>
+    <string name="licenses_libraries_intro">A app usa estas bibliotecas sob a Apache License 2.0:</string>
+    <string name="licenses_libraries_title">Bibliotecas Android</string>
+
+    <!-- Entwickleroptionen -->
+    <!-- Countdown der letzten Tipps auf die Version bis zu den Entwickleroptionen -->
+    <plurals name="developer_taps_left">
+        <item quantity="one">Mais %d toque para desbloquear as opções de programador</item>
+        <item quantity="many">Mais %d toques para desbloquear as opções de programador</item>
+        <item quantity="other">Mais %d toques para desbloquear as opções de programador</item>
+    </plurals>
+    <string name="developer_unlocked">Opções de programador desbloqueadas</string>
+
+    <!-- Nur iOS: Einstellungen -->
+    <!-- Fusszeile unter «Alarm-Signal» -->
+    <string name="ios_settings_alarm_signal_footer" tools:ignore="UnusedResources">A vibração segue as definições do iPhone (Sons e tátil).</string>
+    <string name="ios_settings_app_badge_hint" tools:ignore="UnusedResources">Conta novos alarmes e avisos de mercado; volta a 0 ao abrir a app.</string>
+
+    <!-- Über: Überschrift der Kurzfassung des Datenschutzes -->
+    <string name="about_your_data_title">Os teus dados</string>
+    <!-- Über › Deine Daten: Stichwort -->
+    <string name="about_data_device_label">No dispositivo</string>
+    <!-- Über › Deine Daten: ein Satz, muss zur Datenschutzerklärung passen -->
+    <string name="about_data_device">A lista, os alarmes e o portfólio ficam encriptados neste dispositivo; sem conta, sem servidor próprio.</string>
+    <!-- Über › Deine Daten: Stichwort -->
+    <string name="about_data_connections_label">Ligações</string>
+    <!-- Über › Deine Daten: ein Satz, muss zur Datenschutzerklärung passen -->
+    <string name="about_data_connections">As cotações vêm diretamente das corretoras dos teus pares, além de taxas de câmbio, listas e logótipos de moedas e o espelho de dados no GitHub; estes veem o teu endereço IP, nunca os teus ativos (os endereços observados vão para o fornecedor da respetiva rede).</string>
+    <!-- Über › Deine Daten: Stichwort (Sicherungsdatei der App) -->
+    <string name="about_data_backup_label">Cópia de segurança</string>
+    <!-- Über › Deine Daten: ein Satz, muss zur Datenschutzerklärung passen -->
+    <string name="about_data_backup">Só se a criares. Com palavra-passe, está encriptada (Argon2id + AES-256-GCM); sem palavra-passe, é legível.</string>
+    <!-- Über › Deine Daten: Stichwort -->
+    <string name="about_data_device_change_label">Mudança de dispositivo</string>
+    <!-- Über › Deine Daten: ein Satz, muss zur Datenschutzerklärung passen -->
+    <string name="about_data_device_change">A chave fica no dispositivo antigo – cria antes um ficheiro de cópia de segurança.</string>
+
+    <!-- «Diagnose teilen» unter Einstellungen › Über die App -->
+    <string name="diagnostics_share">Partilhar diagnóstico</string>
+    <string name="diagnostics_share_hint">Ficheiro de texto para o suporte: versão, dispositivo, definições de alarmes, últimas verificações e registo de alarmes – sem portfólio, montantes, endereços nem notas. É mostrado primeiro; nada é enviado automaticamente.</string>
+    <string name="diagnostics_preview_title">Diagnóstico – pré-visualização</string>
+    <string name="diagnostics_action_share">Partilhar</string>
+    <string name="settings_price_overlay">Sobreposição de preços</string>
+    <string name="settings_price_overlay_hint">Mostra os pares da notificação de preço permanente numa pequena pílula flutuante sobre outras apps. Toca para abrir a app, arrasta para o × em baixo para fechar.</string>
+    <string name="settings_price_overlay_restart_hint">Se o sistema fechar a app, a sobreposição de preços volta com a próxima atualização em segundo plano.</string>
+    <string name="settings_price_overlay_needs">Só funciona com «%1$s».</string>
+    <string name="settings_price_overlay_grant">Permitir sobreposição a outras apps</string>
+    <string name="price_overlay_close">Fechar sobreposição</string>
+
+    <!-- Einstellungen › Portfolio: Titel der Karte «Eigener Server für Adressen» (nur Bitcoin; Adressabfragen dann nur dorthin); auch im Pfad von portfolio_address_xpub_own_server_hint -->
+    <string name="settings_address_server_title">Servidor próprio para endereços</string>
+    <!-- Erklärung unter dem Titel: nur Bitcoin, Esplora-/mempool-kompatibel, öffentlich vertrauenswürdiges Zertifikat nötig (z. B. Let's Encrypt), kein Rückfall auf öffentliche Knoten, andere Netze weiter öffentlich, leer = öffentliche Knoten -->
+    <string name="settings_address_server_hint">Só Bitcoin: o teu próprio servidor compatível com Esplora ou mempool (p. ex. https://no.example/api, é preciso um certificado publicamente confiável, como Let\'s Encrypt). Se estiver definido, os endereços Bitcoin e as xpub só são consultados aí – nunca em nós públicos, nem quando o teu servidor não está acessível. As outras redes continuam a usar nós públicos. Vazio = nós públicos.</string>
+    <!-- Beschriftung des Eingabefelds (Basis-URL des eigenen Bitcoin-Servers, nur https://) -->
+    <string name="settings_address_server_field">Servidor Bitcoin (https://)</string>
+    <!-- Knopf: eigenen Server testen (fragt nur die aktuelle Blockhöhe ab, nennt keine Adresse) -->
+    <string name="settings_address_server_test">Testar</string>
+    <!-- Hinweis während des Tests -->
+    <string name="settings_address_server_testing">A testar…</string>
+    <!-- Test erfolgreich; %1$s = aktuelle Blockhöhe (Zahl) -->
+    <string name="settings_address_server_test_ok">O servidor responde – bloco %1$s</string>
+    <!-- Test fehlgeschlagen (keine oder keine passende Antwort, z. B. falsche Adresse oder ungültiges Zertifikat) -->
+    <string name="settings_address_server_test_failed">Sem resposta válida – verifica o endereço e o certificado</string>
+    <!-- Stand unter dem Feld: eigener Server gespeichert; %1$s = Host des Servers -->
+    <string name="settings_address_server_active">Em uso: %1$s</string>
+    <!-- Stand unter dem Feld: kein eigener Server – öffentliche Knoten wie bisher -->
+    <string name="settings_address_server_none">Não definido – são usados nós públicos</string>
+    <!-- Einstellungen ersetzt (unlesbar): unbekannt, ob ein eigener Bitcoin-Server eingetragen war – Bitcoin-Adressen ruhen bis zur Wahl (auch im Hinweis «Einstellungen zurückgesetzt») -->
+    <string name="settings_address_server_unknown">As definições foram repostas, por isso não se sabe se usavas o teu próprio servidor Bitcoin. Os endereços Bitcoin e as chaves xpub não são consultados até voltares a introduzir o servidor ou escolheres nós públicos.</string>
+    <!-- Eingabefehler: Adresse beginnt nicht mit https:// -->
+    <string name="settings_address_server_error_https">Só são permitidos endereços https://</string>
+    <!-- Eingabefehler: Benutzername oder Passwort in der Adresse (user:pass@) -->
+    <string name="settings_address_server_error_userinfo">Sem nome de utilizador nem palavra-passe no endereço</string>
+    <!-- Eingabefehler: Abfrage (?) oder Fragment (#) in der Adresse -->
+    <string name="settings_address_server_error_query">Sem parte ? ou # no endereço</string>
+    <!-- Eingabefehler: sonst ungültig (Host, Port oder Zeichen) -->
+    <string name="settings_address_server_error_invalid">Endereço de servidor inválido</string>
+
+    <!-- Einstellungen › Portfolio › Eigener Server: Titel der Rückfrage beim Wechsel vom eigenen Server auf öffentliche Knoten (Feld geleert + Speichern, Bitcoin-Adressen oder xpub vorhanden) -->
+    <string name="settings_address_server_public_title">Mudar para nós públicos?</string>
+    <!-- Text der Rückfrage: Bitcoin-Adressen und xpub gehen dann an die öffentlichen Knoten; %1$s = deren Hosts, kommagetrennt (z. B. mempool.space, blockstream.info) -->
+    <string name="settings_address_server_public_text">Os teus endereços Bitcoin e xpub passam a ser consultados em nós públicos: %1$s. Estes veem os endereços juntamente com o teu endereço IP.</string>
+    <!-- Bestätigen-Knopf der Rückfrage (öffentliche Knoten verwenden; «Abbrechen» behält den eigenen Server) -->
+    <string name="settings_address_server_public_confirm">Usar nós públicos</string>
+    <!-- Kurzwert «Portfolio»: Portfolio ausgeblendet, Sperre aber an (wirkt weiter auf Widget und Sicherung) -->
+    <string name="settings_portfolio_value_off_locked">Não, com bloqueio</string>
+    <!-- Rückfragen: Einstandsmethode ändern, Portfolio in die Systemsicherung -->
+    <string name="settings_cost_method_confirm">Recalcula todos os anos: o custo, as mais-valias realizadas e as folhas fiscais de anos anteriores também mudam.</string>
+    <string name="settings_portfolio_system_backup_confirm">As tuas transações, alertas da carteira e endereços seguidos passam então a ir para a cópia de segurança do Android (p. ex. a tua conta Google) e para a transferência para um novo dispositivo – só com encriptação ponto a ponto.</string>
+</resources>

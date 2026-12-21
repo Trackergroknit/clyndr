@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explorer_coin_back">כל התוצאות</string>
+    <plurals name="explorer_coin_exchanges">
+        <item quantity="one">%1$d בורסה</item>
+        <item quantity="two">%1$d בורסות</item>
+        <item quantity="other">%1$d בורסות</item>
+    </plurals>
+    <string name="explorer_coin_no_pairs">אין צמד למטבע הזה ברשימות שנטענו.</string>
+    <string name="explorer_coin_not_loaded">רשימות הצמדים עוד לא נטענו</string>
+    <string name="explorer_coin_other_pairs">צמדים נוספים</string>
+    <string name="explorer_coin_show_pairs">הצגת צמדים</string>
+    <string name="explorer_coin_suggested">הצעה</string>
+    <string name="explorer_coins_title">מטבעות</string>
+    <string name="explorer_lists_failed_many">%1$s לא מגיבות כרגע – רשימות הצמדים לא נטענו. נסו שוב מאוחר יותר.</string>
+    <plurals name="explorer_lists_failed_more">
+        <item quantity="one">+%1$d נוספת</item>
+        <item quantity="two">+%1$d נוספות</item>
+        <item quantity="other">+%1$d נוספות</item>
+    </plurals>
+    <string name="explorer_lists_failed_one">%1$s לא מגיבה כרגע – רשימת הצמדים לא נטענה. נסו שוב מאוחר יותר.</string>
+    <string name="explorer_lists_load">טעינת רשימות</string>
+    <string name="explorer_lists_loading">טוען רשימות צמדים… %1$d/%2$d</string>
+    <plurals name="explorer_lists_missing">
+        <item quantity="one">רשימת הצמדים של %1$d בורסה עוד לא נמצאת במכשיר.</item>
+        <item quantity="two">רשימות הצמדים של %1$d בורסות עוד לא נמצאות במכשיר.</item>
+        <item quantity="other">רשימות הצמדים של %1$d בורסות עוד לא נמצאות במכשיר.</item>
+    </plurals>
+    <string name="explorer_lists_privacy">טוען את הרשימה הציבורית המלאה של כל בורסה – זהה לכולם. החיפוש שלך נשאר במכשיר.</string>
+    <!-- Paar hinzufügen: Suche über alle Börsen, zuletzt gesucht -->
+    <string name="explorer_recent_a11y">חיפוש אחרון: %1$s</string>
+    <string name="explorer_recent_clear">ניקוי</string>
+    <string name="explorer_recent_clear_a11y">ניקוי החיפושים האחרונים</string>
+    <string name="explorer_recent_title">חיפושים אחרונים</string>
+    <string name="explorer_search_choose_manually">בחירה ידנית של בורסה וצמד</string>
+    <string name="explorer_search_empty">אין תוצאות.</string>
+    <string name="explorer_search_hint">חיפוש מטבע, צמד או בורסה</string>
+    <!-- Suche als Hauptweg, Hinweis ohne «hier tippen» -->
+    <string name="explorer_search_intro">הקלידו שם או סימול של מטבע, למשל Bitcoin או BTC – ואז בחרו צמד.</string>
+
+    <!-- Paar hinzufügen: Börse und Paar selbst wählen -->
+    <string name="explorer_add_to_watchlist">הוספה לרשימת המעקב</string>
+    <string name="explorer_added_to_watchlist">נוסף לרשימת המעקב.</string>
+    <string name="explorer_already_in_watchlist">הצמד הזה כבר ברשימת המעקב.</string>
+    <string name="explorer_exchange_missing">חסרה בורסה?</string>
+    <string name="explorer_loading_pairs">טוען צמדי מסחר…</string>
+    <string name="explorer_no_pair_selected">בחרו קודם צמד.</string>
+    <string name="explorer_no_pairs_yet">עדיין לא נטענו צמדים לבורסה הזו.</string>
+    <plurals name="explorer_pairs_status">
+        <item quantity="one">%1$d צמד · עודכן %2$s</item>
+        <item quantity="two">%1$d צמדים · עודכן %2$s</item>
+        <item quantity="other">%1$d צמדים · עודכן %2$s</item>
+    </plurals>
+    <string name="explorer_pairs_title">צמדים</string>
+    <string name="explorer_price_loading">טוען מחיר…</string>
+    <string name="explorer_select_exchange_hint">בחרו בורסה – הצמדים שלה ייטענו אוטומטית.</string>
+    <string name="explorer_select_placeholder">נא לבחור</string>
+    <string name="explorer_step_pair">בחירת צמד</string>
+
+    <!-- Paar hinzufügen: Schnellfilter der Liste «Alle …-Paare» -->
+    <string name="explorer_filter_gainers">עולים</string>
+    <string name="explorer_filter_losers">יורדים</string>
+    <string name="explorer_filter_volume">מחזור</string>
+
+    <!-- Paar hinzufügen: mehrere Paare auf einmal -->
+    <string name="bulk_all_pairs">כל צמדי %1$s בבורסה זו</string>
+    <plurals name="bulk_all_pairs_applied">
+        <item quantity="one">נמצא צמד %2$s אחד (%1$d)</item>
+        <item quantity="two">נמצאו %1$d צמדי %2$s</item>
+        <item quantity="other">נמצאו %1$d צמדי %2$s</item>
+    </plurals>
+    <string name="bulk_all_pairs_empty">אין צמדי %1$s בבורסה זו עבור סוג החוזה שנבחר. סנכרנו קודם את הבורסה או נסו סוג חוזה אחר.</string>
+    <plurals name="explorer_add_all_pairs">
+        <item quantity="one">הוספת הצמד (%1$d) לרשימת המעקב</item>
+        <item quantity="two">הוספת שני הצמדים (%1$d) לרשימת המעקב</item>
+        <item quantity="other">הוספת כל %1$d הצמדים לרשימת המעקב</item>
+    </plurals>
+    <plurals name="explorer_bulk_added">
+        <item quantity="one">נוסף %1$d, %2$d כבר ברשימת המעקב.</item>
+        <item quantity="two">נוספו %1$d, %2$d כבר ברשימת המעקב.</item>
+        <item quantity="other">נוספו %1$d, %2$d כבר ברשימת המעקב.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_text">
+        <item quantity="one">%1$d צמד %2$s מ-%3$s יתווסף לרשימה, אם הוא עדיין לא קיים בה.</item>
+        <item quantity="two">כל %1$d צמדי %2$s מ-%3$s יתווספו לרשימה. צמדים שכבר קיימים ידולגו.</item>
+        <item quantity="other">כל %1$d צמדי %2$s מ-%3$s יתווספו לרשימה. צמדים שכבר קיימים ידולגו.</item>
+    </plurals>
+    <plurals name="explorer_bulk_confirm_title">
+        <item quantity="one">להוסיף %1$d צמד?</item>
+        <item quantity="two">להוסיף %1$d צמדים?</item>
+        <item quantity="other">להוסיף %1$d צמדים?</item>
+    </plurals>
+    <string name="explorer_bulk_hide_list">הסתרת רשימה</string>
+    <string name="explorer_bulk_show_list">הצגת רשימה</string>
+    <string name="explorer_bulk_tap_hint">הקישו על צמד כדי לבחור אותו למעלה.</string>
+    <string name="explorer_bulk_title">כמה צמדים בבת אחת</string>
+
+    <!-- Handelspaare einer Börse laden und wählen -->
+    <string name="explorer_sync_sheet_text">טוען את הצמדים הנוכחיים של הבורסה שנבחרה.</string>
+    <string name="explorer_no_pair_list">אין צמדי מטבעות</string>
+    <string name="explorer_sync_sheet_last">סנכרון אחרון: %1$s</string>
+    <string name="explorer_sync_never">אף פעם</string>
+    <string name="explorer_sync_sheet_action">סנכרון עכשיו</string>
+    <string name="explorer_sync_sheet_title">עדכון צמדי מטבעות</string>
+    <string name="explorer_field_coin">בסיס</string>
+    <string name="explorer_field_contract">סוג חוזה</string>
+    <string name="explorer_field_exchange">שוק</string>
+    <string name="explorer_field_quote">מטבע ציטוט</string>
+    <string name="explorer_contract_spot">ספוט</string>
+    <string name="explorer_reload_pairs">סנכרון</string>
+    <string name="sync_pairs_count">צמדי מסחר: %1$d</string>
+
+    <!-- Token von dezentralen Börsen (DEX) -->
+    <string name="dex_add">הוספה</string>
+    <string name="dex_added">%1$s נוסף לרשימת המעקב.</string>
+    <string name="dex_already">%1$s כבר ברשימת המעקב.</string>
+    <string name="dex_intro">טוקנים מחוץ לבורסות הגדולות, מבורסות מבוזרות (Uniswap, PancakeSwap, Raydium …) דרך DexScreener. חפשו טוקן והוסיפו אחד ממאגרי המסחר שלו – מחירים בדולר אמריקאי.</string>
+    <string name="dex_picker_subtitle">Uniswap, PancakeSwap, Raydium, Aerodrome …</string>
+    <string name="dex_search_hit">מאגרים של %1$s דרך DexScreener</string>
+    <string name="dex_search_hit_generic">מאגרים מבורסות מבוזרות דרך DexScreener</string>
+    <string name="dex_liquidity">נזילות %1$s</string>
+    <string name="dex_no_results">לא נמצאו פולים.</string>
+    <string name="dex_search">חיפוש</string>
+    <string name="dex_search_hint">שם טוקן, סימול או כתובת</string>
+
+    <!-- Art des Assets (Token, Alpha-Token, TradFi) -->
+    <string name="asset_kind_alpha">טוקן Alpha</string>
+    <string name="asset_kind_token">טוקן</string>
+    <string name="asset_kind_tradfi">TradFi</string>
+
+    <string name="dex_low_liquidity_no_alarm">נזילות נמוכה – ללא התראה</string>
+    <string name="dex_low_liquidity_alarm_hint">בפול הזה יש פחות מ-10,000 USD נזילות (או שאין נתון). גם סכומים קטנים מזיזים את המחיר, ולכן אי אפשר להגדיר כאן התראות. התראות קיימות נשמרות, אך יופעלו רק כשהנזילות תעלה שוב.</string>
+
+    <string name="explorer_bulk_show_all">הצגת הכול (%1$d)</string>
+    <string name="dex_token_address_copy">העתקת כתובת הטוקן</string>
+    <string name="dex_token_address_copied">כתובת הטוקן הועתקה</string>
+    <string name="dex_token_address_label">כתובת טוקן המסתיימת ב־%1$s</string>
+    <plurals name="explorer_bulk_not_added_limit">
+        <item quantity="one">לא נוספו: %1$d. רשימת המעקב יכולה להכיל עד %2$s צמדים.</item>
+        <item quantity="two">לא נוספו: %1$d. רשימת המעקב יכולה להכיל עד %2$s צמדים.</item>
+        <item quantity="other">לא נוספו: %1$d. רשימת המעקב יכולה להכיל עד %2$s צמדים.</item>
+    </plurals>
+    <string name="bulk_add_progress">מוסיפים צמדים … %1$s / %2$s</string>
+    <plurals name="explorer_add_new_pairs">
+        <item quantity="one">הוספת צמד חדש (%1$d) לרשימת המעקב</item>
+        <item quantity="two">הוספת שני צמדים חדשים (%1$d) לרשימת המעקב</item>
+        <item quantity="other">הוספת %1$d צמדים חדשים לרשימת המעקב</item>
+    </plurals>
+    <plurals name="explorer_bulk_counts">
+        <item quantity="one">חדשים: %1$d, כבר ברשימת המעקב: %2$d</item>
+        <item quantity="two">חדשים: %1$d, כבר ברשימת המעקב: %2$d</item>
+        <item quantity="other">חדשים: %1$d, כבר ברשימת המעקב: %2$d</item>
+    </plurals>
+    <string name="explorer_bulk_all_present">כולם כבר ברשימת המעקב</string>
+    <!-- Rückfrage nach «Rückgängig» der Sammelaufnahme -->
+    <plurals name="bulk_undo_confirm_title">
+        <item quantity="one">להסיר שוב %1$d צמד?</item>
+        <item quantity="two">להסיר שוב %1$d צמדים?</item>
+        <item quantity="other">להסיר שוב %1$d צמדים?</item>
+    </plurals>
+    <string name="bulk_undo_confirm_text">צמדים שהוגדרה להם התראה בינתיים יישארו.</string>
+    <string name="bulk_undo_expired">כבר אי אפשר לבטל – הצמדים יישארו ברשימת המעקב.</string>
+    <string name="explorer_section_spot">ספוט</string>
+    <string name="explorer_section_futures">חוזים עתידיים</string>
+    <string name="explorer_section_forex">פורקס (שער ייחוס)</string>
+    <string name="explorer_market_forex">מט״ח</string>
+    <string name="explorer_recent_exchanges_title">בורסות שנעשה בהן שימוש לאחרונה</string>
+    <string name="explorer_all_exchanges_title">כל הבורסות</string>
+    <string name="explorer_exchanges_title">בורסות</string>
+    <string name="explorer_forex_hint">שער יומי של הבנק המרכזי האירופי, לא בזמן אמת – ללא התראות.</string>
+    <string name="explorer_forex_live">בזמן אמת (בורסה)</string>
+    <string name="explorer_forex_reference">שער ייחוס</string>
+    <string name="explorer_forex_hint_bank">שער ייחוס של בנק מרכזי, לא בזמן אמת – ללא התראות.</string>
+    <string name="explorer_source_ecb">מקור: הבנק המרכזי האירופי</string>
+    <string name="explorer_source_nbu">מקור: הבנק הלאומי של אוקראינה</string>
+    <string name="explorer_source_nbp">מקור: הבנק הלאומי של פולין</string>
+    <string name="explorer_source_converted">מומר</string>
+</resources>

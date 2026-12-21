@@ -1,0 +1,1 @@
+Árfolyamok közvetlenül a választott tőzsdédről, widgetekkel. Értesítés, ha egy ellenőrzéskor az ár eléri a szintedet. Fiók és reklám nélkül.

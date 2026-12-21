@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_empty">Belum ada koin dipilih</string>
+    <string name="watch_loading">Memuat…</string>
+    <string name="watch_error">Bursa tidak dapat dijangkau</string>
+    <string name="watch_updated">Per %1$s</string>
+    <string name="watch_refresh">Muat ulang</string>
+    <string name="watch_choose">Pilih koin</string>
+    <string name="watch_notify_channel">Dari ponsel</string>
+    <string name="watch_alarm_channel">Peringatan dari ponsel</string>
+    <string name="watch_choose_hint">Koin: maks. %1$d</string>
+    <string name="watch_complication_label">Harga</string>
+    <string name="a11y_watch_row">%1$s %2$s, %3$s dalam 24 jam</string>
+    <string name="watch_list_from_phone">Daftar dari ponsel</string>
+    <string name="watch_phone_empty">Tidak ada favorit di ponsel</string>
+    <string name="watch_portfolio">Portofolio</string>
+    <string name="watch_portfolio_today">%1$s hari ini</string>
+    <string name="a11y_watch_portfolio_hidden">jumlah disembunyikan</string>
+    <string name="watch_portfolio_off">mati</string>
+    <string name="watch_portfolio_turn_on">aktifkan di ponsel</string>
+    <string name="a11y_watch_outdated">Harga usang</string>
+    <string name="a11y_watch_no_price_unreachable">tidak ada harga, %1$s tidak dapat dijangkau</string>
+    <string name="a11y_watch_no_price_phone_only">tidak ada harga, jam tidak dapat memuat pasangan ini</string>
+    <string name="a11y_watch_no_price_via_phone">tidak ada harga, jam hanya mendapat harga %1$s dari ponsel</string>
+    <string name="a11y_watch_no_price_exchanges_unreachable">tidak ada harga, bursa saat ini tidak dapat dijangkau</string>
+    <string name="watch_no_price_phone">hanya dari ponsel</string>
+    <string name="watch_no_price_unreachable">tidak terjangkau</string>
+    <plurals name="a11y_watch_updated_minutes">
+        <item quantity="other">terakhir diperbarui %1$d menit lalu</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_hours">
+        <item quantity="other">terakhir diperbarui %1$d jam lalu</item>
+    </plurals>
+    <plurals name="a11y_watch_updated_days">
+        <item quantity="other">terakhir diperbarui %1$d hari lalu</item>
+    </plurals>
+    <string name="watch_no_price_retired">%1$s tidak lagi menyediakan harga</string>
+</resources>

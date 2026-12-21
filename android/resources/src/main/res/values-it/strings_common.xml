@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allgemeine Aktionen (Knöpfe, Menüs) -->
+    <string name="action_back">Indietro</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_clear">Cancella</string>
+    <string name="action_close">Chiudi</string>
+    <string name="action_keep">Mantieni</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_edit">Modifica</string>
+    <string name="action_more">Altre opzioni</string>
+    <string name="action_learn_more">Scopri di più</string>
+    <string name="action_refresh">Aggiorna</string>
+    <string name="action_retry">Riprova</string>
+    <string name="action_save">Salva</string>
+    <string name="action_sort">Ordina</string>
+    <string name="action_sort_done">Fatto</string>
+    <string name="action_undo">Annulla</string>
+    <string name="action_view">Vedi</string>
+
+    <!-- Tabs der Hauptnavigation -->
+    <string name="tab_market_phase">Mercato</string>
+    <string name="tab_portfolio">Portafoglio</string>
+    <string name="tab_settings">Impostazioni</string>
+    <string name="tab_watchlist">Lista</string>
+
+    <!-- Allgemeine Zustände und Fehler -->
+    <string name="check_error_generic_prefix">Errore: %1$s</string>
+    <string name="error_exchange_unreachable">Exchange non raggiungibile al momento – gli ultimi prezzi restano visibili.</string>
+    <string name="error_exchange_unreachable_short">Exchange non raggiungibile al momento</string>
+    <!-- HTTP 451: Börse sperrt Abrufe aus der Region des Geräts (Binance TR, Tokocrypto, Binance in den USA) -->
+    <string name="error_exchange_region_blocked">Exchange bloccato in questa regione</string>
+    <string name="error_exchange_access_denied">Exchange ha negato l\'accesso</string>
+    <string name="loading_hint">Caricamento…</string>
+    <string name="option_off">Off</string>
+    <string name="something_went_wrong">Si è verificato un errore</string>
+    <string name="time_just_now">poco fa</string>
+    <string name="try_again">Riprova</string>
+
+    <!-- Verbindungsstatus (Status-Pille) -->
+    <string name="offline_status">Nessuna connessione</string>
+    <string name="offline_status_since">Nessuna connessione · dati di %1$s</string>
+    <string name="status_live">Live</string>
+
+    <!-- App-Verknüpfungen (langes Tippen auf das App-Symbol) -->
+    <string name="shortcut_add">Aggiungi coppia</string>
+    <string name="shortcut_alarms">Tutti gli allarmi</string>
+    <string name="shortcut_cycle">Mercato</string>
+    <!-- Lange Beschriftung der App-Verknüpfungen (Launcher mit Platz), höchstens 25 Zeichen -->
+    <string name="shortcut_add_long">Aggiungi nuova coppia</string>
+    <string name="shortcut_alarms_long">Mostra tutti gli allarmi</string>
+    <string name="shortcut_cycle_long">Apri panoramica mercato</string>
+
+    <string name="log_box_title">Registro</string>
+    <string name="label_value">%1$s: %2$s</string>
+</resources>
